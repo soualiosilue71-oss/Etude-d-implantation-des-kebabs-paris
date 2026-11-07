@@ -1,0 +1,7 @@
+﻿id_fusion;nom;nom_osm;nom_kf;rue;cp_ban;lon;lat;in_osm;in_kf;source;regle_fusion;fusion_incertaine;distance_m;id_osm;fichier_kf;cuisine_osm;note_kf;nb_avis_kf;precis;sans_nom;ferme_selon_avis
+54;Besiktas;;Besiktas;25 rue du faubourg du temple;75010;2.366546;48.868581;False;True;kebabfrites;;False;;;besiktas-paris-10.html;;1.6;1.0;True;False;False
+209;Happy Time;;Happy Time;15 Rue Guy de la Brosse;75005;2.35506;48.844843;False;True;kebabfrites;;False;;;happy-time-paris-05.html;;;0.0;True;False;False
+445;Pacha Kebab;;Pacha Kebab;19 Rue d'Amsterdam;75008;2.32683;48.87747;False;True;kebabfrites;;False;;;pacha-kebab-paris-09.html;;2.8;10.0;True;False;False
+465;Pizza Plus;;Pizza Plus;118 Avenue Clichy;75017;2.321452;48.89001;False;True;kebabfrites;;False;;;pizza-plus-paris-17.html;;4.4;1.0;True;False;False
+490;Kebab Des Batignolles - L'original;;Kebab Des Batignolles - L'original;43 Rue Des Batignolles;75017;2.31992;48.885465;False;True;kebabfrites;;False;;;restaurant-bodrum-paris-17.html;;3.7;103.0;True;False;False
+508;Restaurant Efes;;Restaurant Efes;25 Rue du Faubourg du Temple;75010;2.366546;48.868581;False;True;kebabfrites;;False;;;restaurant-efes-paris-11.html;;3.1;1.0;True;False;False
