@@ -1,0 +1,14 @@
+L’étude porte sur Paris intra-muros (20 arrondissements), découpé en une grille de carreaux de 200 m de côté.
+
+Pourquoi 200 m ? 
+
+C’est la taille des données carroyées de l’Insee imposées par le sujet : elles se relient directement aux kebabs, sans conversion. Les carreaux ont tous la même taille (4 ha), donc les densités sont comparables, et ils sont assez nombreux pour des tests statistiques, contrairement aux 20 arrondissements.
+
+Choix fait avant les résultats. La taille de 200 m a été fixée dès le départ, avant toute analyse.
+
+Vérification. Un résultat peut dépendre du quadrillage. Les analyses principales sont donc refaites avec des carreaux de 400 m, 600 m et 1 km (regroupement exact des carreaux de 200 m), et les résultats sont comparés.
+
+Limites de ce choix. 
+
+Un carreau de 200 m est petit par rapport au nombre de kebabs : la plupart des carreaux n’en ont aucun, et les comptages sont faibles. Des carreaux voisins se ressemblent, ce qui limite la valeur des tests. Enfin, le résultat peut dépendre du quadrillage choisi.
+Vérification. Pour mesurer ce dernier risque, les analyses principales sont refaites avec des carreaux de 400 m, 600 m et 1 km, obtenus en regroupant exactement les carreaux de 200 m. On compare les résultats : une conclusion qui reste la même à toutes les tailles est plus solide. À 600 m et 1 km, il reste peu de carreaux, donc les tests ont moins de puissance.
