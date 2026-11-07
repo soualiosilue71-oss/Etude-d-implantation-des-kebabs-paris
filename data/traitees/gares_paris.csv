@@ -1,0 +1,28 @@
+﻿nom;segment;grande_gare;lat;lon;code_uic
+Paris Bercy Bourgogne - Pays d'Auvergne;A;True;48.83917;2.38278;87686667
+Paris Est;A;True;48.876742;2.358424;87113001
+Paris Saint-Lazare;A;True;48.876242;2.325331;87384008
+Paris Montparnasse;"A;A";True;48.841172;2.320514;"87391003;87391011;87391102"
+Paris Gare de Lyon;"A;B";True;48.844888;2.37352;"87686006;87686030"
+Avenue Foch;B;False;48.870971;2.2756167;87381038
+Avenue Henri Martin;B;False;48.8644077;2.272238;87381046
+Avenue du Président Kennedy Maison de Radio France;B;False;48.853322;2.279969;87543207
+Bibliothèque François Mitterrand;B;False;48.82984;2.37684;87328328
+Boulainvilliers;B;False;48.85645;2.275149;87543181
+Champ de Mars Tour Eiffel;B;False;48.8551134;2.2892141;87393058
+Haussmann Saint-Lazare;B;False;48.87478;2.32862;87281899
+Invalides;B;False;48.8619133;2.3150151;87393033
+Javel;B;False;48.8462046;2.2768401;87393066
+Magenta;B;False;48.87986;2.35835;87281873
+Musée d'Orsay;B;False;48.86079;2.325671;87547307
+Neuilly - Porte Maillot;B;False;48.877983;2.284516;87381020
+Neuilly Porte Maillot RER E;B;False;48.87816;2.28318;87731448
+Pont Cardinet;B;False;48.88755;2.31425;87381111
+Pont de l'Alma;B;False;48.8625705;2.3010287;87393041
+Pont du Garigliano - Hôpital Européen Georges Pompidou;B;False;48.839464;2.2712276;87393322
+Porte de Clichy;B;False;48.89399;2.31462;87111278
+Péreire - Levallois;B;False;48.8853581;2.2979465;87381012
+Rosa Parks;B;False;48.89602;2.37397;87654798
+Saint-Michel Notre-Dame;B;False;48.85348;2.34545;87547315
+Paris Austerlitz;"B;A";True;48.842285;2.364891;"87547026;87547000"
+Paris Gare du Nord;"B;A;A";True;48.880185;2.355151;"87271023;87271031;87271007"
