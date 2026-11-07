@@ -1,0 +1,339 @@
+﻿osm_id;nom;cuisine;rue;numero;lat;lon;sans_nom
+node428158410;Enzo Dürüm;kebab;;;48.8462522;2.3786911;False
+node493729412;Le Bosphore;kebab;;;48.8518812;2.4009838;False
+node508588082;Sefa Antalya;kebab;;;48.8466733;2.3823365;False
+node508588136;Deniz;kebab;Rue Crozatier;81;48.8502892;2.3787235;False
+node534901245;Ayasofya;kebab;;;48.8471159;2.3736501;False
+node534911688;Bodrum;kebab;;;48.8462192;2.3743734;False
+node535800369;La Cappadoce;kebab;;;48.8471577;2.3715454;False
+node535936810;Lyonen;kebab;;;48.8456137;2.3701195;False
+node629382818;Le Royal Palace;kebab;;;48.8374265;2.2970328;False
+node667304739;AZ Döner;kebab;Boulevard Voltaire;228;48.8524348;2.3887428;False
+node691721089;La Boule Maître Kebabier;kebab;Rue Saint-Denis;118;48.8644934;2.3502995;False
+node702538455;Turbigo Sandwich;kebab;Rue de Turbigo;18;48.8640358;2.3503389;False
+node731136329;Golden Food;kebab;;;48.8786152;2.3705923;False
+node735462818;Les 4 frères Bédri;kebab;;;48.8815139;2.3646666;False
+node819176199;Pita Kebab;kebab;;;48.8766444;2.3270121;False
+node863509181;Istanbul Gourmand;kebab;;;48.888498;2.3927038;False
+node931570181;Grill Instanbul;burger / kebab / pizza;;;48.8197894;2.3429927;False
+node992951501;Grillades Istanbul;kebab;;;48.823257;2.3263561;False
+node1023168193;Pacha Kebab;kebab;;;48.8710156;2.3742702;False
+node1035711050;La Coupole;kebab / burger / tacos / pizza / sandwich;;;48.8860205;2.3612559;False
+node1197653504;Chez Sevin;kebab;;;48.8465108;2.3809808;False
+node1272453653;Urfa Durum;kebab / mediterranean / kurde;;;48.870202;2.35304;False
+node1297119480;Lunch Express;kebab;;;48.8244109;2.3255616;False
+node1389822677;Issot;kebab;;;48.8284106;2.3159398;False
+node1447944150;Mac Doner;kebab;;;48.8625589;2.2762743;False
+node1468378337;Le Nilu's;kebab;Rue du Faubourg Saint-Antoine;192;48.8500824;2.3837411;False
+node1483017739;Paristanbul;kebab;;;48.8769081;2.3380397;False
+node1488772101;Orient Express;middle_eastern / kebab;;;48.8792586;2.3573016;False
+node1528618340;Berliner;kebab;;;48.879891;2.3540887;False
+node1579679658;Les Délices d'Orléans;kebab;;;48.8234685;2.3234614;False
+node1619521181;Orient Dürüm;sandwich / kebab;Rue Mathis;4;48.8907391;2.37624;False
+node1670553088;Fétapita;kebab;;;48.8285316;2.3161215;False
+node1676994736;Papillon;kebab / turkish;;;48.8446965;2.3491214;False
+node1684818334;Friends Burger;burger / kebab / pizza;;;48.8442174;2.3393918;False
+node1696042961;Le Cèdre;kebab / lebanese;;;48.8447332;2.3491164;False
+node1802179924;Munich Kebab;kebab;;;48.8727754;2.3542137;False
+node1822082637;Wokantine;asian / kebab;Boulevard de Bonne Nouvelle;3;48.869624;2.3521021;False
+node1824509151;Döner;kebab / turkish;Rue de Provence;72;48.8743316;2.332237;False
+node1827138906;Restaurant Kemer;kebab;;;48.8763841;2.3396912;False
+node1829425276;Cap de Bercy;kebab / sandwich;;;48.8400881;2.3806431;False
+node1910433734;Snap Food;kebab;;;48.8328561;2.3610753;False
+node1930542197;Délice Gourmand Sandwich;kebab / crepe / coffee;;;48.8505641;2.3458479;False
+node1986773305;Restaurant Kiraz;kebab;;;48.8362353;2.3943307;False
+node1988322093;Soleil d’Istambul;kebab;;;48.8666223;2.3829258;False
+node2001258717;Pacha Kebab;kebab;Rue d'Amsterdam;21;48.8776378;2.3267921;False
+node2145074450;Aux Délices de Reuilly;kebab;Rue de Reuilly;89;48.8445761;2.3900227;False
+node2145835690;Burger Shop;sandwich / kebab / burger;;;48.8455223;2.3888818;False
+node2177701425;Le Charlety;burger / pizza / kebab / sandwich;;;48.8205256;2.3499518;False
+node2193385665;DownTown;kebab / pizza / sandwich / turkish;;;48.8257731;2.3455104;False
+node2194658853;Kebab Alésia;kebab;;;48.827652;2.3326075;False
+node2199500561;Kusadasi;kebab;;;48.8463247;2.3542973;False
+node2206746897;La Camilina;kebab;;;48.8721515;2.4047249;False
+node2207100500;Sandwicherie du Parc;kebab;;;48.8256029;2.3415131;False
+node2256110879;Le Pacha Grill;kebab;;;48.8467079;2.4104905;False
+node2258795707;Snack du Parc;kebab;Avenue de la Porte de la Plaine;3;48.8305373;2.292538;False
+node2258859715;KB Grill;kebab;;;48.829006;2.3007345;False
+node2267552775;Expo Food;kebab;;;48.833603;2.2895175;False
+node2267552778;Baran;kebab;;;48.8332039;2.2893469;False
+node2273154245;Street Point;burger / chicken / kebab / sandwich;Rue Beaunier;57;48.8245871;2.3263627;False
+node2301459166;Paris Sud;kebab;;;48.8269835;2.3573476;False
+node2301505887;King Food;kebab;;;48.8269435;2.3633896;False
+node2378416373;Istanbul grill;kebab;Rue de Tolbiac;10;48.829878;2.375227;False
+node2445522886;Maison de Gyros;kebab;Rue de la Harpe;;48.8522996;2.3446766;False
+node2454244715;Au Régal;kebab;;;48.832515;2.335793;False
+node2575207491;Paris Antalya;kebab;;;48.8524803;2.3451902;False
+node2575207516;Maison de Gyros;kebab;Rue Xavier Privas;;48.8525232;2.345102;False
+node2610676657;Bosphore grill;kebab;;;48.8490017;2.3495784;False
+node2650968883;Nawab;kebab;;;48.8384271;2.3603013;False
+node2670774956;Planet Food;kebab;;;48.8236699;2.3253938;False
+node2689705043;Le Bellan;kebab;Rue Léopold-Bellan;10;48.8665236;2.3465227;False
+node2705375934;Lüks;kebab / sandwich;Rue du Père Guérin;6;48.8304902;2.3544604;False
+node2730494399;Berliner;kebab;Avenue du Général Leclerc;3;48.8332646;2.3318599;False
+node2790325122;Mastro’s;kebab;;;48.8384106;2.3896666;False
+node2826101901;Mélodie;kebab;;;48.876818;2.327014;False
+node2826108701;Éphèse;kebab;;;48.877034;2.327136;False
+node2838978001;Restaurant Istanbul;kebab / turkish;;;48.8458615;2.3544188;False
+node2853832966;Maître Kebabier;kebab;Rue Saint-Lazare;104;48.8757429;2.327251;False
+node2874225505;Brez;kebab;Boulevard Gouvion-Saint-Cyr;48;48.88115;2.28527;False
+node2876169595;Restaurant Lara;kebab / turkish;Boulevard Diderot;88;48.8468502;2.3840282;False
+node2876183632;Grill House;kebab;;;48.8467182;2.3827301;False
+node2882557432;Restaurant Saray;kebab;;;48.8751589;2.3739223;False
+node2888196841;Restaurant Bolivar;kebab;;;48.8806706;2.3738003;False
+node2889949605;Dôni;kebab;;;48.881989;2.3718119;False
+node2915124017;Cigli Kebab;kebab;;;48.8735716;2.383096;False
+node2917495126;Baba Bey;kebab / tunisian;;;48.8445064;2.3227126;False
+node2917992933;L'atelier du burger;kebab;;;48.881984;2.3739722;False
+node2951568406;Les délices d'amour;kebab;;;48.8832913;2.3710887;False
+node2957804827;Les Délices d'Antalya;kebab;;;48.8818738;2.3705641;False
+node2957834435;Chicken King;kebab;;;48.8769451;2.3718926;False
+node2963154580;Grill Mesopotamia;kebab;;;48.8747184;2.386917;False
+node2965964975;Mimosa;kebab;;;48.8708013;2.3426831;False
+node2973661238;Star Kebab;kebab;;;48.8755651;2.3980738;False
+node3023086887;Marmaris;kebab;;;48.8752284;2.3938156;False
+node3073078056;Les Deux Frères;kebab;;;48.8624715;2.3726601;False
+node3116695150;Ôzgül;kebab;Rue de la Roquette;117;48.8581355;2.3816625;False
+node3147464299;Restaurant Excellent;kebab;;;48.8612571;2.3750237;False
+node3181192662;Grill Adana;kebab;Rue de la Roquette;83;48.8569959;2.3781718;False
+node3181206024;La Cappadoce;kebab;;;48.8565055;2.3774238;False
+node3201576010;ladid;kebab;;;48.8617572;2.3718073;False
+node3214509214;Delena;kebab;;;48.8734549;2.3588818;False
+node3249379678;Zelal Kebab;kebab / sandwich / turkish;Rue du Chemin Vert;110;48.8615993;2.3829249;False
+node3255852829;Grill Serina;burger / kebab;Rue David d'Angers;2;48.8829623;2.3882101;False
+node3308073462;Pasteur Express;kebab;;;48.8426287;2.3123537;False
+node3319974680;Juba Kebab;kebab;;;48.8445586;2.3185442;False
+node3358721702;Reina Dürüm;kebab;;;48.867325;2.3845429;False
+node3361545332;Orient Express;kebab;;;48.8689911;2.3678193;False
+node3361545336;Turkish Snack;kebab;;;48.8685016;2.3667377;False
+node3361545337;Planet Istanbul;kebab;;;48.86847;2.3665974;False
+node3361819612;Couronne Food;kebab;Rue Jean-Pierre Timbaud;99;48.8688144;2.3800769;False
+node3366437092;Kifolie;kebab;;;48.8710472;2.3784717;False
+node3398657934;Maji;kebab;Rue Françoise Dolto;5;48.8291738;2.3824781;False
+node3407045478;Hak Yolu;kebab;Boulevard Saint-Martin;13;48.8680341;2.3605887;False
+node3407049227;Sürpriz Berliner Kebab;kebab;Boulevard Saint-Denis;28;48.869876;2.3530342;False
+node3408837600;O'nan Kebab;kebab;;;48.886412;2.325782;False
+node3414484830;Döni Berliner;kebab;Avenue de Clichy;14;48.8846255;2.327092;False
+node3421390875;Samy's Barbecue;kebab / pancake;;;48.8826829;2.3420679;False
+node3429929585;Saz;kebab;;;48.8700082;2.33494;False
+node3519439132;Lüks kebab;kebab;;;48.8765916;2.3487324;False
+node3561245293;Istanbul Grill;kebab;;;48.8297718;2.3209936;False
+node3588249493;Baobab;kebab;;;48.8617926;2.3492934;False
+node3596314875;Grill Istanbul Kebab;kebab;Rue Michel Chasles;4;48.8463385;2.3740485;False
+node3621407636;Paristanbul;kebab;Rue du Chemin Vert;154;48.8627127;2.3870028;False
+node3621427795;Lüks;kebab;;;48.8772155;2.3697281;False
+node3650935229;Libanessence;kebab;;;48.8615831;2.3414377;False
+node3711131236;Anatolie;kebab;Boulevard Vincent Auriol;;48.8346009;2.3677252;False
+node3873384060;Restaurant Diyar;kebab;;;48.8910894;2.3310974;False
+node3974817297;Restaurant Anatolie;kebab;;;48.8878728;2.3251545;False
+node4132454389;Alesia Food;kebab;Rue d'Alésia;233;48.8320888;2.3128968;False
+node4132454589;Five Chicken;indian / kebab;;;48.8335199;2.309788;False
+node4136600990;Le Berlinois;kebab;;;48.8373119;2.2959519;False
+node4332511492;Adana Kebab;kebab / turkish;Rue de Crimée;197;48.8912833;2.375884;False
+node4352508093;O'32;kebab;Rue de Tolbiac;32;48.8286639;2.373017;False
+node4356548569;Good Time;kebab;;;48.8270857;2.3677812;False
+node4366473578;Restaurant grill du Campus;kebab;;;48.8270044;2.3671634;False
+node4399430995;Antalya;kebab;;;48.8789428;2.3570699;False
+node4415288798;Restaurant Hevi;kebab;Boulevard Vincent Auriol;168;48.8318185;2.3579857;False
+node4416368604;Restaurant Royal;burger / kebab;;;48.8370405;2.3383495;False
+node4424877758;Barak;kebab;;;48.8754774;2.3483102;False
+node4434217890;Buffet Dost;kebab;Rue d'Avron;92;48.8525414;2.405805;False
+node4448519367;Urfa Dürüm;kebab / mediterranean;;;48.8723831;2.3542665;False
+node4546826160;Ze poulet grillé 2;kebab / pizza / sandwich;;;48.8249651;2.3753708;False
+node4612973389;Impact;kebab;Rue du Faubourg du Temple;42;48.8692577;2.3690106;False
+node4794082010;Dosteli;kebab / pizza / turkish;;;48.8529637;2.3975253;False
+node4820458122;Istanbul;kebab;;;48.8395436;2.3379568;False
+node4874157926;Chez Cléopâtre;kebab;;;48.8802568;2.3436035;False
+node4892374721;Turquoise Istanbul;kebab / turkish;;;48.8782149;2.3546402;False
+node4923502121;Ephes 2;kebab;;;48.8847427;2.3698972;False
+node4984367643;Zarma;kebab;;;48.8836074;2.3692464;False
+node4988198446;Sandwich Kebab;kebab;;;48.879035;2.353997;False
+node5014365223;Le Durumier;kebab / seafood / turkish;Rue d'Avron;8;48.8513963;2.3993213;False
+node5024052327;;kebab;Avenue de la Porte Brunet;7;48.8836323;2.3960591;True
+node5026913254;Didim Kebab;kebab;Rue de Crimée;215;48.8923791;2.3746464;False
+node5035357848;Anamour;kebab;;;48.837081;2.3723884;False
+node5120484770;Turkuaz;kebab;Rue de Rome;161;48.8869916;2.3147133;False
+node5124957959;Le Spécial Burger;kebab;;;48.8868822;2.3136095;False
+node5136104649;Boom Burgers;burger / kebab / pizza;;;48.834738;2.3681362;False
+node5170014964;Istanbul Grill;kebab;;;48.8810871;2.3649024;False
+node5183690221;Döner House;kebab;;;48.8372442;2.2790662;False
+node5231458393;Bodrum;kebab;;;48.8787709;2.3625888;False
+node5238364562;Restaurant Ami;kebab;;;48.8755814;2.3572955;False
+node5270612921;Restaurant Sancak;sandwich / lebanese / grill / chicken / kebab / turkish;Rue du Faubourg Saint-Denis;39;48.8712741;2.3533066;False
+node5331096234;Le 32;kebab;;;48.8673326;2.2816898;False
+node5401710621;New Delices;kebab;;;48.8673937;2.2813782;False
+node5431944021;Grill & Kebab;kebab;Rue de Ménilmontant;101;48.8691445;2.3912099;False
+node5467232622;Daily Food;kebab;;;48.8392369;2.2609681;False
+node5548147045;Fast Balard;kebab;;;48.8370562;2.2792648;False
+node5648426071;Naan Stop;kebab;;;48.8882568;2.3244937;False
+node5679779621;Les Orangères;kebab;Rue Saint-Fargeau;53;48.8719898;2.4050776;False
+node5709358022;Efendi Grill House;kebab / chicken;;;48.8947595;2.3818015;False
+node5767486754;La baguette du boucher;kebab;;;48.8730416;2.3803798;False
+node5774500953;L'Escale de la Place;kebab;;;48.8770594;2.3949519;False
+node5846552175;Grill Bosphore;kebab / turkish / sandwich;;;48.8872189;2.3877644;False
+node5887993615;Le Roi du Délice;kebab;;;48.8468934;2.3536819;False
+node5935026259;Kebab Fresh Tacos;kebab;Boulevard de Clichy;28;48.8827045;2.3370162;False
+node5941386588;Falafel Salle au 1er Étage;kebab;Boulevard de Clichy;62;48.8834152;2.3346629;False
+node5955016514;Shön Dürüm Berliner Kebab;kebab;Rue Montorgueil;21;48.8640393;2.3464341;False
+node5955646302;Impact;kebab;Rue Saint-Denis;185;48.866037;2.3506923;False
+node6007337330;Le Djamel;kebab / shawarma / tacos;;;48.8873092;2.3533716;False
+node6010103741;Sole - Mio;pizza / kebab / shawarma / burger / fried_chicken / chicken;;;48.8878716;2.3561008;False
+node6010571952;King Coq;burger / kebab / fried_chicken / chicken;;;48.8868858;2.3513261;False
+node6097031663;La Maison du Kebab;kebab;;;48.8532516;2.3426093;False
+node6098939535;Berliner;kebab;rue Linné;13;48.8444972;2.3545611;False
+node6100664688;Borum;kebab;Avenue de Flandre;80;48.8894885;2.3757673;False
+node6100665119;Grill Akdeniz;kebab;Avenue de Flandre;68;48.888696;2.374742;False
+node6112040861;Özlem;kebab / turkish;;;48.8738986;2.3485691;False
+node6117267571;Kebab Élysée L'Étoile;kebab;;;48.8760337;2.2896736;False
+node6117267577;All Time;kebab / taco / crepe / pizza;;;48.8762745;2.290303;False
+node6287698549;Famous Slice;kebab / pizza;Rue d'Odessa;6;48.8427721;2.3242941;False
+node6388060052;Mac Beni;pizza / kebab / burger;Place de la Chapelle;16;48.8850047;2.3599909;False
+node6438386286;Ô' Cheez;kebab;;;48.8333525;2.2944639;False
+node6542754028;Délice Jussieu;kebab / grec;;;48.8441146;2.3550251;False
+node6544798452;O Berthier;kebab;;;48.8940366;2.3134193;False
+node6563579387;Le Savoureux Kebab;kebab;Boulevard des Batignolles;74;48.8821719;2.3197223;False
+node6577033200;Sürpriz - Berliner Kebab;kebab;Rue Oberkampf;110;48.8659664;2.3790391;False
+node6698785664;Anatolien;kebab;Rue aux Ours;5;48.8629959;2.3520105;False
+node6699385043;Antalya;kebab;;;48.8328934;2.3196996;False
+node6775655995;Gemüse – Berliner Kebap;kebab;Rue Ramey;61;48.8906034;2.345322;False
+node6870500894;O'BK;kebab;Rue Popincourt;19;48.8577575;2.3770155;False
+node7008915397;Paris-Berlin;kebab;Rue de Budapest;1;48.8759853;2.32761;False
+node7023197993;Zelal;kebab;;;48.8912325;2.3193594;False
+node7023204887;Adana;kebab / turkish;;;48.891958;2.318079;False
+node7046855034;Sibel;kebab;;;48.8344212;2.3191918;False
+node7074407592;Galatasaray;kebab;;;48.8969226;2.3455025;False
+node7193057520;Jean-Pierre Kebab;kebab;Rue Jean-Pierre Timbaud;48;48.8663662;2.3726292;False
+node7200192658;Sürpriz;kebab;Rue de la Roquette;5;48.8538738;2.3707317;False
+node7212442336;Chez Ibo;kebab;;;48.8736452;2.3705668;False
+node7218142085;OH Kebab Et Crousti;kebab;Boulevard de l'Hôpital;14;48.8423034;2.3631638;False
+node7223149503;Catacombes Fast Food;kebab;;;48.8295855;2.3344039;False
+node7288815485;Eat and Go;kebab;;;48.8269028;2.3421488;False
+node7370579288;Paristanbul;turkish / kebab;;;48.8948571;2.3278675;False
+node7374672488;O'Mega Food;kebab;;;48.8327826;2.3160997;False
+node7462141285;Gap;kebab;;;48.8362204;2.3487027;False
+node7515771363;La Voie Lactée;kebab / turkish;;;48.8474797;2.3523124;False
+node7615324185;Berliner - Voltaire;kebab;Boulevard Voltaire;134;48.857003;2.3811285;False
+node7615324186;DamDam;kebab;;;48.876522;2.3690372;False
+node7725333205;Kebab Istanbul;kebab;;;48.8805768;2.3173229;False
+node7865917311;Tarboush;kebab;Rue de la Cossonnerie;14;48.8616509;2.3483583;False
+node7899778432;La Bonne Nouvelle;kebab;Rue Poissonnière;44;48.8703668;2.3480119;False
+node7948782803;Délices Saint-Marcel;kebab;;;48.8377277;2.3555116;False
+node7995899114;Les frères des Batignolles;kebab;;;48.8855011;2.319849;False
+node8068619034;Hot snack;kebab / pizza;;;48.8231345;2.3774442;False
+node8281369731;Extra Doner;kebab;Boulevard Barbès;69;48.8906486;2.3493609;False
+node8304573873;Chez l'Ami;kebab / tacos / grill / fried_chicken;Boulevard Barbès;88;48.8906138;2.3498652;False
+node8304765018;Le soleil d'Anatolie;kebab;;;48.870415;2.3705357;False
+node8348527828;Grec Algérien;kebab / chicken / burger / tacos / sandwich;Boulevard Barbès;94;48.8911786;2.3498638;False
+node8372085350;Rapido Legendre;kebab;Rue Legendre;58;48.8851577;2.3160928;False
+node8380364317;Kemer;kebab / sandwich;;;48.8713754;2.3536658;False
+node8380375018;Nefis;kebab / turkish;;;48.87022;2.352759;False
+node8380382817;Alaçati;kebab / turkish;Rue du Faubourg Saint-Denis;7;48.8701351;2.3527105;False
+node8438473044;Le Soleil;kebab;Avenue de Flandre;146;48.8937685;2.3811832;False
+node8488865318;Planet food;kebab;;;48.8707741;2.3771166;False
+node8595703997;Kamer;kebab;Boulevard Barbès;54;48.8878633;2.3498019;False
+node8623309370;Restaurant Soleil d'Anatolie;kebab;;;48.8676305;2.3832647;False
+node8637753872;Diren;kebab / turkish;;;48.8897398;2.3213869;False
+node8665464693;Basis;kebab;Rue de Belleville;79;48.8736604;2.383882;False
+node8691838896;;kebab;;;48.8698341;2.3833325;True
+node8763382362;Le Club;kebab;;;48.835411;2.3858509;False
+node8855964840;Le rencard;kebab;;;48.8314409;2.313655;False
+node8857609298;Paris 13;kebab;;;48.8196076;2.3644444;False
+node8929350226;Nawab;kebab;;;48.8526603;2.406367;False
+node9138338108;Chez les deux amis;mediterranean / kebab;Rue de Ménilmontant;52;48.8681644;2.3879617;False
+node9211033956;Kpital;burger / kebab / pizza;Rue des Pyrénées;317;48.8709059;2.3930448;False
+node9300360182;Elite;kebab;;;48.8814419;2.3400044;False
+node9377049417;Kebab Mina;kebab;;;48.8834904;2.3396106;False
+node9383736461;Resto Beaubourg;bubble_tea / burger / crepe / kebab / pasta / pizza;;;48.8599373;2.3503044;False
+node9385617682;U';kebab / pizza;Avenue d'Ivry;66;48.8244963;2.3643646;False
+node9403756338;Burak;kebab;;;48.8648996;2.3746093;False
+node9426802205;Doner King;kebab / pizza;Avenue Mozart;52;48.855023;2.2695227;False
+node9428533045;Antalya;kebab;;;48.8362642;2.3918668;False
+node9433205930;La Fringale;kebab;;;48.8971476;2.3286503;False
+node9434732113;Full Moon;kebab;;;48.8955482;2.3173601;False
+node9481401462;Pizza Yolo;pizza / burger / kebab / sandwich;;;48.8877211;2.3249031;False
+node9503337717;Berliner - Saint Honoré;kebab;Rue Gomboust;10;48.8674015;2.3328036;False
+node9530731491;Grill Plaisance;kebab;;;48.8320028;2.3138466;False
+node9558811817;Restaurant MBH Iris;grill / kebab;;;48.8768467;2.3421175;False
+node9579610789;Arham's Food;kebab;;;48.8415798;2.3381317;False
+node9587552538;Gems;kebab / frite / burger;Rue du Faubourg Saint-Antoine;102;48.8510625;2.3765909;False
+node9587552539;Urban Grill;kebab;Rue du Faubourg Saint-Antoine;104;48.8510201;2.3768062;False
+node9695226073;2Z Resto;kebab;Avenue Jean Jaurès;36;48.883388;2.3731757;False
+node9788520435;Fresh Kebab;pancake / crepe / kebab;;;48.8537176;2.3386079;False
+node9801587923;O'Djerba;kebab / pizza;;;48.8333557;2.2896014;False
+node9807521818;Istanbul Grill;kebab;;;48.8583909;2.3457644;False
+node9831796326;Berliner - Joubert;kebab;Rue Joubert;16;48.8756787;2.3308929;False
+node9831796329;Berliner - Pasteur;kebab;Boulevard Pasteur;20;48.8426833;2.3123317;False
+node9843859459;Jannat;kebab / burger;;;48.8406359;2.3448145;False
+node9920097650;Meister;kebab;;;48.8449953;2.3211895;False
+node9924537227;Sandwicherie Grec;kebab;;;48.832415;2.3033528;False
+node9968289617;Mac Food;kebab;;;48.8594622;2.3761628;False
+node9974619763;Opera Food;kebab;;;48.8690983;2.3323918;False
+node10074050320;Pacha Grill;kebab;;;48.8275848;2.3150293;False
+node10089952627;Paristanbul;kebab;Rue des Petits Carreaux;37;48.8677193;2.347257;False
+node10125185441;Chez Copain;kebab / greek;Rue de l'École Polytechnique;4;48.8475155;2.3482226;False
+node10174735537;L'Escale de Plaisance;kebab;Rue de l'Ouest;149;48.8322814;2.3130703;False
+node10206905589;Owit;kebab / burger;;;48.8287921;2.3168282;False
+node10222519337;Kuisinistan;kebab;Rue de Palestro;37;48.8668625;2.3521686;False
+node10313185118;Mac Doner;kebab;;;48.847739;2.3274035;False
+node10580941367;so good;kebab / burger / tacos / pizza;Rue Frémicourt;32;48.8475193;2.2996953;False
+node10609138981;Restaurant Krystal;kebab;;;48.8396055;2.3940164;False
+node10676987728;Berliner les Halles;kebab;Porte Berger;101;48.8622815;2.3435354;False
+node10755488786;Süper Döner;kebab;;;48.8371826;2.3600953;False
+node10858087414;Dunya;kebab;;;48.8861279;2.3822826;False
+node10858098262;Taksim;kebab;;;48.8875115;2.3889568;False
+node10858112401;Music lunch;kebab / pizza;;;48.8882551;2.3917496;False
+node10912955186;House of Food;kebab;;;48.8272522;2.3707248;False
+node10940357141;Sürpriz;kebab;;;48.8822896;2.3337625;False
+node11049728015;Restaurant Pixexpress;kebab;;;48.8749044;2.3956391;False
+node11080865562;Bâb;kebab;;;48.8750049;2.3130858;False
+node11160270204;Impact Berliner Kebap;german / kebab;Rue du Chemin Vert;119;48.8618058;2.3829859;False
+node11232454312;Oasis Géode;kebab;;;48.896886;2.3843577;False
+node11232454320;Saray Istanbul;kebab;;;48.8974747;2.3849691;False
+node11283106831;Nawab;kebab;;;48.8824581;2.367089;False
+node11298159019;3 frères;kebab;;;48.8832214;2.3956053;False
+node11301716769;Best chicken house;burger / chicken / grill / kebab / pizza;Rue des Pyrénées;105;48.8555776;2.4050636;False
+node11340443730;Beykoz;kebab;;;48.875289;2.3256614;False
+node11434890033;Galerie Kebab;kebab;;;48.874673;2.3317405;False
+node11503924570;Los Brothers;kebab / burger / sandwich;Rue Saint-Denis;73;48.8616376;2.3489889;False
+node11647032990;Kebab House;kebab;Rue de Charonne;89;48.8540794;2.3823062;False
+node11665570042;Bab-Up Paris;burger / kebab / donut;;;48.8953818;2.3626744;False
+node11726690770;Das Happy;kebab;;;48.8929648;2.3419255;False
+node11730073845;Biyo Dürüm;kebab / turkish;Rue du Faubourg Saint-Antoine;144;48.8503895;2.3798244;False
+node11862577168;Meister;kebab;;;48.8877645;2.3799817;False
+node11946028339;Le Berlinois;kebab;;;48.8949463;2.3409165;False
+node12042448669;Istanbul;kebab;;;48.8501392;2.3833599;False
+node12100372911;Goa Kebab Fusion;kebab;Rue des Maraîchers;2;48.8529207;2.4066656;False
+node12327600971;Restaurant Elite;kebab;;;48.8568543;2.396144;False
+node12327600975;Kascroute;kebab;;;48.8567617;2.395163;False
+node12344793580;Restaurant KB9;kebab;;;48.8939458;2.3736452;False
+node12401957101;L'atelier du Kebab;kebab;Rue Pelleport;119;48.8716086;2.3984017;False
+node12643565735;The King;kebab;;;48.8886592;2.3474793;False
+node12647813081;Nassim;kebab;;;48.87635;2.348618;False
+node12801035766;Paristanbul;kebab;;;48.8865762;2.3474385;False
+node12847338882;Dorum Istanbul;kebab;Avenue Philippe Auguste;3;48.8496482;2.3948765;False
+node12918742092;L’Amour du Kebab;kebab;;;48.8700543;2.352974;False
+node12918909580;Cappadoce;kebab;;;48.8985251;2.3288446;False
+node12951461876;Graiky;kebab / african;Rue de Madagascar;12;48.8352361;2.3976952;False
+node12980412908;Chicken Rapido;pizza / tacos / burger / kebab / chicken;;;48.8766896;2.4072945;False
+node12991840941;Grill Marmara;kebab;;;48.8921319;2.3790849;False
+node13002259702;Naan Nation;kebab;Boulevard Voltaire;275;48.8496217;2.3942865;False
+node13016156601;Apollon Restaurant;kebab;;;48.8738455;2.3549004;False
+node13283050130;Pizza Grill Istanbul;kebab / mediterranean;;;48.8726297;2.3544192;False
+node13322326307;Robin Food;kebab;;;48.8502208;2.382094;False
+node13413547680;Ankara;kebab;;;48.8477594;2.3874095;False
+node13462994418;Frères des Batignoles;kebab;Rue de Clignancourt;8;48.8842615;2.3472334;False
+node13484741291;Roots of Berlin;kebab;;;48.8367882;2.4075926;False
+node13523913001;Streaters;kebab;Rue des Pyrénées;39;48.8506041;2.4062394;False
+node13592453301;Mehmet;kebab;;;48.8895817;2.345986;False
+node13786877401;Monsieur Kebab;kebab;Rue Cavé;32;48.88681;2.3538959;False
+node13805428728;Urfa kebab;kebab;;;48.829868;2.3517772;False
+node13807106702;TURKITCH;kebab / turkish;Rue Ordener;93;48.8918914;2.3471882;False
+node13850157602;Naan Stop Charenton;indian / kebab / steak_house;;;48.837422;2.3908876;False
+node13946164066;Sorbonne Eats;kebab;;;48.8445077;2.4024673;False
+node14099804901;Le Cristal 1981;kebab;Rue de Mazagran;2;48.8701989;2.351261;False
+node14133021453;;kebab / burger;;;48.8573821;2.304779;True
+node14136708814;S-Y Resto;kebab;;;48.8845921;2.3546066;False
+node14159774532;Space lunch;kebab;;;48.8467067;2.3019072;False
+node14231319812;El Magrous;kebab;Boulevard Gouvion-Saint-Cyr;48;48.8813386;2.2854004;False
+node14305866299;La Cascade Istanbul;kebab;;;48.8943854;2.3476251;False
+way259655407;Le Rencard;kebab / pizza;;;48.8380567;2.3599624;False
