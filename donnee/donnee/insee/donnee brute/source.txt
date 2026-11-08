@@ -1,0 +1,8 @@
+Jeu de donnees : Revenus, pauvrete et niveau de vie en 2021 - donnees au carreau de 200 m (Filosofi 2021)
+Producteur     : Insee (publication du 12/02/2026)
+Licence        : Licence Ouverte (Etalab)
+Page           : https://www.insee.fr/fr/statistiques/8735162
+URL            : https://www.insee.fr/fr/statistiques/fichier/8735162/Filosofi2021_carreaux_200m_csv.zip
+Telecharge le  : 2026-11-08 14:31 UTC
+Taille         : 91614618 octets
+SHA-256        : 5935efb1b734ee49e2335bd546b18b8086cd718ebb8e6edc4cf70a89554ea8a3

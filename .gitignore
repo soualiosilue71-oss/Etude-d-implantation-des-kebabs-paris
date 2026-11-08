@@ -228,3 +228,8 @@ _rendu/
 *.log
 *.aux
 *.pdf
+
+# Zip brut Insee (92 Mo, trop gros pour GitHub) : le retelecharger avec script_collecte_insee.py
+Filosofi2021_carreaux_200m_csv.zip
+# Cache de Quarto
+.quarto/
