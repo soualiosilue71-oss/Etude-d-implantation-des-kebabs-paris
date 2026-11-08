@@ -18,6 +18,7 @@ donnee/
       donnee traiter/       1 csv propre + 1 script de nettoyage + limites (+ README des lignes retirées)
   donnee fusionner/         fusion OSM + kebab-frites : csv, script, limites
   controle_fusions/         contrôle manuel d'un échantillon de fusions incertaines
+rapport/                    rapport Quarto (20 pages maximum), voir rapport/README.md
 ```
 
 ## Ordre de traitement
@@ -46,4 +47,4 @@ Parmi les 194 fusions, **90 sont incertaines** (noms différents, à moins de 15
 - **OpenStreetMap** (API Overpass) : © les contributeurs d'OpenStreetMap, licence ODbL.
 - **SNCF Open Data**, jeu « Gares de voyageurs » (SNCF Gares & Connexions) : licence ODbL.
 - **Base Adresse Nationale** (api-adresse.data.gouv.fr) : géocodage des adresses de kebab-frites, Licence Ouverte (Etalab).
-- **kebab-frites.com** : données relevées le 2 novembre 2026, **à usage pédagogique uniquement**. Les conditions du site interdisent la redistribution : les pages HTML d'origine (`page html/`) ne sont pas publiées (voir `.gitignore`), et ce dépôt doit rester privé tant que ce point n'est pas réglé.
+- **kebab-frites.com** : données relevées le 4 novembre 2026, **à usage pédagogique uniquement**. Les conditions du site interdisent la redistribution : les pages HTML d'origine (`page html/`) ne sont pas publiées (voir `.gitignore`), et ce dépôt doit rester privé tant que ce point n'est pas réglé.

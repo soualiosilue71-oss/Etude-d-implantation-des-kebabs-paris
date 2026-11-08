@@ -221,3 +221,10 @@ __marimo__/
 
 # Pages HTML brutes de kebab-frites.com : redistribution interdite par les conditions du site
 page html/
+
+# Rapport : PDF compile et fichiers temporaires
+_rendu/
+*_files/
+*.log
+*.aux
+*.pdf

@@ -1,0 +1,200 @@
+---
+title: "Étude statistique de l'implantation des kebabs à Paris"
+subtitle: "Répartition spatiale et fractures socio-spatiales de la ville"
+lang: fr
+format:
+  pdf:
+    documentclass: article
+    output-file: SILUE_PAMPA_rapport_SAE303EMS01.pdf
+    papersize: a4
+    # Mise en page de la charte de l'IUT : marges 3 cm à gauche, 2 cm ailleurs ;
+    # texte en Times New Roman 12 pt, titres et légendes en Arial
+    geometry: "left=3cm, right=2cm, top=2cm, bottom=2cm"
+    fontsize: 12pt
+    mainfont: Times New Roman
+    sansfont: Arial
+    number-sections: true
+    colorlinks: true
+    linkcolor: black
+    include-in-header:
+      text: |
+        \usepackage{graphicx}
+        \usepackage{xcolor}
+        \definecolor{bleunuit}{HTML}{1F3864}
+        \usepackage{newunicodechar}
+        \newunicodechar{‑}{-}
+        \definecolor{bleu2}{HTML}{2E5597}
+        \definecolor{bleu3}{HTML}{4472C4}
+        \usepackage{titlesec}
+        \titleformat*{\section}{\Large\bfseries\sffamily\color{bleunuit}}
+        \titleformat*{\subsection}{\large\bfseries\sffamily\color{bleu2}}
+        \titleformat*{\subsubsection}{\normalsize\bfseries\sffamily\color{bleu3}}
+        \usepackage{caption}
+        \captionsetup{font={sf,small}}
+        \usepackage{fancyhdr}
+        \pagestyle{fancy}
+        \fancyhf{}
+        \renewcommand{\headrulewidth}{0pt}
+        \fancyfoot[C]{\sffamily\fontsize{8}{10}\selectfont\thepage}
+        \fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\sffamily\fontsize{8}{10}\selectfont\thepage}}
+    # La page de garde vient de l'ancien rapport (SAE_MENER_KEBAB_V2).
+    include-before-body: page_de_garde.tex
+    template-partials:
+      - title.tex
+bibliography: references.bib
+---
+
+```{=latex}
+\clearpage
+\renewcommand{\contentsname}{Sommaire}
+{\titleformat*{\section}{\Large\bfseries\sffamily}
+\tableofcontents}
+\clearpage
+```
+
+# Introduction
+
+Une chaîne de vulgarisation cartographique a constitué une base de plus de 600 restaurants de kebab parisiens pour interroger la répartition spatiale de ce commerce et la mettre en regard de variables socio-démographiques [@pennors2025]. En parallèle, le dicton « plus c'est près de la gare, moins le kebab est bon » a suscité des tentatives de vérification statistique, aux résultats mitigés et aux choix de méthode discutés [@pae2025; @osm3000_2025].
+
+Ce projet reprend ce cas comme une étude statistique appliquée. Il répond à la problématique suivante :
+
+> **Comment expliquer la répartition spatiale des kebabs à Paris, et cette répartition permet-elle de révéler d'autres fractures socio-spatiales de la ville ?**
+
+Elle se décline en cinq sous-questions :
+
+1. Les kebabs se répartissent-ils de façon homogène sur le territoire parisien ? Peut-on caractériser statistiquement les zones de forte et de faible densité ?
+2. Cette répartition est-elle corrélée à la densité de population, à la structure par âge, au taux de logement social et au revenu des ménages ?
+3. La proximité d'une gare influence-t-elle la densité de kebabs alentour, et éventuellement leur note ?
+4. Existe-t-il une fracture Est-Ouest ou centre-périphérie statistiquement significative ?
+5. (Ouverture) Le dicton « près de la gare, moins bon » est-il statistiquement défendable ?
+
+Nous formulons une hypothèse par sous-question :
+
+- **H1** : les kebabs ne sont pas répartis au hasard, mais regroupés dans quelques quartiers.
+- **H2** : ils sont plus nombreux dans les quartiers denses, jeunes et modestes.
+- **H3** : ils sont plus nombreux près des gares, où passent beaucoup de voyageurs.
+- **H4** : l'est et le centre de Paris en comptent plus que l'ouest et la périphérie.
+- **H5** : les kebabs proches d'une gare sont moins bien notés.
+
+Le projet est mené en binôme par SILUE Soualio et PAMPA Emmanuel, sous la supervision de M. Sébastien PINEL. La répartition des tâches figure dans le diagramme de Gantt prévisionnel (annexe 1). **[À COMPLÉTER : espace de travail commun.]**
+
+# Présentation de l'article scientifique
+
+**[À COMPLÉTER : objectif, méthode, résultats avec une figure commentée, discussion.]**
+
+# Données, méthodologie et limites
+
+## Périmètre
+
+L'étude porte sur Paris intra-muros, soit les 20 arrondissements, découpés en une grille de carreaux de 200 m de côté. C'est la taille des données carroyées de l'Insee, qui se relient ainsi directement aux kebabs. Les carreaux ayant tous la même surface (4 ha), les densités sont comparables, et ils sont assez nombreux pour des tests statistiques, contrairement aux 20 arrondissements.
+
+Cette taille a été fixée avant toute analyse. Elle a des limites : la plupart des carreaux ne contiennent aucun kebab, des carreaux voisins se ressemblent, et les résultats peuvent dépendre du quadrillage. Les analyses principales seront donc refaites avec des carreaux de 400 m, 600 m et 1 km, obtenus en regroupant exactement les carreaux de 200 m.
+
+## Sources
+
+Aucune base officielle ne recense les kebabs de Paris. Nous avons donc croisé deux sources, complétées par la liste officielle des gares.
+
+| Données | Source | Contenu brut | Date |
+|---------|--------|--------------|------|
+| Kebabs (1) | OpenStreetMap, API Overpass [@osm] | 351 lieux dont la cuisine évoque le kebab, avec coordonnées | 2 novembre 2026 |
+| Kebabs (2) | kebab-frites.com [@kebabfrites] | 638 fiches parisiennes : adresse, note, nombre d'avis | 4 novembre 2026 |
+| Géocodage | Base Adresse Nationale [@ban] | coordonnées des adresses kebab-frites | 8 novembre 2026 |
+| Gares | SNCF Open Data, « Gares de voyageurs » | 2 792 gares de France, avec catégorie | 8 novembre 2026 |
+
+: Sources des données.
+
+Chaque source suit le même circuit : le fichier brut est gardé tel quel avec le script qui l'a téléchargé ; un script de nettoyage repart de ce brut et produit un seul fichier propre, accompagné de ses limites. Tous les scripts sont relançables et redonnent le même résultat (annexe 2).
+
+## Construction des bases
+
+**OpenStreetMap.** Nous avons demandé les objets de Paris dont le champ cuisine contient kebab, kebap, doner, döner, shawarma ou gyros, soit 351 lieux. Le nettoyage en exclut 13 : 3 doublons (même nom, à moins de 10 m), un salon de coiffure, une crêperie, un restaurant italien, 4 restaurants libanais ou de shawarma, et 3 lieux qu'un premier nettoyage avait retirés sans motif documenté. Il reste **338 lieux**, dont 3 sans nom.
+
+**kebab-frites.com.** Le fichier `robots.txt` du site interdit le dossier `/lib/`, utilisé par le bouton « Voir les N suivants » : nous l'avons respecté. La liste des fiches vient du plan du site (*sitemap*), qui en contient 9 267 en France, dont 638 à Paris, téléchargées avec une pause de 1,5 seconde entre deux requêtes. Le nettoyage retire une fiche située à Sevran, harmonise les adresses, puis les géocode avec la Base Adresse Nationale. Une fiche est gardée si son score est d'au moins 0,7, ou d'au moins 0,5 avec le même numéro et le même code postal que le site : 5 fiches, mal ou pas localisées, sont retirées. Il reste **632 fiches**, dont 592 localisées au numéro et 40 seulement à la rue.
+
+**Gares.** Sur les 2 792 gares SNCF, 27 sont à Paris. Les 7 grandes gares (Nord, Est, Lyon, Austerlitz, Montparnasse, Saint-Lazare, Bercy) ont été fixées avant l'analyse ; ce sont exactement les 7 gares parisiennes que la SNCF classe d'intérêt national (catégorie A).
+
+**Fusion.** Pour ne pas compter deux fois un même kebab, un lieu OpenStreetMap et une fiche kebab-frites sont considérés comme un même établissement selon trois règles, fixées avant de voir les résultats :
+
+- noms ressemblants et moins de 50 m (règle « nom ») ;
+- noms différents mais moins de 15 m (règle « distance »), fusion marquée incertaine ;
+- noms ressemblants dans la même rue et moins de 200 m (règle « nom et rue »), fusion marquée incertaine.
+
+Les noms sont comparés sans accents ni mots généraux (kebab, restaurant…). Chaque lieu n'est utilisé qu'une fois, les paires les plus proches d'abord, et une fiche localisée seulement à la rue ne fusionne que par le nom. La position retenue est celle de kebab-frites si elle est précise, sinon celle d'OpenStreetMap ; la note vient de kebab-frites.
+
+| Étape | Kebabs |
+|-------|--------|
+| Présents dans les deux sources | 194 |
+| dont fusion par le nom (sûre) | 104 |
+| dont fusion par la distance (incertaine) | 90 |
+| Seulement dans OpenStreetMap | 144 |
+| Seulement sur kebab-frites | 438 |
+| **Total** | **776** |
+| dont localisés précisément | 737 |
+| Avec au moins un avis (base utilisée pour étudier les notes) | **365** |
+| dont localisés précisément | 345 |
+
+: Composition de la base des kebabs.
+
+La règle « nom et rue » n'a produit aucune fusion. Onze kebabs sont signalés comme doublons possibles (adresses partagées par deux fiches kebab-frites, et un lieu OpenStreetMap présent deux fois) : ils sont conservés.
+
+## Contrôle qualité
+
+Un échantillon de 30 fusions incertaines sur 90, tirées au hasard avec une graine fixe, est vérifié à la main sur Google Maps. Le critère a été fixé avant le contrôle : si au moins 24 des 30 couples (80 %) désignent le même local, la règle des 15 m est conservée ; si 17 ou moins (moins de 60 %), le seuil passe à 5 m ; entre les deux, les 90 fusions sont contrôlées une par une. Avec 30 couples, la proportion est estimée à environ ± 12 points.
+
+**[À COMPLÉTER : résultat du contrôle (X couples sur 30) et décision sur la règle.]**
+
+## Limites
+
+**Collecte.** Les 638 fiches de kebab-frites forment un échantillon, pas un recensement : elles mesurent la présence sur le site, avec sa propre définition du kebab, et un établissement absent du plan du site nous échappe. Les conditions d'utilisation du site interdisent le *scraping* : ces données restent à usage pédagogique, sans redistribution. OpenStreetMap est une carte collaborative, de couverture inégale selon les quartiers, où un commerce fermé peut rester tant que personne ne l'a retiré. La liste SNCF ne mesure pas le trafic, et n'inclut ni le métro ni les gares RER seulement gérées par la RATP.
+
+**Qualité des informations.** Rien ne garantit qu'un établissement listé est ouvert : 8 fiches kebab-frites portent un commentaire signalant une fermeture. Sur les 632 fiches, 267 n'ont aucun avis ; les 365 autres reposent sur peu d'avis (médiane de 3), déclaratifs et non vérifiés.
+
+**Nettoyage.** Les règles de score du géocodage et la liste des 13 lieux OpenStreetMap exclus ont été précisées après avoir vu les données : leurs seuils restent arbitraires, et les fiches retirées sont peut-être de vrais kebabs, ce qui entraîne une légère sous-estimation. Les 40 fiches localisées seulement à la rue sont trop imprécises pour un carreau de 200 m.
+
+**Fusion.** Deux commerces voisins peuvent être fusionnés à tort par la règle des 15 m, ce qui sous-estime le nombre de kebabs ; à l'inverse, 7 paires de noms ressemblants restent séparées faute de remplir une règle, ce qui le surestime. Si les 90 fusions incertaines étaient toutes fausses, le total passerait de 776 à 866. Les deux sources ne se recouvrent que partiellement (194 kebabs sur 776), et les notes n'existent que pour les kebabs présents sur kebab-frites : la base de 365 kebabs notés n'inclut aucun kebab présent seulement dans OpenStreetMap.
+
+# Répartition spatiale des kebabs
+
+**[À COMPLÉTER : étape 2.]**
+
+# Facteurs explicatifs
+
+**[À COMPLÉTER : étapes 3 et 4.]**
+
+# Discussion critique des résultats
+
+**[À COMPLÉTER.]**
+
+# Conclusion
+
+**[À COMPLÉTER.]**
+
+# Bibliographie {.unnumbered}
+
+::: {#refs}
+:::
+
+# Annexes {.unnumbered}
+
+## Annexe 1 – Diagramme de Gantt {.unnumbered}
+
+![Diagramme de Gantt prévisionnel, établi le 4 novembre 2026, en cours de projet.](images/diagramme_gantt.png){width=100%}
+
+## Annexe 2 – Code source {.unnumbered}
+
+Le code et les données (sauf les pages HTML de kebab-frites) sont dans un dépôt GitHub privé, dossier `Etape 1/donnee`. Chaque dossier `donnee traiter` contient aussi un fichier de limites détaillé.
+
+| Étape | Script | Dossier |
+|---------|------------|------------|
+| Récolte OpenStreetMap | `script_recolte.py` | `base kebab_oms/donnee brute` |
+| Nettoyage OpenStreetMap | `script_nettoyage_osm.py` | `base kebab_oms/donnee traiter` |
+| Téléchargement kebab-frites | `script_kebab_brute.py` | `base_kebab_frite/donnee brute` |
+| Nettoyage et géocodage kebab-frites | `script_nettoyage_kebabfrites.py` | `base_kebab_frite/donnee traiter` |
+| Collecte des gares SNCF | `script_collecte_gares.py` | `gare/donnee brute` |
+| Nettoyage des gares | `script_nettoyage_gares.py` | `gare/donnee traiter` |
+| Fusion | `script_fusion.py` | `donnee fusionner` |
+| Échantillon de contrôle | `script_echantillon.py` | `controle_fusions` |
+
+: Scripts de l'étape 1.
+
+**[À COMPLÉTER : lien vers le code source.]**

@@ -1,4 +1,4 @@
-% Le modèle Quarto appelle toujours \maketitle (le titre automatique).
-% On le neutralise : « \maketitle ne fait plus rien ».
-% Notre vraie page de garde est dans page_de_garde.tex.
+% Titre automatique désactivé : on utilise page_de_garde.tex.
+% Le modèle de Quarto appelle quand même \maketitle ; on le neutralise,
+% sinon LaTeX s'arrête avec l'erreur « No \title given ».
 \let\maketitle\relax
