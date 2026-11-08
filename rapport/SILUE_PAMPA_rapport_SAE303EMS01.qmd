@@ -92,14 +92,16 @@ Cette taille a été fixée avant toute analyse. Elle a des limites : la plupart
 
 ## Sources
 
-Aucune base officielle ne recense les kebabs de Paris. Nous avons donc croisé deux sources, complétées par la liste officielle des gares.
+Aucune base officielle ne recense les kebabs de Paris. Nous avons donc croisé deux sources, complétées par la liste officielle des gares, les données carroyées de l'Insee et les contours des arrondissements.
 
 | Données | Source | Contenu brut | Date |
 |---------|--------|--------------|------|
 | Kebabs (1) | OpenStreetMap, API Overpass [@osm] | 351 lieux dont la cuisine évoque le kebab, avec coordonnées | 2 novembre 2026 |
 | Kebabs (2) | kebab-frites.com [@kebabfrites] | 638 fiches parisiennes : adresse, note, nombre d'avis | 4 novembre 2026 |
 | Géocodage | Base Adresse Nationale [@ban] | coordonnées des adresses kebab-frites | 8 novembre 2026 |
-| Gares | SNCF Open Data, « Gares de voyageurs » | 2 792 gares de France, avec catégorie | 8 novembre 2026 |
+| Gares | SNCF Open Data, « Gares de voyageurs » [@sncf_gares] | 2 792 gares de France, avec catégorie | 8 novembre 2026 |
+| Population, revenus | Insee, Filosofi 2021, carreaux de 200 m [@insee_filosofi2021] | 2 298 582 carreaux habités de France métropolitaine | 8 novembre 2026 |
+| Arrondissements | Paris Open Data, version 2016 [@paris_arrondissements] | contours des 20 arrondissements | 8 novembre 2026 |
 
 : Sources des données.
 
@@ -137,6 +139,24 @@ Les noms sont comparés sans accents ni mots généraux (kebab, restaurant…). 
 
 La règle « nom et rue » n'a produit aucune fusion. Onze kebabs sont signalés comme doublons possibles (adresses partagées par deux fiches kebab-frites, et un lieu OpenStreetMap présent deux fois) : ils sont conservés.
 
+**Données de l'Insee.** Les données Filosofi 2021 décrivent les habitants de chaque carreau habité de 200 m : population, ménages, ménages pauvres, niveau de vie, logements sociaux et tranches d'âge. Nous gardons les **2 170 carreaux** qui touchent une commune parisienne, dont 248 à cheval sur une commune voisine et 149 dont les valeurs sont estimées par l'Insee au titre du secret statistique. Le centre de chaque carreau est converti en longitude et latitude, ce qui place 774 des 776 kebabs dans un carreau habité. Cinq taux sont calculés à partir des colonnes de l'Insee : part des 18-24 ans, part des moins de 25 ans, logements sociaux par ménage, taux de pauvreté et niveau de vie moyen. Ces carreaux comptent 2 055 150 habitants, contre 2 103 778 selon la population légale.
+
+**Arrondissements.** Pour décrire Paris, les carreaux sont aussi regroupés par arrondissement, à partir des contours de la Ville de Paris. Ranger chaque carreau dans l'arrondissement de son centre laissait de côté 139 carreaux de bord (82 154 habitants) et gonflait certains petits arrondissements (+7 % pour le 3e). Après avoir constaté ce problème, nous avons réparti les habitants de chaque carreau **au prorata de sa surface** dans chaque arrondissement, en supposant les habitants répartis uniformément dans le carreau. Les 20 arrondissements comptent alors 1 979 858 habitants, soit 5,9 % de moins que la population légale ; 14 d'entre eux sont à moins de 7 % de leur population légale.
+
+| Arrondissement | 1er | 2e | 3e | 4e | 5e | 6e | 7e | 8e | 9e | 10e |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Densité (hab./km²) | 8 464 | 19 215 | 25 985 | 14 957 | 17 332 | 14 542 | 11 188 | 9 640 | 25 071 | 28 588 |
+| Niveau de vie (k€) | 42,2 | 40,3 | 40,7 | 39,9 | 41,6 | 48,6 | 51,6 | 50,0 | 42,9 | 34,3 |
+
+| Arrondissement | 11e | 12e | 13e | 14e | 15e | 16e | 17e | 18e | 19e | 20e |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Densité (hab./km²) | 36 397 | 8 316 | 23 301 | 21 132 | 25 239 | 9 632 | 27 349 | 26 404 | 25 379 | 30 525 |
+| Niveau de vie (k€) | 34,5 | 34,0 | 29,5 | 34,3 | 37,4 | 48,1 | 40,3 | 29,9 | 26,9 | 27,4 |
+
+: Densité et niveau de vie moyen annuel par arrondissement (Insee, Filosofi 2021, habitants répartis au prorata de la surface des carreaux).
+
+Une carte interactive du dépôt permet d'explorer ces données par carreau ou par arrondissement.
+
 ## Contrôle qualité
 
 Un échantillon de 30 fusions incertaines sur 90, tirées au hasard avec une graine fixe, est vérifié à la main sur Google Maps. Le critère a été fixé avant le contrôle : si au moins 24 des 30 couples (80 %) désignent le même local, la règle des 15 m est conservée ; si 17 ou moins (moins de 60 %), le seuil passe à 5 m ; entre les deux, les 90 fusions sont contrôlées une par une. Avec 30 couples, la proportion est estimée à environ ± 12 points.
@@ -150,6 +170,8 @@ Un échantillon de 30 fusions incertaines sur 90, tirées au hasard avec une gra
 **Qualité des informations.** Rien ne garantit qu'un établissement listé est ouvert : 8 fiches kebab-frites portent un commentaire signalant une fermeture. Sur les 632 fiches, 267 n'ont aucun avis ; les 365 autres reposent sur peu d'avis (médiane de 3), déclaratifs et non vérifiés.
 
 **Nettoyage.** Les règles de score du géocodage et la liste des 13 lieux OpenStreetMap exclus ont été précisées après avoir vu les données : leurs seuils restent arbitraires, et les fiches retirées sont peut-être de vrais kebabs, ce qui entraîne une légère sous-estimation. Les 40 fiches localisées seulement à la rue sont trop imprécises pour un carreau de 200 m.
+
+**Données de l'Insee.** Les données datent de 2021, cinq ans avant le relevé des kebabs. Elles ne comptent que les ménages fiscaux : l'écart d'environ 6 % avec la population légale, plus fort dans le 6e (−22,5 %), le 5e (−20,3 %), le 18e, le 14e et le 4e (environ −13 %), viendrait des personnes vivant en communauté (résidences étudiantes, foyers) et des sans-domicile, et du fait que la population légale comparée n'est pas du même millésime ; cette explication n'est pas vérifiée. Les valeurs des carreaux estimés et les taux des carreaux peu peuplés sont instables. La répartition au prorata suppose les habitants uniformément répartis dans chaque carreau, et a été choisie après avoir vu les défauts de la première règle. Enfin, les bois de Boulogne et de Vincennes écrasent la densité du 16e et du 12e.
 
 **Fusion.** Deux commerces voisins peuvent être fusionnés à tort par la règle des 15 m, ce qui sous-estime le nombre de kebabs ; à l'inverse, 7 paires de noms ressemblants restent séparées faute de remplir une règle, ce qui le surestime. Si les 90 fusions incertaines étaient toutes fausses, le total passerait de 776 à 866. Les deux sources ne se recouvrent que partiellement (194 kebabs sur 776), et les notes n'existent que pour les kebabs présents sur kebab-frites : la base de 365 kebabs notés n'inclut aucun kebab présent seulement dans OpenStreetMap.
 
@@ -192,8 +214,13 @@ Le code et les données (sauf les pages HTML de kebab-frites) sont dans un dép�
 | Nettoyage et géocodage kebab-frites | `script_nettoyage_kebabfrites.py` | `base_kebab_frite/donnee traiter` |
 | Collecte des gares SNCF | `script_collecte_gares.py` | `gare/donnee brute` |
 | Nettoyage des gares | `script_nettoyage_gares.py` | `gare/donnee traiter` |
+| Collecte des données Insee | `script_collecte_insee.py` | `insee/donnee brute` |
+| Nettoyage des données Insee | `script_nettoyage_insee.py` | `insee/donnee traiter` |
+| Collecte des arrondissements | `script_collecte_arrondissements.py` | `arrondissements/donnee brute` |
+| Tableau des arrondissements | `script_nettoyage_arrondissements.py` | `arrondissements/donnee traiter` |
 | Fusion | `script_fusion.py` | `donnee fusionner` |
 | Échantillon de contrôle | `script_echantillon.py` | `controle_fusions` |
+| Carte interactive | `script_carte_insee.py` | `visualisation` (dossier `Etape 1`) |
 
 : Scripts de l'étape 1.
 

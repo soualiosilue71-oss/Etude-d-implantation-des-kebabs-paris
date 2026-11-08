@@ -15,11 +15,12 @@ donnee/
     base_kebab_frite/       fiches du site kebab-frites.com
     gare/                   gares de voyageurs SNCF
     insee/                  données carroyées Insee (carreaux de 200 m)
+    arrondissements/        contours des 20 arrondissements et tableau par arrondissement
       donnee brute/         fichier téléchargé tel quel + script de collecte (+ limites de la collecte)
       donnee traiter/       1 csv propre + 1 script de nettoyage + limites (+ README des lignes retirées)
   donnee fusionner/         fusion OSM + kebab-frites : csv, script, limites
   controle_fusions/         contrôle manuel d'un échantillon de fusions incertaines
-visualisation/              carte interactive des carreaux Insee (fichier .html)
+visualisation/              carte interactive des carreaux Insee et des arrondissements (fichier .html)
 rapport/                    rapport Quarto (20 pages maximum), voir rapport/README.md
 ```
 
@@ -43,6 +44,7 @@ Tous les scripts sont en Python, sans bibliothèque à installer, avec des chemi
 | `gares_paris_propre.csv` (SNCF, propre) | 27 gares de Paris, dont 7 grandes gares |
 | `Filosofi2021_carreaux_200m_csv.zip` (Insee, brut) | 2 298 582 carreaux en France métropolitaine (non versionné, voir plus bas) |
 | `carreaux_paris_200m.csv` (Insee, propre) | 2 170 carreaux touchant Paris (248 à cheval sur une commune voisine), 2 055 150 habitants |
+| `arrondissements_paris_propre.csv` (arrondissements) | 20 arrondissements ; habitants des carreaux répartis au prorata de la surface : 1 979 858 (−5,9 % par rapport à la population légale) |
 | `kebabs_fusion.csv` (fusion) | **776 kebabs** : 194 dans les deux sources, 144 seulement OSM, 438 seulement kebab-frites |
 
 Parmi les 194 fusions, **90 sont incertaines** (noms différents, à moins de 15 m) et sont en cours de contrôle manuel sur un échantillon de 30 (`controle_fusions/`).
@@ -51,6 +53,7 @@ Parmi les 194 fusions, **90 sont incertaines** (noms différents, à moins de 15
 - **OpenStreetMap** (API Overpass) : © les contributeurs d'OpenStreetMap, licence ODbL.
 - **SNCF Open Data**, jeu « Gares de voyageurs » (SNCF Gares & Connexions) : licence ODbL.
 - **Insee, Filosofi 2021**, données au carreau de 200 m (publiées le 12/02/2026) : Licence Ouverte (Etalab). Le zip brut (92 Mo) n'est pas dans le dépôt : il est retéléchargeable avec `script_collecte_insee.py`.
+- **Ville de Paris, Paris Open Data**, jeu « Arrondissements » (version 2016) : licence ODbL.
 - **Plan IGN** (IGN Géoplateforme) : fond de la carte interactive, Licence Ouverte.
 - **Base Adresse Nationale** (api-adresse.data.gouv.fr) : géocodage des adresses de kebab-frites, Licence Ouverte (Etalab).
 - **kebab-frites.com** : données relevées le 4 novembre 2026, **à usage pédagogique uniquement**. Les conditions du site interdisent la redistribution : les pages HTML d'origine (`page html/`) ne sont pas publiées (voir `.gitignore`), et ce dépôt doit rester privé tant que ce point n'est pas réglé.

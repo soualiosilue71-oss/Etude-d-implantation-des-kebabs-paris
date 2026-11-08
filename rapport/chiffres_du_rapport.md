@@ -14,6 +14,10 @@
 | Carreaux Insee de Paris | 2 170 (248 à cheval sur une commune voisine, 149 à valeurs estimées, 0 à population nulle) | limites_nettoyage_insee.md |
 | Population des carreaux de Paris | 2 055 150 (dont 1 943 362 dans les carreaux entièrement parisiens) ; population officielle 2 103 778 (geo.api.gouv.fr), écart d'environ 2,3 % | limites_nettoyage_insee.md |
 | Kebabs dans un carreau habité | 774 sur 776 | limites_nettoyage_insee.md |
+| Arrondissements : population (prorata de la surface des carreaux) | 1 979 858 (règle du centre abandonnée : 1 972 998) ; écart à la population légale −5,9 % | limites_nettoyage_arrondissements.md |
+| Arrondissements à moins de 7 % de la population légale | 14 sur 20 ; plus gros écarts : 6e −22,5 %, 5e −20,3 %, 18e −13,5 %, 14e −13,0 %, 4e −12,4 % | limites_nettoyage_arrondissements.md |
+| Carreaux de bord (règle du centre) | 139 non rangés, 82 154 habitants | limites_nettoyage_arrondissements.md |
+| Densité la plus forte / la plus faible | 11e 36 397 hab./km² / 12e 8 316 hab./km² (bois inclus) | arrondissements_paris_propre.csv |
 | Contrôle des 90 fusions incertaines | EN COURS | donnee/controle_fusions |
 
 *Valeurs à recontrôler dans les fichiers avant tout rendu.*

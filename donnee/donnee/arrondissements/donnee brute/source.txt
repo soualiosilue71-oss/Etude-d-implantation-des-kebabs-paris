@@ -1,0 +1,14 @@
+Jeu de donnees  : Arrondissements (arrondissements)
+Producteur      : Direction de l'Urbanisme - Ville de Paris
+Licence         : Open Database License (ODbL)
+Mis a jour le   : 2016-03-04T13:44:44+00:00
+URL             : https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/arrondissements/exports/geojson
+Telecharge le   : 2026-11-08 19:48 UTC
+Taille          : 202223 octets
+SHA-256         : b16dbdc2a5f19bbfff1d9644102695694645d8d90ce6c53b582da13e5b178729
+Arrondissements : 20
+
+Populations officielles des arrondissements
+Source          : API officielle des communes (geo.api.gouv.fr), derniere population legale publiee
+URL             : https://geo.api.gouv.fr/communes?type=arrondissement-municipal&codeDepartement=75&fields=nom,code,population
+SHA-256         : cd2555c1d43f41a1d14005edee3bfe58135b63ca351711a2b6cda42ec8a36159
