@@ -13,4 +13,4 @@ Rapport de la SAE « Étude statistique de l'implantation des kebabs à Paris »
 - Les règles choisies après avoir vu les données sont dites comme telles.
 
 ## Page de garde
-Copier ici `page_de_garde.tex`, `title.tex` et le logo de l'ancien rapport, puis retirer le `#` devant les trois lignes `include-before-body` / `template-partials` du `rapport.qmd`.
+`page_de_garde.tex` et `title.tex` viennent de l'ancien rapport. Il manque les deux logos : les placer dans `rapport/images/logo_iut.png` et `rapport/images/logo_but_sd.png` (sans eux, la page de garde affiche un texte à la place).
