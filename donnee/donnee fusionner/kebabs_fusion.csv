@@ -1,0 +1,777 @@
+﻿id_fusion;nom;nom_osm;nom_kf;rue;cp;lon;lat;source_position;source;regle_fusion;fusion_incertaine;distance_m;id_osm;id_kf;cuisine_osm;note_kf;nb_avis_kf;precis;sans_nom;doublon_possible
+1;;;;;;2.304779;48.8573821;osm;osm;;0;;node14133021453;;kebab / burger;;;1;1;0
+2;;;;7 Avenue de la Porte Brunet;75019;2.3960591;48.8836323;osm;osm;;0;;node5024052327;;kebab;;;1;1;0
+3;;;;;;2.3833325;48.8698341;osm;osm;;0;;node8691838896;;kebab;;;1;1;0
+4;1001 Nuits;;1001 Nuits;41 Quai Panhard et Levassor;75013;2.383238;48.829208;kebabfrites;kebabfrites;;0;;;1001-nuits-paris-13;;1.3;1;1;0;0
+5;118;;118;118 Avenue de Clichy;75017;2.321452;48.89001;kebabfrites;kebabfrites;;0;;;118-paris-17;;4.1;2;1;0;1
+6;2Z Resto;2Z Resto;;36 Avenue Jean Jaurès;75019;2.3731757;48.883388;osm;osm;;0;;node9695226073;;kebab;;;1;0;0
+7;3 frères;3 frères;;;;2.3956053;48.8832214;osm;osm;;0;;node11298159019;;kebab;;;1;0;0
+8;A La Moana;;A La Moana;32 Rue de Vaugirard;75015;2.303163;48.839563;kebabfrites;kebabfrites;;0;;;a-la-moana-paris-15;;2.7;2;0;0;0
+9;A.V.S ( A votre service );;A.V.S ( A votre service );30 Avenue Jaures;75019;2.372915;48.883328;kebabfrites;kebabfrites;;0;;;avs-a-votre-service-paris-19;;;0;1;0;0
+10;Achiti;;Achiti;41 Rue de Bellefond;75009;2.345217;48.878231;kebabfrites;kebabfrites;;0;;;achiti-paris-09;;;0;1;0;0
+11;Adana;Adana;;;;2.318079;48.891958;osm;osm;;0;;node7023204887;;kebab / turkish;;;1;0;0
+12;Al Baraka;;Al Baraka;13 Rue Ordener;75018;2.357975;48.890206;kebabfrites;kebabfrites;;0;;;al-baraka-paris-18;;;0;1;0;0
+13;Al Baraka;;Al Baraka;76 Avenue Jean Jaurès;75019;2.37793;48.884646;kebabfrites;kebabfrites;;0;;;al-baraka-paris-19;;;0;1;0;0
+14;Al Boustan;Shön Dürüm Berliner Kebab;Al Boustan;21 Rue Montorgueil;75001;2.346454;48.864019;kebabfrites;les_deux;distance_15m;1;2.7;node5955016514;al-boustan-paris-01;kebab;3.5;6;1;0;0
+15;Al Boustan;;Al Boustan;37 Rue Saint Didier;75016;2.27457;48.857083;kebabfrites;kebabfrites;;0;;;al-boustan-paris-16;;4.2;1;1;0;0
+16;Al Dar;;Al Dar;93 Avenue Raymond Poincaré;75116;2.284923;48.870611;kebabfrites;kebabfrites;;0;;;al-dar-paris-16;;;0;1;0;0
+17;Al Haeche;;Al Haeche;26 Rue Manin;75019;2.388673;48.883243;kebabfrites;kebabfrites;;0;;;al-haeche-paris-19;;2.4;1;1;0;0
+18;Alésia Food;Alesia Food;Alésia Food;223 Rue d'Alésia;75014;2.312875;48.83211;kebabfrites;les_deux;nom;0;2.8;node4132454389;alesia-food-paris-14;kebab;3.2;6;1;0;0
+19;Ali Baba;;Ali Baba;Avenue Saint Ouen;75017;2.327115;48.892593;kebabfrites;kebabfrites;;0;;;ali-baba-paris-17;;1.2;2;0;0;0
+20;All Time;All Time;;12 Rue des Acacias;75017;2.290303;48.8762745;osm;osm;;0;;node6117267577;;kebab / taco / crepe / pizza;;;1;0;0
+21;Alto;;Alto;223 Rue Saint Maur;75010;2.370471;48.873431;kebabfrites;kebabfrites;;0;;;alto-paris-10;;1.4;3;1;0;0
+22;Amigo Arkadas;;Amigo Arkadas;134 Avenue de Saint-Ouen;75018;2.328641;48.896063;kebabfrites;kebabfrites;;0;;;amigo-arkadas-paris-18;;4.0;3;1;0;0
+23;Anamour;Anamour;;;75013;2.3723884;48.837081;osm;osm;;0;;node5035357848;;kebab;;;1;0;0
+24;Anamour Paris;;Anamour Paris;3 Avenue Jean Jaures;75019;2.371273;48.883219;kebabfrites;kebabfrites;;0;;;anamour-paris-paris-19;;4.1;4;1;0;0
+25;Anatolie;;Anatolie;74 Rue du Faubourg Poissonnière;75010;2.348564;48.876296;kebabfrites;kebabfrites;;0;;;anatolie-paris-10;;;0;1;0;0
+26;Anatolie;Anatolie;Anatolie;79 Boulevard Vincent Auriol;75013;2.36761;48.834563;kebabfrites;les_deux;nom;0;9.4;node3711131236;anatolie-paris-13;kebab;4.4;5;1;0;0
+27;Anatolie Durum;;Anatolie Durum;9 Rue de la Harpe;75005;2.344674;48.852756;kebabfrites;kebabfrites;;0;;;anatolie-durum-paris-05;;4.5;1;1;0;0
+28;Anatolien;Anatolien;Anatolien;5 Rue aux Ours;75003;2.35201;48.863002;kebabfrites;les_deux;nom;0;0.7;node6698785664;restaurant-durum-paris-03;kebab;3.9;4;1;0;0
+29;Ankara;;Ankara;29 Boulevard Ornano;75018;2.347399;48.894028;kebabfrites;kebabfrites;;0;;;ankara-paris-18;;3.7;3;1;0;0
+30;Anood;;Anood;144 Rue Emile Zola;75015;2.294099;48.846858;kebabfrites;kebabfrites;;0;;;anood-paris-15;;3.4;2;1;0;0
+31;Antalya;;Antalya;18 Rue de l'Arrivée;75015;2.321508;48.843146;kebabfrites;kebabfrites;;0;;;antalya-paris-15;;3.2;6;1;0;0
+32;Anytime Food;;Anytime Food;6 Boulevard de Clichy;75018;2.339014;48.882343;kebabfrites;kebabfrites;;0;;;anytime-food-paris-18;;;0;1;0;0
+33;Apollon;;Apollon;24 Rue Jean Nicot;75007;2.307616;48.859895;kebabfrites;kebabfrites;;0;;;apollon-paris-07;;3.4;48;1;0;0
+34;Apollon;Apollon Restaurant;Apollon;87 Rue du Faubourg Saint Denis;75010;2.354916;48.873779;kebabfrites;les_deux;nom;0;7.5;node13016156601;apollon-paris-10;kebab;;0;1;0;0
+35;Ardahan Express;;Ardahan Express;52 Rue d'Hautpoul;75019;2.387278;48.884971;kebabfrites;kebabfrites;;0;;;ardahan-express-paris-19;;;0;1;0;0
+36;Ariana;;Ariana;100 Avenue de Flandre;75019;2.377396;48.890811;kebabfrites;kebabfrites;;0;;;ariana-paris-19;;;0;1;0;0
+37;Art kebab;Alaçati;Art kebab;7 Faubourg Saint Denis;75010;2.352725;48.870125;kebabfrites;les_deux;distance_15m;1;1.5;node8380382817;art-kebab-paris-10;kebab / turkish;;0;1;0;0
+38;Aspendos;;Aspendos;67 Rue de la Roquette;75011;2.376555;48.856383;kebabfrites;kebabfrites;;0;;;aspendos-paris-11;;;0;1;0;0
+39;Assoce;;Assoce;48 bis Rue Saint Maur;75011;2.380023;48.862395;kebabfrites;kebabfrites;;0;;;assoce-paris-11;;;0;1;0;0
+40;Asteria;;Asteria;15 Rue de la Huchette;75005;2.345818;48.852911;kebabfrites;kebabfrites;;0;;;asteria-paris-05;;2.3;1;1;0;0
+41;"Au p&#39;tit grec";;"Au p&#39;tit grec";68 Rue Mouffetard;75005;2.349607;48.842778;kebabfrites;kebabfrites;;0;;;au-ptit-grec-paris-05;;3.1;1;1;0;0
+42;Au p'tit Snack;;Au p'tit Snack;21 Rue Saint André des Arts;75006;2.342659;48.853253;kebabfrites;kebabfrites;;0;;;au-ptit-snack-paris-06;;1.8;3;1;0;0
+43;Aux délices d'Orient;Le Charlety;Aux délices d'Orient;65 Boulevard Kellermann;75013;2.350003;48.820547;kebabfrites;les_deux;distance_15m;1;4.4;node2177701425;aux-delices-dorient-paris-13;burger / pizza / kebab / sandwich;4.2;1;1;0;0
+44;Aux Délices De La Chapelle;;Aux Délices De La Chapelle;87 Rue de la Chapelle;75018;2.358689;48.897611;kebabfrites;kebabfrites;;0;;;aux-delices-de-la-chapelle-paris-18;;;0;1;0;0
+45;Azur Galatasaray;Galatasaray;Azur Galatasaray;76 Boulevard Ornano;75018;2.345502;48.89689;kebabfrites;les_deux;nom;0;3.6;node7074407592;azur-galatasaray-paris-18;kebab;3.2;2;1;0;0
+46;Bâb;Bâb;;;;2.3130858;48.8750049;osm;osm;;0;;node11080865562;;kebab;;;1;0;0
+47;Bab-Up Paris;Bab-Up Paris;;;;2.3626744;48.8953818;osm;osm;;0;;node11665570042;;burger / kebab / donut;;;1;0;0
+48;Baba Bey;Baba Bey;;;;2.3227126;48.8445064;osm;osm;;0;;node2917495126;;kebab / tunisian;;;1;0;0
+49;Babatonguz;;Babatonguz;12 Rue Fontaine;75009;2.334666;48.8811;kebabfrites;kebabfrites;;0;;;babatonguz-paris-09;;3.8;2;1;0;0
+50;Baobab;Baobab;Baobab;74 Rue St Denis;75001;2.349278;48.861795;kebabfrites;les_deux;nom;0;1.2;node3588249493;baobab-paris-01-1;kebab;;0;1;0;0
+51;Barak;Barak;Barak;62 Rue du Faubourg Poissonnière;75010;2.348275;48.875511;kebabfrites;les_deux;nom;0;4.5;node4424877758;barak-paris-10;kebab;;0;1;0;0
+52;Barbès Food;;Barbès Food;5 Rue de Clignancourt;75018;2.346949;48.884017;kebabfrites;kebabfrites;;0;;;barbes-food-paris-18;;;0;1;0;0
+53;Basis;;Basis;85 Faubourg Saint-Denis;75010;2.354837;48.873654;kebabfrites;kebabfrites;;0;;;basis-paris-10;;;0;1;0;0
+54;Basis;Basis;Basis;79 Rue de Belleville;75019;2.383921;48.87366;kebabfrites;les_deux;nom;0;2.9;node8665464693;basis-paris-19;kebab;;0;1;0;0
+55;Batikent;Restaurant Elite;Batikent;23 Rue de Bagnolet;75020;2.396147;48.856835;kebabfrites;les_deux;distance_15m;1;2.2;node12327600971;batikent-paris-20;kebab;2.5;3;1;0;0
+56;Bella Vita;;Bella Vita;3 Rue Eugène Sue;75018;2.345927;48.890943;kebabfrites;kebabfrites;;0;;;bella-vita-paris-18;;;0;1;0;0
+57;Berliner;Berliner;;;;2.3540887;48.879891;osm;osm;;0;;node1528618340;;kebab;;;1;0;0
+58;Berliner Das Original;Berliner - Saint Honoré;Berliner Das Original;10 Rue Gomboust;75001;2.332767;48.867409;kebabfrites;les_deux;distance_15m;1;2.8;node9503337717;berliner-das-original-paris-01;kebab;;0;1;0;0
+59;Berliner Das Original;;Berliner Das Original;17 Boulevard de Bonne Nouvelle;75002;2.350218;48.870036;kebabfrites;kebabfrites;;0;;;berliner-das-original-paris-02;;;0;1;0;0
+60;Berliner Das Original;;Berliner Das Original;92 Boulevard Saint-Germain;75005;2.344327;48.851262;kebabfrites;kebabfrites;;0;;;berliner-das-original-paris-05;;;0;1;0;0
+61;Berliner Das Original;;Berliner Das Original;16 Rue Joubert;75009;2.331041;48.874688;kebabfrites;kebabfrites;;0;;;berliner-das-original-paris-09;;;0;1;0;0
+62;Berliner Das Original;;Berliner Das Original;25 Rue de Dunkerque;75010;2.354118;48.88016;kebabfrites;kebabfrites;;0;;;berliner-das-original-paris-10;;;0;0;0;0
+63;Berliner Das Original;Berliner;Berliner Das Original;3 Avenue du Général Leclerc;75014;2.331863;48.833302;kebabfrites;les_deux;distance_15m;1;4.2;node2730494399;berliner-das-original-paris-14;kebab;;0;1;0;0
+64;Berliner - Joubert;Berliner - Joubert;;16 Rue Joubert;75008;2.3308929;48.8756787;osm;osm;;0;;node9831796326;;kebab;;;1;0;0
+65;Berliner Kebab;Berliner - Voltaire;Berliner Kebab;134 Boulevard Voltaire;75011;2.381119;48.857012;kebabfrites;les_deux;distance_15m;1;1.2;node7615324185;berliner-kebab-paris-11;kebab;;0;1;0;0
+66;Berliner les Halles;Berliner les Halles;;101 Porte Berger;75001;2.3435354;48.8622815;osm;osm;;0;;node10676987728;;kebab;;;1;0;0
+67;Berliner - Pasteur;Berliner - Pasteur;;20 Boulevard Pasteur;;2.3123317;48.8426833;osm;osm;;0;;node9831796329;;kebab;;;1;0;0
+68;Berthelot Kebab;;Berthelot Kebab;17 Rue Alexandre Charpentier;75017;2.288138;48.884249;kebabfrites;kebabfrites;;0;;;berthelot-kebab-paris-17;;;0;0;0;0
+69;Besiktas;;Besiktas;25 Rue du Faubourg du Temple;75010;2.366546;48.868581;kebabfrites;kebabfrites;;0;;;besiktas-paris-10;;1.6;1;1;0;1
+70;Best chicken house;Best chicken house;;105 Rue des Pyrénées;75020;2.4050636;48.8555776;osm;osm;;0;;node11301716769;;burger / chicken / grill / kebab / pizza;;;1;0;0
+71;Beyaz;Ankara;Beyaz;7 Rue Claude Tillier;75012;2.38749;48.847809;kebabfrites;les_deux;distance_15m;1;8.1;node13413547680;beyaz-paris-12;kebab;;0;1;0;0
+72;Beykoz;Beykoz;;;;2.3256614;48.875289;osm;osm;;0;;node11340443730;;kebab;;;1;0;0
+73;BFC Chicken;;BFC Chicken;316 Rue de Belleville;75020;2.405209;48.876681;kebabfrites;kebabfrites;;0;;;bfc-chicken-paris-20;;;0;1;0;0
+74;Bip Burger;;Bip Burger;74 Boulevard de Rochechouart;75018;2.34351;48.882957;kebabfrites;kebabfrites;;0;;;bip-burger-paris-18;;3.1;4;1;0;0
+75;Biss halal;;Biss halal;63 Rue Planchat;75020;2.396048;48.856412;kebabfrites;kebabfrites;;0;;;biss-halal-paris-20;;;0;1;0;0
+76;Biyo Dürüm;Biyo Dürüm;;144 Rue du Faubourg Saint-Antoine;;2.3798244;48.8503895;osm;osm;;0;;node11730073845;;kebab / turkish;;;1;0;0
+77;Blue marmara;;Blue marmara;40 Boulevard de Bonne Nouvelle;75010;2.348612;48.870758;kebabfrites;kebabfrites;;0;;;blue-marmara-paris-10;;;0;1;0;0
+78;Bodrum;Bodrum;Bodrum;190 Rue Faubourg Saint Martin;75010;2.362556;48.878783;kebabfrites;les_deux;nom;0;2.8;node5231458393;bodrum-paris-10;kebab;;0;1;0;0
+79;Boom Burgers;Boom Burgers;;;;2.3681362;48.834738;osm;osm;;0;;node5136104649;;burger / kebab / pizza;;;1;0;0
+80;Bosphore;;Bosphore;20 Rue Oberkampf;75011;2.369522;48.863433;kebabfrites;kebabfrites;;0;;;bosphore-paris-11;;4.1;1;1;0;0
+81;Bosphore;;Bosphore;111 Avenue d'Italie;75013;2.358745;48.822366;kebabfrites;kebabfrites;;0;;;bosphore-paris-13;;3.8;12;1;0;0
+82;Bosphore grill;Bosphore grill;;;;2.3495784;48.8490017;osm;osm;;0;;node2610676657;;kebab;;;1;0;0
+83;Brez;Brez;;48 Boulevard Gouvion-Saint-Cyr;75017;2.28527;48.88115;osm;osm;;0;;node2874225505;;kebab;;;1;0;0
+84;Broche;;Broche;49 Passage des Panoramas;75002;2.341624;48.870959;kebabfrites;kebabfrites;;0;;;broche-paris-02;;;0;1;0;0
+85;Broche’et Kebab;;Broche’et Kebab;60 Boulevard Ornano;75018;2.346547;48.895643;kebabfrites;kebabfrites;;0;;;brocheet-kebab-paris-18;;4.8;1;1;0;0
+86;Buddy's Food;;Buddy's Food;343 Rue des Pyrénées;75020;2.391896;48.871806;kebabfrites;kebabfrites;;0;;;buddys-food-paris-20;;;0;1;0;0
+87;Buffet d'Auteuil;;Buffet d'Auteuil;75 Rue d'Auteuil;75016;2.260891;48.847868;kebabfrites;kebabfrites;;0;;;buffet-dauteuil-paris-16;;3.3;136;1;0;0
+88;Buffet Dost;Buffet Dost;Buffet Dost;92 Rue d'Avron;75020;2.40585;48.852562;kebabfrites;les_deux;nom;0;4.0;node4434217890;buffet-dost-paris-20;kebab;4.2;34;1;0;0
+89;Buffet Sayan;;Buffet Sayan;62 Rue du Château d'Eau;75010;2.356256;48.872203;kebabfrites;kebabfrites;;0;;;buffet-sayan-paris-10;;;0;1;0;0
+90;Burger Shop;Burger Shop;;;;2.3888818;48.8455223;osm;osm;;0;;node2145835690;;sandwich / kebab / burger;;;1;0;0
+91;Café des Arts;;Café des Arts;31 Rue Saint André des Arts;75006;2.342004;48.853297;kebabfrites;kebabfrites;;0;;;cafe-des-arts-paris-06;;3.8;9;1;0;0
+92;Café Restaurant La Paix;;Café Restaurant La Paix;33 Rue de la Chapelle;75018;2.359499;48.892807;kebabfrites;kebabfrites;;0;;;cafe-restaurant-la-paix-paris-18;;3.7;4;1;0;0
+93;Cambronne Express;;Cambronne Express;4 Boulevard Garibaldi;75015;2.302415;48.847461;kebabfrites;kebabfrites;;0;;;cambronne-express-paris-15;;3.5;8;1;0;0
+94;Candirdagi;;Candirdagi;22 Rue Mazagran;75010;2.352267;48.871031;kebabfrites;kebabfrites;;0;;;candirdagi-paris-10;;2.9;3;1;0;0
+95;Cappadoce;Cappadoce;;;;2.3288446;48.8985251;osm;osm;;0;;node12918909580;;kebab;;;1;0;0
+96;Cartage II;;Cartage II;35 Rue Saint Denis;75001;2.348119;48.859996;kebabfrites;kebabfrites;;0;;;cartage-ii-paris-01;;3.6;5;1;0;0
+97;Caspienne Food;;Caspienne Food;53 Rue des Gravilliers;75003;2.354963;48.864292;kebabfrites;kebabfrites;;0;;;caspienne-food-paris-03;;;0;1;0;0
+98;Casse Croute Grec - Chez Copain;Chez Copain;Casse Croute Grec - Chez Copain;4 Rue de l'Ecole Polytechnique;75005;2.348202;48.847518;kebabfrites;les_deux;distance_15m;1;1.5;node10125185441;casse-croute-grec-paris-05;kebab / greek;4.4;106;1;0;0
+99;Catacombes Fast Food;Catacombes Fast Food;;;;2.3344039;48.8295855;osm;osm;;0;;node7223149503;;kebab;;;1;0;0
+100;Cesme Restauration Rapide;;Cesme Restauration Rapide;34 Rue du Faubourg du Temple;75011;2.368245;48.868988;kebabfrites;kebabfrites;;0;;;cesme-restauration-rapide-paris-11;;;0;1;0;0
+101;Chalet du Nord;;Chalet du Nord;24 Rue de Dunkerque;75010;2.352923;48.880509;kebabfrites;kebabfrites;;0;;;chalet-du-nord-paris-10;;2.2;1;1;0;0
+102;Chamyat;;Chamyat;Avenue de Saint Ouen;75018;2.327461;48.892543;kebabfrites;kebabfrites;;0;;;chamyat-paris-18;;;0;0;0;0
+103;Cheaper Food;;Cheaper Food;5 Boulevard Saint Marcel;75013;2.360686;48.839391;kebabfrites;kebabfrites;;0;;;cheaper-food-paris-13;;3.6;1;1;0;0
+104;Chez Abouhassira;;Chez Abouhassira;4 Rue Geoffroy Marie;75009;2.343698;48.873315;kebabfrites;kebabfrites;;0;;;chez-abouhassira-paris-09;;;0;1;0;0
+105;Chez Afnan;;Chez Afnan;5 Avenue Gambetta;75020;2.389176;48.863417;kebabfrites;kebabfrites;;0;;;chez-afnan-paris-20;;;0;1;0;0
+106;Chez Alexandre;;Chez Alexandre;16 Rue du Louvre;75001;2.341171;48.861297;kebabfrites;kebabfrites;;0;;;chez-alexandre-paris-01;;3.7;1;1;0;0
+107;Chez Cleopatre;Chez Cléopâtre;Chez Cleopatre;46 Rue Condorcet;75009;2.343531;48.880259;kebabfrites;les_deux;nom;0;5.3;node4874157926;chez-cleopatre-paris-09;kebab;;0;1;0;0
+108;Chez Ebru;;Chez Ebru;54 Rue Ordener;75018;2.348142;48.89193;kebabfrites;kebabfrites;;0;;;chez-ebru-paris-18;;4.2;1;1;0;0
+109;Chez Ibo;Chez Ibo;Chez Ibo;218 Rue Saint-Maur;75010;2.370527;48.873659;kebabfrites;les_deux;nom;0;3.3;node7212442336;chez-ibo-paris-10;kebab;;0;1;0;0
+110;Chez Igur Gul;;Chez Igur Gul;146 Rue du Chemin Vert;75011;2.386574;48.862595;kebabfrites;kebabfrites;;0;;;chez-igur-gul-paris-11;;5.0;1;1;0;0
+111;Chez Jonathan;;Chez Jonathan;24 Rue du Faubourg Montmartre;75009;2.343009;48.873472;kebabfrites;kebabfrites;;0;;;chez-jonathan-paris-09;;;0;1;0;0
+112;Chez Karim - Resto grec plat algérien;Grec Algérien;Chez Karim - Resto grec plat algérien;94 Boulevard Barbès;75018;2.349831;48.891142;kebabfrites;les_deux;distance_15m;1;4.7;node8348527828;chez-karim-resto-grec-plat-algerien-paris-18;kebab / chicken / burger / tacos / sandwich;3.3;10;1;0;0
+113;Chez Kelal;;Chez Kelal;141 Avenue de Clichy;75017;2.319379;48.890907;kebabfrites;kebabfrites;;0;;;chez-kelal-paris-17;;;0;1;0;0
+114;Chez l'Ami;Chez l'Ami;;88 Boulevard Barbès;75018;2.3498652;48.8906138;osm;osm;;0;;node8304573873;;kebab / tacos / grill / fried_chicken;;;1;0;0
+115;Chez le Libanais;;Chez le Libanais;35 Rue Saint André des Arts;75006;2.341669;48.853309;kebabfrites;kebabfrites;;0;;;chez-le-libanais-paris-06;;4.8;1;1;0;0
+116;Chez Les 4 Frères Bedri;Les 4 frères Bédri;Chez Les 4 Frères Bedri;38 Rue Louis Blanc;75010;2.364614;48.88153;kebabfrites;les_deux;nom;0;4.2;node735462818;chez-les-4-freres-bedri-paris-10;kebab;4.8;21;1;0;0
+117;Chez Les Deux Amis;;Chez Les Deux Amis;104 Rue de la Roquette;75011;2.377593;48.856606;kebabfrites;kebabfrites;;0;;;chez-les-deux-amis-paris-11;;;0;1;0;0
+118;Chez les deux amis;;Chez les deux amis;110 Rue de Ménilmontant;75020;2.393573;48.869591;kebabfrites;kebabfrites;;0;;;chez-les-deux-amis-paris-20;;4.2;18;1;0;0
+119;Chez Momo 63;;Chez Momo 63;4 Rue Wilfrid Laurier;75014;2.306585;48.826948;kebabfrites;kebabfrites;;0;;;chez-momo-63-paris-14;;;0;1;0;0
+120;Chez Mouss;La Camilina;Chez Mouss;118 Avenue Gambetta;75020;2.40473;48.872194;kebabfrites;les_deux;distance_15m;1;4.7;node2206746897;chez-mouss-paris-20;kebab;2.5;1;1;0;0
+121;Chez Poundé;;Chez Poundé;114 Rue du Faubourg Poissonière;75010;2.34948;48.879304;kebabfrites;kebabfrites;;0;;;chez-pounde-paris-10;;5.0;1;1;0;0
+122;Chez Rayan;;Chez Rayan;36 Rue Pierre Semard;75009;2.348512;48.879103;kebabfrites;kebabfrites;;0;;;chez-rayan-paris-09;;3.6;2;1;0;0
+123;Chez Rosa;Süper Döner;Chez Rosa;101 Boulevard de l'Hôpital;75013;2.360123;48.837231;kebabfrites;les_deux;distance_15m;1;5.8;node10755488786;chez-rosa-paris-13;kebab;;0;1;0;0
+124;Chez Salem - Boulangerie Sandwich;;Chez Salem - Boulangerie Sandwich;20 Boulevard de Clichy;75018;2.337679;48.882546;kebabfrites;kebabfrites;;0;;;chez-salem-boulangerie-sandwich-paris-18;;2.7;4;1;0;0
+125;Chez Sevin;Chez Sevin;;;;2.3809808;48.8465108;osm;osm;;0;;node1197653504;;kebab;;;1;0;0
+126;Chez Yanina;;Chez Yanina;17 Rue du Faubourg Montmartre;75009;2.343028;48.872672;kebabfrites;kebabfrites;;0;;;chez-yanina-paris-09;;3.8;6;1;0;0
+127;Chich';;Chich';8 Rue du Père Guérin;75013;2.354298;48.830426;kebabfrites;kebabfrites;;0;;;chich-paris-13;;;0;1;0;0
+128;Chicken Corner;;Chicken Corner;38 Rue du Ruisseau;75018;2.340415;48.893439;kebabfrites;kebabfrites;;0;;;chicken-corner-paris-18;;;0;1;0;0
+129;Chicken Hot;;Chicken Hot;91 Boulevard Magenta;75010;2.354522;48.877719;kebabfrites;kebabfrites;;0;;;chicken-hot-paris-10;;;0;1;0;0
+130;Chicken Point's;;Chicken Point's;32 Boulevard de Clichy;75009;2.334233;48.883027;kebabfrites;kebabfrites;;0;;;chicken-points-paris-09;;;0;0;0;0
+131;Chicken Rapido;Chicken Rapido;;;;2.4072945;48.8766896;osm;osm;;0;;node12980412908;;pizza / tacos / burger / kebab / chicken;;;1;0;0
+132;Chicken Salon;Baran;Chicken Salon;401 Rue de Vaugirard;75015;2.289369;48.833222;kebabfrites;les_deux;distance_15m;1;2.6;node2267552778;chicken-salon-paris-15;kebab;2.6;4;1;0;0
+133;Chickito;;Chickito;98 Rue de Clignancourt;75018;2.348789;48.891455;kebabfrites;kebabfrites;;0;;;chickito-paris-18;;3.6;1;1;0;0
+134;Chilane;;Chilane;179 Rue Ordener;75018;2.335899;48.893594;kebabfrites;kebabfrites;;0;;;chilane-paris-18;;2.8;2;1;0;0
+135;Chouchou;;Chouchou;5 Boulevard de Strasbourg;75010;2.354288;48.869793;kebabfrites;kebabfrites;;0;;;chouchou-paris-10;;4.0;1;1;0;0
+136;Christeve;;Christeve;4 Rue Faubourg Montmartre;75009;2.343251;48.871738;kebabfrites;kebabfrites;;0;;;christeve-paris-09;;3.9;2;1;0;0
+137;Cilgi Kebab;Cigli Kebab;Cilgi Kebab;71 Rue de Belleville;75019;2.38318;48.873564;kebabfrites;les_deux;nom;0;6.2;node2915124017;cilgi-kebab-paris-19;kebab;5.0;3;1;0;0
+138;Comme chez maman;Le Spécial Burger;Comme chez maman;138 Rue Cardinet;75017;2.313626;48.886911;kebabfrites;les_deux;distance_15m;1;3.4;node5124957959;comme-chez-maman-paris-17;kebab;2.8;8;1;0;0
+139;Constantinople;Istanbul Grill;Constantinople;141 bis Rue d'Alésia;75014;2.320957;48.829798;kebabfrites;les_deux;distance_15m;1;4.0;node3561245293;constantinople-paris-14;kebab;3.7;2;1;0;0
+140;Coriandre;;Coriandre;3 Rue Perronet;75007;2.330467;48.855183;kebabfrites;kebabfrites;;0;;;coriandre-paris-07;;;0;1;0;0
+141;Coups de Coeur;;Coups de Coeur;1 Rue du Retrait;75020;2.396116;48.867648;kebabfrites;kebabfrites;;0;;;coups-de-coeur-paris-20;;2.1;1;1;0;0
+142;Couronne Food;Couronne Food;;99 Rue Jean-Pierre Timbaud;75011;2.3800769;48.8688144;osm;osm;;0;;node3361819612;;kebab;;;1;0;0
+143;Cristal Doner;Grill House;Cristal Doner;80 Boulevard Diderot;75012;2.382755;48.846732;kebabfrites;les_deux;distance_15m;1;2.4;node2876183632;cristal-doner-paris-12;kebab;3.9;18;1;0;0
+144;Croc Nivert;;Croc Nivert;8 Rue de la Croix-Nivert;75015;2.300534;48.847309;kebabfrites;kebabfrites;;0;;;croc-nivert-paris-15;;2.1;4;1;0;0
+145;Croc Time;;Croc Time;73 Rue de Belleville;75019;2.383326;48.873584;kebabfrites;kebabfrites;;0;;;croc-time-paris-19;;;0;1;0;0
+146;Croq Chateau;;Croq Chateau;139 Rue du Chateau;75014;2.321485;48.834602;kebabfrites;kebabfrites;;0;;;croq-chateau-paris-14;;3.0;3;1;0;0
+147;Croq de la Glacière;Eat and Go;Croq de la Glacière;123 Rue de la Glacière;75013;2.342163;48.826929;kebabfrites;les_deux;distance_15m;1;3.1;node7288815485;croq-de-la-glaciere-paris-13;kebab;3.6;1;1;0;0
+148;Croq Etoile;;Croq Etoile;3 Rue des Acacias;75017;2.29;48.876292;kebabfrites;kebabfrites;;0;;;croq-etoile-paris-17;;2.1;4;1;0;0
+149;Croq' Time;;Croq' Time;220 Rue des Pyrennées;75020;2.397522;48.86634;kebabfrites;kebabfrites;;0;;;croq-time-paris-20;;1.7;1;1;0;0
+150;Crous Express;;Crous Express;Place du Maréchal de Lattre de Tassigny;75116;2.274733;48.871747;kebabfrites;kebabfrites;;0;;;crous-express-paris-16;;1.8;2;0;0;0
+151;Dailyfood;Daily Food;Dailyfood;194 Avenue de Versailles;75016;2.260919;48.839216;kebabfrites;les_deux;distance_15m;1;4.3;node5467232622;dailyfood-paris-16;kebab;3.6;7;1;0;0
+152;Das Happy;Das Happy;;;;2.3419255;48.8929648;osm;osm;;0;;node11726690770;;kebab;;;1;0;0
+153;Delhadje;;Delhadje;95 Rue Compans;75019;2.389148;48.88091;kebabfrites;kebabfrites;;0;;;delhadje-paris-19;;;0;1;0;0
+154;Délice Dégustation;L’Amour du Kebab;Délice Dégustation;8 Rue du Faubourg Saint-Denis;75010;2.352977;48.870119;kebabfrites;les_deux;distance_15m;1;7.2;node12918742092;delice-degustation-paris-10;kebab;3.2;20;1;0;0
+155;Délice Du Val;Arham's Food;Délice Du Val;23 Rue Val de Grace;75005;2.338114;48.841594;kebabfrites;les_deux;distance_15m;1;2.0;node9579610789;delice-du-val-paris-05;kebab;;0;1;0;0
+156;Délice Gourmand Sandwich;Délice Gourmand Sandwich;;;;2.3458479;48.8505641;osm;osm;;0;;node1930542197;;kebab / crepe / coffee;;;1;0;0
+157;Délice Jussieu;Délice Jussieu;Délice Jussieu;4 Rue Linné;75005;2.35499;48.844209;kebabfrites;les_deux;nom;0;10.8;node6542754028;delice-jussieu-paris-05;kebab / grec;4.8;32;1;0;0
+158;Délices aux mille et une epices;;Délices aux mille et une epices;63 Rue Jean Pierre Timbaud;75011;2.375355;48.867215;kebabfrites;kebabfrites;;0;;;delices-aux-mille-et-une-epices-paris-11;;4.2;12;1;0;0
+159;Délices d'Antalya;Les Délices d'Antalya;Délices d'Antalya;190 Boulevard de la Villette;75019;2.370539;48.881854;kebabfrites;les_deux;nom;0;2.9;node2957804827;delices-dantalya-paris-19;kebab;3.5;4;1;0;0
+160;Délices D'Edessa;;Délices D'Edessa;109 Boulevard de Magenta;75010;2.35328;48.879104;kebabfrites;kebabfrites;;0;;;delices-dedessa-paris-10;;;0;1;0;0
+161;Délices d'Orient;;Délices d'Orient;3 Rue d'Avron;75020;2.398821;48.851487;kebabfrites;kebabfrites;;0;;;delices-dorient-paris-20;;3.3;2;1;0;0
+162;Délices d'Orléans;Les Délices d'Orléans;Délices d'Orléans;128 Boulevard Brune;75014;2.323454;48.823488;kebabfrites;les_deux;nom;0;2.2;node1579679658;delices-dorleans-paris-14;kebab;3.8;5;1;0;0
+163;Délices de la Goutte;;Délices de la Goutte;40 Rue de la Goutte d'Or;75018;2.351433;48.885119;kebabfrites;kebabfrites;;0;;;delices-de-la-goutte-paris-18;;;0;1;0;0
+164;Délices de Reuilly;Aux Délices de Reuilly;Délices de Reuilly;89 Rue de Reuilly;75012;2.390047;48.844542;kebabfrites;les_deux;nom;0;4.2;node2145074450;delices-de-reuilly-paris-12;kebab;2.2;2;1;0;0
+165;Délices des Halles;;Délices des Halles;107 Rue Saint-Denis;75001;2.349467;48.862597;kebabfrites;kebabfrites;;0;;;delices-des-halles-paris-01;;3.3;1;1;0;0
+166;Délices Food;;Délices Food;"9 Rue Vicq D&#39;azir";75010;2.369602;48.876189;kebabfrites;kebabfrites;;0;;;delices-food-paris-10;;;0;1;0;0
+167;Délices Harpe;;Délices Harpe;15 Rue de la Harpe;75005;2.344738;48.852584;kebabfrites;kebabfrites;;0;;;delices-harpe-paris-05;;;0;1;0;0
+168;Délices Maubeuge;;Délices Maubeuge;2 Rue Condorcet;75009;2.348869;48.879597;kebabfrites;kebabfrites;;0;;;delices-maubeuge-paris-09;;;0;1;0;0
+169;Délices Saint-Marcel;Délices Saint-Marcel;;;;2.3555116;48.8377277;osm;osm;;0;;node7948782803;;kebab;;;1;0;0
+170;Délicieux Istanbul;;Délicieux Istanbul;97 Rue la Fayette;75010;2.349811;48.87752;kebabfrites;kebabfrites;;0;;;delicieux-istanbul-paris-10;;;0;1;0;0
+171;Deniz;Deniz;Deniz;81 Rue Crozatier;75012;2.378747;48.850276;kebabfrites;les_deux;nom;0;2.3;node508588136;deniz-paris-12;kebab;2.3;2;1;0;0
+172;Derya;;Derya;16 Rue Faubourg Saint Denis;75010;2.35319;48.87054;kebabfrites;kebabfrites;;0;;;derya-paris-10;;;0;1;0;0
+173;Didim Kebab;Didim Kebab;;215 Rue de Crimée;75019;2.3746464;48.8923791;osm;osm;;0;;node5026913254;;kebab;;;1;0;0
+174;Diyar;Restaurant Diyar;Diyar;16 Place Jacques Froment;75018;2.3310974;48.8910894;osm;les_deux;nom;0;26.4;node3873384060;diyar-paris-18;kebab;;0;1;0;0
+175;Döner;Döner;;72 Rue de Provence;;2.332237;48.8743316;osm;osm;;0;;node1824509151;;kebab / turkish;;;1;0;0
+176;Doner Burger;Chez les deux amis;Doner Burger;52 Rue Ménilmontant;75020;2.387942;48.868173;kebabfrites;les_deux;distance_15m;1;1.7;node9138338108;doner-burger-paris-20;mediterranean / kebab;2.9;5;1;0;0
+177;Döner House;Döner House;;148 Avenue Félix Faure;75015;2.2790662;48.8372442;osm;osm;;0;;node5183690221;;kebab;;;1;0;0
+178;Doner Kebab;;Doner Kebab;17 Rue du Val de Grace;75005;2.338755;48.841415;kebabfrites;kebabfrites;;0;;;doner-kebab-paris-05;;;0;1;0;0
+179;Doner Kebab Grill;;Doner Kebab Grill;15 bis Rue de la Chapelle;75018;2.359669;48.891411;kebabfrites;kebabfrites;;0;;;doner-kebab-grill-paris-18;;;0;1;0;0
+180;Doner king;Doner King;Doner king;54 Avenue Mozart;75016;2.269519;48.855015;kebabfrites;les_deux;nom;0;0.9;node9426802205;doner-king-paris-16;kebab / pizza;3.3;15;1;0;0
+181;Doner King;;Doner King;141 Avenue de Villiers;75017;2.292624;48.88538;kebabfrites;kebabfrites;;0;;;doner-king-paris-17;;3.4;11;1;0;0
+182;Doner's;Mastro’s;Doner's;240 Rue de Charenton;75012;2.389624;48.838484;kebabfrites;les_deux;distance_15m;1;8.7;node2790325122;doners-paris-12;kebab;4.1;3;1;0;0
+183;Dôni;Dôni;;;;2.3718119;48.881989;osm;osm;;0;;node2889949605;;kebab;;;1;0;0
+184;Dosteli;Dosteli;;;;2.3975253;48.8529637;osm;osm;;0;;node4794082010;;kebab / pizza / turkish;;;1;0;0
+185;Dunya;Dunya;;;75019;2.3822826;48.8861279;osm;osm;;0;;node10858087414;;kebab;;;1;0;0
+186;Easy Food;;Easy Food;18 Rue Gérando;75009;2.346445;48.882825;kebabfrites;kebabfrites;;0;;;easy-food-paris-09;;;0;1;0;0
+187;Edessa;;Edessa;255 Rue du Faubourg Saint Martin;75010;2.367479;48.883162;kebabfrites;kebabfrites;;0;;;edessa-paris-10;;3.8;4;1;0;0
+188;Efendi Grill House;Efendi Grill House;Efendi Grill House;175 Avenue de Flandre;75019;2.38165;48.894668;kebabfrites;les_deux;nom;0;15.0;node5709358022;efendi-grill-house-paris-19;kebab / chicken;2.5;2;1;0;0
+189;El Amal;;El Amal;1 Rue de la Charbonnière;75018;2.355509;48.884877;kebabfrites;kebabfrites;;0;;;el-amal-paris-18;;;0;1;0;0
+190;El Jawhara;;El Jawhara;76 Boulevard de Rochechouart;75018;2.343371;48.882929;kebabfrites;kebabfrites;;0;;;el-jawhara-paris-18;;3.2;2;1;0;0
+191;Elenya;Grill Plaisance;Elenya;172 Rue d'Alésia;75014;2.313859;48.831988;kebabfrites;les_deux;distance_15m;1;1.9;node9530731491;elenya-paris-14;kebab;3.3;1;1;0;0
+192;Elite;Elite;;;;2.3400044;48.8814419;osm;osm;;0;;node9300360182;;kebab;;;1;0;0
+193;Ephès;;Ephès;110 Rue Raymond Losserand;75014;2.31511;48.832398;kebabfrites;kebabfrites;;0;;;ephes-paris-14;;3.9;22;1;0;0
+194;Ephese;;Ephese;44 Rue de Tolbiac;75013;2.371549;48.827891;kebabfrites;kebabfrites;;0;;;ephese-paris-13;;3.2;3;1;0;0
+195;Ersar;;Ersar;197 Rue de Crimée;75019;2.375843;48.891305;kebabfrites;kebabfrites;;0;;;ersar-paris-19;;;0;1;0;0
+196;Etoile de Damas;;Etoile de Damas;40 Rue des Dames;75017;2.323156;48.884213;kebabfrites;kebabfrites;;0;;;etoile-de-damas-paris-17;;;0;1;0;0
+197;Euro Kebab;;Euro Kebab;75 Rue de Rochechouart;75009;2.346427;48.8815;kebabfrites;kebabfrites;;0;;;euro-kebab-paris-09;;4.5;2;1;0;0
+198;Europe Pigalle;;Europe Pigalle;1 Rue Chaptal;75009;2.334713;48.880446;kebabfrites;kebabfrites;;0;;;europe-pigalle-paris-09;;4.1;3;1;0;0
+199;Expo Food;Expo Food;;374 Rue de Vaugirard;75015;2.2895175;48.833603;osm;osm;;0;;node2267552775;;kebab;;;1;0;0
+200;Extra Doner;Extra Doner;Extra Doner;69 Boulevard Barbes;75018;2.349389;48.89063;kebabfrites;les_deux;nom;0;2.9;node8281369731;extra-doner-paris-18;kebab;2.6;3;1;0;0
+201;Extra Grec 1987;Éphèse;Extra Grec 1987;1 Place de Budapest;75009;2.327181;48.87704;kebabfrites;les_deux;distance_15m;1;3.4;node2826108701;extra-grec-1987-paris-09;kebab;3.3;14;1;0;0
+202;Falafel Salle au 1er Étage;Falafel Salle au 1er Étage;;62 Boulevard de Clichy;75018;2.3346629;48.8834152;osm;osm;;0;;node5941386588;;kebab;;;1;0;0
+203;Fallafel Chatelet;;Fallafel Chatelet;93 Rue Saint-Denis;75001;2.349328;48.862263;kebabfrites;kebabfrites;;0;;;fallafel-chatelet-paris-01;;;0;1;0;0
+204;Fast Balard;Fast Balard;Fast Balard;147 Avenue Félix Faure;75015;2.279211;48.837045;kebabfrites;les_deux;nom;0;4.1;node5548147045;fast-balard-paris-15;kebab;4.5;2;1;0;0
+205;Fast food Istanbul;;Fast food Istanbul;39 Rue de Lyon;75012;2.370892;48.848685;kebabfrites;kebabfrites;;0;;;fast-food-istanbul-paris-12;;1.6;2;1;0;0
+206;Fata Morgana;;Fata Morgana;23 Rue Rocher;75008;2.32197;48.876519;kebabfrites;kebabfrites;;0;;;fata-morgana-paris-08;;4.2;1;1;0;0
+207;Fétapita;Fétapita;;86 Rue Didot;75014;2.3161215;48.8285316;osm;osm;;0;;node1670553088;;kebab;;;1;0;0
+208;Feyrouz;;Feyrouz;8 Rue de Lourmel;75015;2.291828;48.850166;kebabfrites;kebabfrites;;0;;;feyrouz-paris-15;;3.8;1;1;0;0
+209;Filakia;;Filakia;9 Rue Mandar;75002;2.345548;48.865657;kebabfrites;kebabfrites;;0;;;filakia-paris-02;;;0;1;0;0
+210;Firat;;Firat;175 Rue Saint Maur;75011;2.372932;48.870368;kebabfrites;kebabfrites;;0;;;firat-paris-11;;4.3;4;1;0;0
+211;Flore Doner;Restaurant Excellent;Flore Doner;2 Rue Folie Méricourt;75011;2.375002;48.861245;kebabfrites;les_deux;distance_15m;1;2.1;node3147464299;flore-doner-paris-11;kebab;;0;1;0;0
+212;Food and Drinks;;Food and Drinks;Place Edmond Michelet;75004;2.350395;48.859926;kebabfrites;kebabfrites;;0;;;food-and-drinks-paris-04;;;0;0;0;0
+213;Food Express;;Food Express;29 Rue Daguerre;75014;2.328689;48.834237;kebabfrites;kebabfrites;;0;;;food-express-paris-14;;1.9;2;1;0;0
+214;Food House;;Food House;46 Avenue d'Italie;75013;2.356406;48.828035;kebabfrites;kebabfrites;;0;;;food-house-paris-13;;2.4;3;1;0;0
+215;Fournil St Jacques;Au Régal;Fournil St Jacques;11 Rue de la Tombe Issoire;75014;2.335768;48.832517;kebabfrites;les_deux;distance_15m;1;1.8;node2454244715;fournil-st-jacques-paris-14;kebab;3.8;5;1;0;0
+216;France Gourmet;;France Gourmet;195 Rue de Tolbiac;75013;2.34988;48.825687;kebabfrites;kebabfrites;;0;;;france-gourmet-paris-13;;1.9;5;1;0;0
+217;Frères Des Batignolles;Frères des Batignoles;Frères Des Batignolles;8 Rue de Clignancourt;75018;2.347228;48.884264;kebabfrites;les_deux;nom;0;0.5;node13462994418;freres-des-batignolles-paris-18;kebab;;0;1;0;0
+218;Fresh Kebab;Fresh Kebab;;;;2.3386079;48.8537176;osm;osm;;0;;node9788520435;;pancake / crepe / kebab;;;1;0;0
+219;Friends Burger;Friends Burger;;;;2.3393918;48.8442174;osm;osm;;0;;node1684818334;;burger / kebab / pizza;;;1;0;0
+220;Friterie des abbesses;;Friterie des abbesses;63 Rue des Abbesses;75018;2.335074;48.885654;kebabfrites;kebabfrites;;0;;;friterie-des-abbesses-paris-18;;3.3;1;1;0;0
+221;Frites d'Or;;Frites d'Or;154 Boulevard de Ménilmontant;75011;2.386377;48.862914;kebabfrites;kebabfrites;;0;;;frites-dor-paris-11;;;0;0;0;0
+222;Full Moon;Full Moon;Full Moon;103 Boulevards des Maréchaux;75017;2.317315;48.895533;kebabfrites;les_deux;nom;0;3.7;node9434732113;full-moon-paris-17;kebab;;0;1;0;1
+223;Galatasaray;;Galatasaray;Avenue Jean Jaures;75019;2.382839;48.886099;kebabfrites;kebabfrites;;0;;;galatasaray-paris-19;;;0;0;0;0
+224;Galerie kebab;Galerie Kebab;Galerie kebab;8 Rue Joubert;75009;2.331697;48.87467;kebabfrites;les_deux;nom;0;3.2;node11434890033;galerie-kebab-paris-09;kebab;3.7;4;1;0;0
+225;Gallika;;Gallika;7 Rue Godot de Mauroy;75009;2.326745;48.870687;kebabfrites;kebabfrites;;0;;;gallika-paris-09;;;0;1;0;0
+226;Gap;Gap;;;;2.3487027;48.8362204;osm;osm;;0;;node7462141285;;kebab;;;1;0;0
+227;Gems;Gems;;102 Rue du Faubourg Saint-Antoine;75012;2.3765909;48.8510625;osm;osm;;0;;node9587552538;;kebab / frite / burger;;;1;0;0
+228;GemÜse - Berliner Kebap;Gemüse – Berliner Kebap;GemÜse - Berliner Kebap;61 Rue Ramey;75018;2.345394;48.890536;kebabfrites;les_deux;nom;0;9.2;node6775655995;gemse-berliner-kebap-paris-18;kebab;;0;1;0;0
+229;Genç Urfa Durum;Urfa Durum;Genç Urfa Durum;11 Rue du Faubourg Saint-Denis;75010;2.352792;48.870251;kebabfrites;les_deux;nom;0;18.9;node1272453653;genc-urfa-durum-paris-10;kebab / mediterranean / kurde;3.8;5;1;0;0
+230;Goa Kebab Fusion;Goa Kebab Fusion;;2 Rue des Maraîchers;75020;2.4066656;48.8529207;osm;osm;;0;;node12100372911;;kebab;;;1;0;0
+231;Gobelins Fast;;Gobelins Fast;20 Rue Coypel;75013;2.354655;48.83329;kebabfrites;kebabfrites;;0;;;gobelins-fast-paris-13;;2.6;6;1;0;0
+232;Golden Food;;Golden Food;15 Rue de la Chapelle;75018;2.359669;48.891323;kebabfrites;kebabfrites;;0;;;golden-food-paris-18;;2.7;3;1;0;0
+233;Golden Food;Golden Food;Golden Food;132 Boulevard de la Villette;75019;2.370574;48.878655;kebabfrites;les_deux;nom;0;4.6;node731136329;golden-food-paris-19;kebab;;0;1;0;0
+234;Good Kebab;;Good Kebab;12 Rue Mouffetard;75005;2.349193;48.844471;kebabfrites;kebabfrites;;0;;;good-kebab-paris-05;;;0;1;0;0
+235;Good Time;Good Time;Good Time;81 Rue Tolbiac;75013;2.367766;48.82709;kebabfrites;les_deux;nom;0;1.2;node4356548569;good-time-paris-13;kebab;3.0;4;1;0;0
+236;Good Time;O'32;Good Time;32 Rue de Tolbiac;75013;2.372999;48.828644;kebabfrites;les_deux;distance_15m;1;2.6;node4352508093;good-time-paris-13-1;kebab;3.2;7;1;0;0
+237;Good Time Resto;;Good Time Resto;29 Rue de la Gaité;75014;2.323566;48.839538;kebabfrites;kebabfrites;;0;;;good-time-resto-paris-14;;3.5;3;1;0;0
+238;Graiky;Graiky;;12 Rue de Madagascar;75012;2.3976952;48.8352361;osm;osm;;0;;node12951461876;;kebab / african;;;1;0;0
+239;Grec Doner Kebab;Star Kebab;Grec Doner Kebab;253 Rue de Belleville;75019;2.398147;48.875555;kebabfrites;les_deux;distance_15m;1;5.5;node2973661238;grec-doner-kebab-paris-19;kebab;4.5;3;1;0;0
+240;Grecs-Pizzas Charenton;;Grecs-Pizzas Charenton;152 Rue de Charenton;75012;2.381306;48.845148;kebabfrites;kebabfrites;;0;;;grecs-pizzas-charenton-paris-12;;2.4;5;1;0;0
+241;Grenelle Food;;Grenelle Food;105 Boulevard de Grenelle;75015;2.297199;48.849519;kebabfrites;kebabfrites;;0;;;grenelle-food-paris-15;;1.9;6;1;0;0
+242;Grenelle Sandwich;;Grenelle Sandwich;105 bis Boulevard de Grenelle;75015;2.297308;48.849485;kebabfrites;kebabfrites;;0;;;grenelle-sandwich-paris-15;;1.9;8;1;0;0
+243;Grill Adana;Grill Adana;;83 Rue de la Roquette;75011;2.3781718;48.8569959;osm;osm;;0;;node3181192662;;kebab;;;1;0;0
+244;Grill agora;;Grill agora;150 Boulevard Masséna;75013;2.361449;48.819419;kebabfrites;kebabfrites;;0;;;grill-agora-paris-13;;3.5;1;1;0;0
+245;Grill Bosphore;Grill Bosphore;;;;2.3877644;48.8872189;osm;osm;;0;;node5846552175;;kebab / turkish / sandwich;;;1;0;0
+246;Grill Bosphore;Paris-Berlin;Grill Bosphore;1 Rue de Budapest;75009;2.327625;48.875958;kebabfrites;les_deux;distance_15m;1;3.2;node7008915397;grill-bosphore-paris-09;kebab;;0;1;0;0
+247;Grill bosphore;;Grill bosphore;8 Avenue Jean Jaures;75019;2.371017;48.882829;kebabfrites;kebabfrites;;0;;;grill-bosphore-paris-19-1;;4.2;1;1;0;0
+248;Grill Burger;;Grill Burger;20 Rue Saint Denis;75001;2.348057;48.859579;kebabfrites;kebabfrites;;0;;;grill-burger-paris-01;;;0;1;0;0
+249;Grill Istanbul;Istanbul Grill;Grill Istanbul;219 Rue du Faubourg Saint-Martin;75010;2.364895;48.881058;kebabfrites;les_deux;nom;0;3.3;node5170014964;grill-istanbul-paris-10;kebab;4.3;3;1;0;0
+250;Grill Menilmontant;Grill & Kebab;Grill Menilmontant;101 Rue de Ménilmontant;75020;2.391255;48.869141;kebabfrites;les_deux;distance_15m;1;3.3;node5431944021;grill-menilmontant-paris-20;kebab;5.0;2;1;0;0
+251;Grill Serina;Grill Serina;;2 Rue David d'Angers;;2.3882101;48.8829623;osm;osm;;0;;node3255852829;;burger / kebab;;;1;0;0
+252;Grill Urfa;;Grill Urfa;104 Avenue de Clichy;75017;2.322213;48.889571;kebabfrites;kebabfrites;;0;;;grill-urfa-paris-17;;;0;1;0;0
+253;Grillade Lafayette;;Grillade Lafayette;171 Rue la Fayette;75010;2.359134;48.879964;kebabfrites;kebabfrites;;0;;;grillade-lafayette-paris-10;;;0;1;0;0
+254;Grillades Istanbul;Grillades Istanbul;;106 Boulevard Jourdan;75014;2.3263561;48.823257;osm;osm;;0;;node992951501;;kebab;;;1;0;0
+255;Grillé;;Grillé;15 Rue Saint-Augustin;75002;2.336529;48.86883;kebabfrites;kebabfrites;;0;;;grille-paris-02;;3.8;5;1;0;0
+256;Gulshan;;Gulshan;30 Rue Ordener;75018;2.351225;48.891361;kebabfrites;kebabfrites;;0;;;gulshan-paris-18;;3.7;1;1;0;0
+257;Hak Yolu Restaurant;Hak Yolu;Hak Yolu Restaurant;13 Boulevard Saint-Martin;75003;2.36072;48.868035;kebabfrites;les_deux;nom;0;9.6;node3407045478;hak-yolu-restaurant-paris-03;kebab;4.2;1;1;0;0
+258;Hangar Türkü;;Hangar Türkü;29 Rue D’enghien;75010;2.35051;48.872005;kebabfrites;kebabfrites;;0;;;hangar-turku-paris-10;;;0;1;0;0
+259;Happy Days;KB Grill;Happy Days;163 Boulevard Lefébvre;75015;2.300756;48.82898;kebabfrites;les_deux;distance_15m;1;3.3;node2258859715;happy-days-paris-15;kebab;;0;1;0;0
+260;Happy Food;Kascroute;Happy Food;9 Rue de Bagnolet;75020;2.395211;48.856751;kebabfrites;les_deux;distance_15m;1;3.7;node12327600975;happy-food-paris-20;kebab;;0;1;0;0
+261;Happy Time;;Happy Time;15 Rue Guy de la Brosse;75005;2.35506;48.844843;kebabfrites;kebabfrites;;0;;;happy-time-paris-05;;;0;1;0;1
+262;Hisar;;Hisar;18 Rue Cardinet;75017;2.302627;48.881625;kebabfrites;kebabfrites;;0;;;hisar-paris-17;;3.4;4;1;0;0
+263;Hot snack;Hot snack;;;;2.3774442;48.8231345;osm;osm;;0;;node8068619034;;kebab / pizza;;;1;0;0
+264;Hot Snack;;Hot Snack;21 Avenue de la Porte de Vitry;75013;2.378169;48.822563;kebabfrites;kebabfrites;;0;;;hot-snack-paris-13;;;0;0;0;0
+265;House Burger;;House Burger;90 Rue de Rochechouart;75009;2.346933;48.882841;kebabfrites;kebabfrites;;0;;;house-burger-paris-09;;3.8;1;1;0;0
+266;House Food;House of Food;House Food;86 Rue Albert;75013;2.370708;48.827252;kebabfrites;les_deux;distance_15m;1;1.2;node10912955186;house-food-paris-13;kebab;;0;1;0;0
+267;House Food;;House Food;76 Rue de la Procession;75015;2.310558;48.836025;kebabfrites;kebabfrites;;0;;;house-food-paris-15;;3.1;5;1;0;0
+268;Ikinci Bahar;;Ikinci Bahar;36 Rue du Faubourg Saint-Denis;75010;2.353542;48.871192;kebabfrites;kebabfrites;;0;;;ikinci-bahar-paris-10;;;0;1;0;0
+269;Impact;Impact;;42 Rue du Faubourg du Temple;;2.3690106;48.8692577;osm;osm;;0;;node4612973389;;kebab;;;1;0;0
+270;Impact Berliner Kebap;Impact Berliner Kebap;Impact Berliner Kebap;119 Rue du Chemin Vert;75011;2.382978;48.861783;kebabfrites;les_deux;nom;0;2.6;node11160270204;impact-berliner-kebap-paris-11;german / kebab;4.7;1;1;0;0
+271;Issot;Issot;;;;2.3159398;48.8284106;osm;osm;;0;;node1389822677;;kebab;;;1;0;0
+272;Istambul;;Istambul;19 Rue Saint Denis;75001;2.347763;48.859458;kebabfrites;kebabfrites;;0;;;istambul-paris-01;;;0;1;0;0
+273;Istambul grill;;Istambul grill;98 Rue Monge;75005;2.351466;48.840658;kebabfrites;kebabfrites;;0;;;istambul-grill-paris-05;;;0;1;0;0
+274;Istanbul;Istanbul;;;;2.3833599;48.8501392;osm;osm;;0;;node12042448669;;kebab;;;1;0;0
+275;Istanbul;;Istanbul;159 Rue Saint Charles;75015;2.281947;48.842324;kebabfrites;kebabfrites;;0;;;istanbul-paris-15;;1.7;1;1;0;0
+276;Istanbul;;Istanbul;78 Rue de Javel;75015;2.284387;48.844474;kebabfrites;kebabfrites;;0;;;istanbul-paris-15-1;;4.1;6;1;0;0
+277;Istanbul Ayasofya;Ayasofya;Istanbul Ayasofya;9 bis Rue Michel Chasles;75012;2.37371;48.847154;kebabfrites;les_deux;distance_15m;1;6.1;node534901245;istanbul-ayasofya-paris-12;kebab;4.0;7;1;0;0
+278;Istanbul Gourmand;Istanbul Gourmand;Istanbul Gourmand;206 Avenue Jean Jaures;75019;2.392634;48.888494;kebabfrites;les_deux;nom;0;5.1;node863509181;istanbul-gourmand-paris-19;kebab;2.9;7;1;0;0
+279;Istanbul grill;Istanbul grill;;10 Rue de Tolbiac;75013;2.375227;48.829878;osm;osm;;0;;node2378416373;;kebab;;;1;0;0
+280;Istanbul Grill;Istanbul Grill;;;;2.3457644;48.8583909;osm;osm;;0;;node9807521818;;kebab;;;1;0;0
+281;Istanbul grill;;Istanbul grill;66 Rue Mouffetard;75005;2.349593;48.84284;kebabfrites;kebabfrites;;0;;;istanbul-grill-paris-05;;3.3;1;1;0;0
+282;Istanbul Grill Kebab;Istanbul;Istanbul Grill Kebab;94 Boulevard de Port-Royal;75005;2.337988;48.839516;kebabfrites;les_deux;nom;0;3.8;node4820458122;istanbul-grill-kebab-paris-05;kebab;3.3;9;1;0;0
+283;Istanbul Lyon;Grill Istanbul Kebab;Istanbul Lyon;4 Rue Michel Chasles;75012;2.374033;48.846342;kebabfrites;les_deux;distance_15m;1;1.2;node3596314875;istanbul-lyon-paris-12;kebab;3.3;5;1;0;0
+284;Izmir;;Izmir;10 Rue Miollis;75015;2.305227;48.846255;kebabfrites;kebabfrites;;0;;;izmir-paris-15;;;0;1;0;0
+285;Jannat;Jannat;;;;2.3448145;48.8406359;osm;osm;;0;;node9843859459;;kebab / burger;;;1;0;0
+286;Jean-Pierre Kebab;Jean-Pierre Kebab;;48 Rue Jean-Pierre Timbaud;75011;2.3726292;48.8663662;osm;osm;;0;;node7193057520;;kebab;;;1;0;0
+287;Jubakebab;Juba Kebab;Jubakebab;125 Rue Vaugirard;75015;2.318509;48.844554;kebabfrites;les_deux;distance_15m;1;2.6;node3319974680;jubakebab-paris-15;kebab;;0;1;0;0
+288;Kamer;Kamer;;54 Boulevard Barbès;75018;2.3498019;48.8878633;osm;osm;;0;;node8595703997;;kebab;;;1;0;0
+289;Kaza Maza;;Kaza Maza;1 Rue de l'École Polytechnique;75005;2.348173;48.84739;kebabfrites;kebabfrites;;0;;;kaza-maza-paris-05;;4.0;5;1;0;0
+290;Kebab Alésia;Kebab Alésia;Kebab Alésia;37 Rue Alésia;75014;2.332711;48.827687;kebabfrites;les_deux;nom;0;8.5;node2194658853;kebab-alesia-paris-14;kebab;;0;1;0;0
+291;Kebab City;;Kebab City;2 Rue Doct Potain;75019;2.398031;48.875622;kebabfrites;kebabfrites;;0;;;kebab-city-paris-19;;;0;1;0;0
+292;Kebab Dary Food;;Kebab Dary Food;54 Rue Fondary;75015;2.296298;48.846835;kebabfrites;kebabfrites;;0;;;kebab-dary-food-paris-15;;3.6;2;1;0;0
+293;Kebab Des Batignolles - L'original;;Kebab Des Batignolles - L'original;43 Rue des Batignolles;75017;2.31992;48.885465;kebabfrites;kebabfrites;;0;;;restaurant-bodrum-paris-17;;3.7;103;1;0;1
+294;Kebab Élysée L'Étoile;Kebab Élysée L'Étoile;;2 Rue des Acacias;75017;2.2896736;48.8760337;osm;osm;;0;;node6117267571;;kebab;;;1;0;0
+295;Kebab Fresh Tacos;Kebab Fresh Tacos;;28 Boulevard de Clichy;75018;2.3370162;48.8827045;osm;osm;;0;;node5935026259;;kebab;;;1;0;0
+296;Kebab gare du nord;;Kebab gare du nord;12 Boulevard de Denain;75010;2.354925;48.879649;kebabfrites;kebabfrites;;0;;;kebab-gare-du-nord-paris-10;;3.8;1;1;0;0
+297;Kebab Gourmets;;Kebab Gourmets;85 Rue de Reuilly;75012;2.389875;48.844686;kebabfrites;kebabfrites;;0;;;kebab-gourmets-paris-12;;2.8;1;1;0;0
+298;Kebab House;Kebab House;;89 Rue de Charonne;;2.3823062;48.8540794;osm;osm;;0;;node11647032990;;kebab;;;1;0;0
+299;Kebab House;;Kebab House;122 Rue Oberkampf;75011;2.379767;48.866147;kebabfrites;kebabfrites;;0;;;kebab-house-paris-11;;;0;1;0;0
+300;Kebab Istanbul;Kebab Istanbul;;;;2.3173229;48.8805768;osm;osm;;0;;node7725333205;;kebab;;;1;0;0
+301;Kebab Libanais Pigalle;;Kebab Libanais Pigalle;54 Boulevard de Clichy;75009;2.334233;48.883027;kebabfrites;kebabfrites;;0;;;kebab-libanais-pigalle-paris-09;;;0;0;0;0
+302;Kebab Mina;Kebab Mina;;;;2.3396106;48.8834904;osm;osm;;0;;node9377049417;;kebab;;;1;0;0
+303;Kebab paradise;;Kebab paradise;81 Rue Rambuteau;75001;2.349018;48.862176;kebabfrites;kebabfrites;;0;;;kebab-paradise-paris-01;;;0;1;0;0
+304;Kebab Paris;;Kebab Paris;108 Avenue d'Italie;75013;2.357467;48.824601;kebabfrites;kebabfrites;;0;;;kebab-paris-paris-13;;4.2;1;1;0;0
+305;Kebab Rayé;;Kebab Rayé;3 Quai Penhard et Levassor;75013;2.385253;48.827392;kebabfrites;kebabfrites;;0;;;kebab-raye-paris-13;;;0;1;0;0
+306;Kebab reuilly;Restaurant Krystal;Kebab reuilly;47 Boulevard Reuilly;75012;2.394064;48.839591;kebabfrites;les_deux;distance_15m;1;3.8;node10609138981;kebab-reuilly-paris-12;kebab;3.3;7;1;0;0
+307;Kebab trinité;;Kebab trinité;5 Place d'Estienne d'Orves;75009;2.330713;48.876839;kebabfrites;kebabfrites;;0;;;kebab-trinite-paris-09;;;0;1;0;0
+308;Kehribar Istanbul;;Kehribar Istanbul;1 Rue des Fossés Saint-Jacques;75005;2.343263;48.846075;kebabfrites;kebabfrites;;0;;;kehribar-istanbul-paris-05;;;0;1;0;0
+309;Kemer;;Kemer;53 Rue des Martyrs;75009;2.340241;48.880301;kebabfrites;kebabfrites;;0;;;kemer-paris-09;;;0;1;0;0
+310;Kifak;;Kifak;87 Rue Ordener;75018;2.347744;48.891798;kebabfrites;kebabfrites;;0;;;kifak-paris-18;;;0;1;0;0
+311;Kifolie;Kifolie;;;;2.3784717;48.8710472;osm;osm;;0;;node3366437092;;kebab;;;1;0;0
+312;Kil Bill;;Kil Bill;Boulevard Davout;75020;2.410207;48.855545;kebabfrites;kebabfrites;;0;;;kil-bill-paris-20;;4.1;3;0;0;0
+313;King Coq;King Coq;;;;2.3513261;48.8868858;osm;osm;;0;;node6010571952;;burger / kebab / fried_chicken / chicken;;;1;0;0
+314;King Falafel Palace;;King Falafel Palace;24 Rue des Rosiers;75004;2.359597;48.857146;kebabfrites;kebabfrites;;0;;;king-falafel-palace-paris-04;;;0;1;0;0
+315;King Food;King Food;King Food;6 Rue Charles Moureu;75013;2.363343;48.826956;kebabfrites;les_deux;nom;0;3.7;node2301505887;king-food-paris-13;kebab;2.3;1;1;0;0
+316;King Sandwich;;King Sandwich;13 Place de la République;75003;2.363494;48.866971;kebabfrites;kebabfrites;;0;;;king-sandwich-paris-03;;1.4;1;1;0;0
+317;Kingfood;;Kingfood;107 Rue Manin;75019;2.388079;48.883338;kebabfrites;kebabfrites;;0;;;kingfood-paris-19;;;0;1;0;0
+318;Kiziroglu Le Grand Pacha;;Kiziroglu Le Grand Pacha;201 bis Rue Raymond Losserand;75014;2.308109;48.828903;kebabfrites;kebabfrites;;0;;;kiziroglu-le-grand-pacha-paris-14;;3.6;2;1;0;0
+319;Koch!;;Koch!;54 Rue Basfroi;75011;2.378088;48.856616;kebabfrites;kebabfrites;;0;;;koch-paris-11;;;0;1;0;0
+320;Kool Too;;Kool Too;135 Rue des Pyrénées;75020;2.403351;48.857966;kebabfrites;kebabfrites;;0;;;kool-too-paris-20;;2.8;3;1;0;0
+321;Köul Kebab;;Köul Kebab;46 Rue Véron;75018;2.334524;48.885372;kebabfrites;kebabfrites;;0;;;koul-kebab-paris-18;;;0;1;0;0
+322;Kpital;Kpital;;317 Rue des Pyrénées;75020;2.3930448;48.8709059;osm;osm;;0;;node9211033956;;burger / kebab / pizza;;;1;0;0
+323;Kuisinistan;Kuisinistan;;37 Rue de Palestro;;2.3521686;48.8668625;osm;osm;;0;;node10222519337;;kebab;;;1;0;0
+324;Kusadasi;Kusadasi;;;;2.3542973;48.8463247;osm;osm;;0;;node2199500561;;kebab;;;1;0;0
+325;"L&#039;atelier Dürüm";;"L&#039;atelier Dürüm";41 Rue de Clignancourt;75018;2.34743;48.886335;kebabfrites;kebabfrites;;0;;;latelier-durum-paris-18;;;0;1;0;0
+326;"L&#39;atelier Du Kebab";L'atelier du Kebab;"L&#39;atelier Du Kebab";119 Rue Pelleport;75020;2.398414;48.871612;kebabfrites;les_deux;nom;0;1.0;node12401957101;l-39atelier-du-kebab-paris-20;kebab;;0;1;0;0
+327;"L&#39; île De Crête";Papillon;"L&#39; île De Crête";10 Rue Mouffetard;75005;2.349151;48.844591;kebabfrites;les_deux;distance_15m;1;11.9;node1676994736;l-ile-de-crete-paris-05;kebab / turkish;3.9;16;1;0;0
+328;L'Afghanistan;;L'Afghanistan;48 Rue Saint Maur;75011;2.380114;48.862297;kebabfrites;kebabfrites;;0;;;lafghanistan-paris-11;;;0;1;0;0
+329;L'Anatolie;;L'Anatolie;57 Rue Caulaincourt;75018;2.334979;48.889513;kebabfrites;kebabfrites;;0;;;lanatolie-paris-18;;;0;1;0;0
+330;L'arche aux saveurs;;L'arche aux saveurs;3 Rue d'Argenson;75008;2.317036;48.874489;kebabfrites;kebabfrites;;0;;;larche-aux-saveurs-paris-08;;;0;1;0;0
+331;L'as du fallafel;;L'as du fallafel;34 Rue des Rosiers;75004;2.359064;48.857413;kebabfrites;kebabfrites;;0;;;las-du-fallafel-paris-04;;3.3;20;1;0;0
+332;L'atelier du burger;L'atelier du burger;;;;2.3739722;48.881984;osm;osm;;0;;node2917992933;;kebab;;;1;0;0
+333;L'Authentique Panini;O'Djerba;L'Authentique Panini;399 Rue de Vaugirard;75015;2.289725;48.833454;kebabfrites;les_deux;distance_15m;1;14.2;node9801587923;lauthentique-panini-paris-15;kebab / pizza;;0;1;0;0
+334;L'Entracte;;L'Entracte;92 Avenue du Docteur Arnold Netter;75012;2.406367;48.847022;kebabfrites;kebabfrites;;0;;;lentracte-paris-12;;2.8;4;1;0;0
+335;L'escale de Bercy;Le Club;L'escale de Bercy;8 Rue de Dijon;75012;2.385945;48.835489;kebabfrites;les_deux;distance_15m;1;11.1;node8763382362;lescale-de-bercy-paris-12;kebab;2.8;12;1;0;0
+336;L'escale de l'auberges;;L'escale de l'auberges;176 Rue de Bagnolet;75020;2.408145;48.864007;kebabfrites;kebabfrites;;0;;;lescale-de-lauberges-paris-20;;1.9;1;1;0;0
+337;L'Escale de la Place;L'Escale de la Place;;;;2.3949519;48.8770594;osm;osm;;0;;node5774500953;;kebab;;;1;0;0
+338;L'Escale De Plaisance;L'Escale de Plaisance;L'Escale De Plaisance;180 Rue d'Alésia;75014;2.313111;48.832247;kebabfrites;les_deux;nom;0;4.8;node10174735537;lescale-de-plaisance-paris-14;kebab;2.9;14;1;0;0
+339;L'escapade;;L'escapade;44 Rue Baudricourt;75013;2.363786;48.826907;kebabfrites;kebabfrites;;0;;;lescapade-paris-13;;;0;1;0;0
+340;L'étage;;L'étage;9 Rue des Amandiers;75020;2.389286;48.865731;kebabfrites;kebabfrites;;0;;;letage-paris-20;;;0;0;0;0
+341;L'étoile;;L'étoile;220 Rue de la Convention;75015;2.298838;48.836424;kebabfrites;kebabfrites;;0;;;letoile-paris-15;;2.8;4;1;0;0
+342;L'Etoile de Tunis;;L'Etoile de Tunis;42 Boulevard Barbès;75018;2.349786;48.886918;kebabfrites;kebabfrites;;0;;;letoile-de-tunis-paris-18;;2.0;1;1;0;0
+343;L'etoile Du Bonheur;;L'etoile Du Bonheur;15 Rue Guy de la Brosse;75005;2.35506;48.844843;kebabfrites;kebabfrites;;0;;;letoile-du-bonheur-paris-13;;3.5;1;1;0;1
+344;L'Express;;L'Express;13 Boulevard des Batignolles;75017;2.321609;48.882549;kebabfrites;kebabfrites;;0;;;lexpress-paris-17;;;0;0;0;0
+345;L'Oasis;;L'Oasis;14 Rue du 8 Mai 1945;75010;2.356483;48.876533;kebabfrites;kebabfrites;;0;;;loasis-paris-10;;;0;1;0;0
+346;L'Oasis Du Nord;;L'Oasis Du Nord;11 Rue de Dunkerque;75010;2.356631;48.879507;kebabfrites;kebabfrites;;0;;;loasis-du-nord-paris-10;;2.8;3;1;0;0
+347;L'Oasis Jussieu;;L'Oasis Jussieu;9 Rue des Boulangers;75005;2.353954;48.845829;kebabfrites;kebabfrites;;0;;;loasis-jussieu-paris-05;;;0;1;0;0
+348;L'Orchidée;;L'Orchidée;56 Rue des Dames;75017;2.320973;48.883766;kebabfrites;kebabfrites;;0;;;lorchidee-paris-17;;3.8;1;1;0;0
+349;L'Orient Express;Orient Express;L'Orient Express;32 Rue du Faubourg du Temple;75011;2.3681;48.868909;kebabfrites;les_deux;nom;0;22.5;node3361545332;lorient-express-paris-11;kebab;3.7;2;1;0;0
+350;L'Oriental;;L'Oriental;58 Rue de l'Ourcq;75019;2.379389;48.89226;kebabfrites;kebabfrites;;0;;;loriental-paris-19;;;0;1;0;0
+351;L'original;;L'original;69 Rue Ordener;75018;2.350225;48.891341;kebabfrites;kebabfrites;;0;;;loriginal-paris-18;;4.1;25;1;0;0
+352;La baguette du boucher;La baguette du boucher;;;;2.3803798;48.8730416;osm;osm;;0;;node5767486754;;kebab;;;1;0;0
+353;La Baraka;;La Baraka;176 Rue du Faubourg Saint-Antoine;75012;2.382403;48.85021;kebabfrites;kebabfrites;;0;;;la-baraka-paris-12;;2.3;1;1;0;0
+354;La Boule;La Boule Maître Kebabier;La Boule;118 Rue Saint-Denis;75002;2.350282;48.864512;kebabfrites;les_deux;distance_15m;1;2.4;node691721089;la-boule-paris-02;kebab;;0;1;0;0
+355;La Capadocce;;La Capadocce;29 Rue du Rocher;75008;2.321395;48.876981;kebabfrites;kebabfrites;;0;;;la-capadocce-paris-08;;;0;1;0;0
+356;La capitale;;La capitale;32 Avenue de Flandre;75019;2.371809;48.886295;kebabfrites;kebabfrites;;0;;;la-capitale-paris-19;;4.5;2;1;0;0
+357;La Cappadoce;La Cappadoce;;;;2.3715454;48.8471577;osm;osm;;0;;node535800369;;kebab;;;1;0;0
+358;La cappadoce;La Cappadoce;La cappadoce;75 Rue de la Roquette;75011;2.377333;48.856663;kebabfrites;les_deux;nom;0;18.7;node3181206024;la-cappadoce-paris-11;kebab;;0;1;0;0
+359;La Centrale Bastille;;La Centrale Bastille;16 Rue de la Roquette;75011;2.370883;48.853745;kebabfrites;kebabfrites;;0;;;la-centrale-bastille-paris-11;;;0;1;0;0
+360;La Coupole;La Coupole;;;;2.3612559;48.8860205;osm;osm;;0;;node1035711050;;kebab / burger / tacos / pizza / sandwich;;;1;0;0
+361;La Croisette;;La Croisette;68 Avenue de Flandre;75019;2.37475;48.888726;kebabfrites;kebabfrites;;0;;;la-croisette-paris-19;;;0;1;0;0
+362;La fin de la faim;;La fin de la faim;14 Boulevard Jourdan;75014;2.34259;48.819826;kebabfrites;kebabfrites;;0;;;la-fin-de-la-faim-paris-14;;;0;1;0;0
+363;La Focaccina;Pacha Grill;La Focaccina;119 Rue Didot;75014;2.314974;48.827563;kebabfrites;les_deux;distance_15m;1;4.7;node10074050320;la-focaccina-paris-14;kebab;3.8;1;1;0;0
+364;La Fringale;La Fringale;;;;2.3286503;48.8971476;osm;osm;;0;;node9433205930;;kebab;;;1;0;0
+365;La Grèce;;La Grèce;3 Place Vénétie;75013;2.364171;48.821735;kebabfrites;kebabfrites;;0;;;la-grece-paris-13;;2.8;6;1;0;0
+366;La Machoi;;La Machoi;98 Boulevard de Rochechouart;75018;2.341712;48.882605;kebabfrites;kebabfrites;;0;;;la-machoi-paris-18;;;0;1;0;0
+367;La Médina;;La Médina;199 Rue de Crimée;75019;2.375727;48.89141;kebabfrites;kebabfrites;;0;;;la-medina-paris-19;;;0;1;0;0
+368;La paix;;La paix;14 Rue d'Odessa;75014;2.324454;48.842297;kebabfrites;kebabfrites;;0;;;la-paix-paris-14;;3.4;26;1;0;0
+369;La Palmeraie;;La Palmeraie;11 Rue de la Gaité;75014;2.324242;48.840365;kebabfrites;kebabfrites;;0;;;la-palmeraie-paris-14;;3.1;6;1;0;0
+370;La Parisienne;;La Parisienne;10 Rue des Petites Écuries;75010;2.353322;48.873223;kebabfrites;kebabfrites;;0;;;la-parisienne-paris-10;;;0;1;0;0
+371;La Parisienne;;La Parisienne;24 Boulevard Diderot;75012;2.374846;48.845833;kebabfrites;kebabfrites;;0;;;la-parisienne-paris-12;;2.0;3;1;0;0
+372;La porte St Denis;Nefis;La porte St Denis;9 Rue du Faubourg Saint-Denis;75010;2.352757;48.870186;kebabfrites;les_deux;distance_15m;1;3.8;node8380375018;la-porte-st-denis-paris-10;kebab / turkish;3.4;11;1;0;0
+373;La Turquoise;;La Turquoise;99 Rue Falguière;75015;2.311328;48.83801;kebabfrites;kebabfrites;;0;;;la-turquoise-paris-15;;;0;1;0;0
+374;La Voie Lactée;La Voie Lactée;La Voie Lactée;3 Rue des Ecoles;75005;2.35227;48.847501;kebabfrites;les_deux;nom;0;3.9;node7515771363;la-voie-lactee-paris-05;kebab / turkish;3.8;50;1;0;0
+375;La Zorba;;La Zorba;Rue du Faubourg du Temple;75010;2.370774;48.870012;kebabfrites;kebabfrites;;0;;;la-zorba-paris-10;;;0;0;0;0
+376;Ladess;;Ladess;15 Avenue de Clichy;75017;2.326576;48.884976;kebabfrites;kebabfrites;;0;;;ladess-paris-17;;4.0;25;1;0;0
+377;Ladess;;Ladess;1 Boulevard Bertier;75017;2.313621;48.894127;kebabfrites;kebabfrites;;0;;;ladess-paris-17-1;;4.2;1;1;0;0
+378;ladid;ladid;;;;2.3718073;48.8617572;osm;osm;;0;;node3201576010;;kebab;;;1;0;0
+379;Le 140;;Le 140;140 Avenue d'Italie;75013;2.357936;48.823095;kebabfrites;kebabfrites;;0;;;le-140-paris-13;;;0;1;0;0
+380;Le 32;Le 32;;;;2.2816898;48.8673326;osm;osm;;0;;node5331096234;;kebab;;;1;0;0
+381;Le 32;;Le 32;32 Rue des Belles Feuilles;75016;2.276375;48.855609;kebabfrites;kebabfrites;;0;;;le-32-paris-16;;4.8;20;1;0;0
+382;Le 54 Restaurant;;Le 54 Restaurant;54 Rue Alexandre Dumas;75020;2.398529;48.855057;kebabfrites;kebabfrites;;0;;;le-54-restaurant-paris-20;;5.0;1;0;0;0
+383;Le 60;;Le 60;60 Rue du Ruisseau;75018;2.340745;48.894513;kebabfrites;kebabfrites;;0;;;le-60-paris-18;;;0;1;0;0
+384;Le Baal;;Le Baal;14 Rue Sauval;75001;2.34259;48.862011;kebabfrites;kebabfrites;;0;;;le-baal-paris-01;;;0;1;0;0
+385;Le Babylone;;Le Babylone;21 Rue Daval;75011;2.371133;48.854656;kebabfrites;kebabfrites;;0;;;le-babylone-paris-11;;;0;1;0;0
+386;Le Baron;;Le Baron;3 Rue de Washington;75008;2.301683;48.872358;kebabfrites;kebabfrites;;0;;;le-baron-paris-08;;1.6;3;1;0;0
+387;Le Bellan;Le Bellan;;10 Rue Léopold-Bellan;;2.3465227;48.8665236;osm;osm;;0;;node2689705043;;kebab;;;1;0;0
+388;Le Berlinois;Le Berlinois;;;;2.2959519;48.8373119;osm;osm;;0;;node4136600990;;kebab;;;1;0;0
+389;Le Berlinois;Le Berlinois;Le Berlinois;64 bis Rue du Ruisseau;75018;2.340926;48.894941;kebabfrites;les_deux;nom;0;0.9;node11946028339;le-berlinois-paris-18;kebab;;0;1;0;0
+390;Le Best One;;Le Best One;20 Rue Barbanegre;75019;2.384822;48.893525;kebabfrites;kebabfrites;;0;;;le-best-one-paris-19;;;0;1;0;0
+391;Le Bosphore;;Le Bosphore;82 Rue Saint-Denis;75001;2.34949;48.862227;kebabfrites;kebabfrites;;0;;;le-bosphore-paris-01;;3.5;2;1;0;0
+392;Le Bosphore;;Le Bosphore;57 Rue du Faubourg Montmartre;75009;2.34048;48.87558;kebabfrites;kebabfrites;;0;;;le-bosphore-paris-09;;;0;1;0;0
+393;Le Bosphore;;Le Bosphore;8 Rue du 8 Mai 1945;75010;2.357152;48.876422;kebabfrites;kebabfrites;;0;;;le-bosphore-paris-10;;2.5;6;1;0;0
+394;Le Bosphore;Le Bosphore;Le Bosphore;35 Rue d'Avron;75020;2.401111;48.851899;kebabfrites;les_deux;nom;0;9.5;node493729412;le-bosphore-paris-20;kebab;3.6;4;1;0;0
+395;Le buffet cristal;;Le buffet cristal;Rue de Mazagran;75010;2.351677;48.870658;kebabfrites;kebabfrites;;0;;;le-buffet-cristal-paris-10;;1.4;8;0;0;0
+396;Le cap de Bercy;Cap de Bercy;Le cap de Bercy;38 Boulevard de Bercy;75012;2.380609;48.840106;kebabfrites;les_deux;nom;0;3.2;node1829425276;le-cap-de-bercy-paris-12;kebab / sandwich;3.4;4;1;0;0
+397;Le Caravanserail;;Le Caravanserail;2 bis Rue Neuve Popincourt;75011;2.373792;48.864691;kebabfrites;kebabfrites;;0;;;le-caravanserail-paris-11;;;0;1;0;0
+398;Le Carthage;;Le Carthage;22 Rue Juliette Dodu;75010;2.36878;48.875974;kebabfrites;kebabfrites;;0;;;le-carthage-paris-10;;;0;1;0;0
+399;Le Cedre;Le Cèdre;Le Cedre;6 Rue Mouffetard;75005;2.349129;48.844729;kebabfrites;les_deux;nom;0;1.0;node1696042961;le-cedre-paris-05;kebab / lebanese;4.3;6;1;0;0
+400;Le Chicken;;Le Chicken;74 Rue d'Avron;75020;2.404476;48.852317;kebabfrites;kebabfrites;;0;;;le-chicken-paris-20;;;0;1;0;0
+401;Le Chikanos;;Le Chikanos;6 Rue Henri Dubouillon;75020;2.404527;48.872882;kebabfrites;kebabfrites;;0;;;le-chikanos-paris-20;;;0;1;0;0
+402;Le Comptoir Du Kebab;;Le Comptoir Du Kebab;267 Boulevard Voltaire;75011;2.393844;48.849875;kebabfrites;kebabfrites;;0;;;le-comptoir-du-kebab-paris-11;;;0;1;0;0
+403;Le Constantinois;;Le Constantinois;54 Rue de la Santé;75014;2.341131;48.831261;kebabfrites;kebabfrites;;0;;;le-constantinois-paris-14;;3.8;3;1;0;0
+404;Le Cristal 1981;Le Cristal 1981;;2 Rue de Mazagran;75010;2.351261;48.8701989;osm;osm;;0;;node14099804901;;kebab;;;1;0;0
+405;Le Daily Syrien;;Le Daily Syrien;55 Rue du Faubourg-Saint-Denis;75010;2.353715;48.871899;kebabfrites;kebabfrites;;0;;;le-daily-syrien-paris-10;;;0;1;0;0
+406;Le délice d'Istanbul;;Le délice d'Istanbul;11 Rue du 8 Mai 1945;75010;2.357311;48.876191;kebabfrites;kebabfrites;;0;;;le-delice-distanbul-paris-10;;;0;1;0;0
+407;Le délice d'Istanbul;;Le délice d'Istanbul;7 bis Avenue D Italie;75013;2.356408;48.829864;kebabfrites;kebabfrites;;0;;;le-delice-distanbul-paris-13;;2.2;8;1;0;0
+408;Le Djamel;Le Djamel;;9 Rue Léon;75018;2.3533716;48.8873092;osm;osm;;0;;node6007337330;;kebab / shawarma / tacos;;;1;0;0
+409;Le Fleurus;Grill Instanbul;Le Fleurus;10 Boulevard Jourdan;75014;2.343031;48.819772;kebabfrites;les_deux;distance_15m;1;3.4;node931570181;le-fleurus-paris-14;burger / kebab / pizza;;0;1;0;0
+410;Le Giros;;Le Giros;57 Rue Lamarck;75018;2.337166;48.88984;kebabfrites;kebabfrites;;0;;;le-giros-paris-18;;2.9;3;0;0;0
+411;Le Gyros;;Le Gyros;3 Rue de la Harpe;75005;2.34471;48.852973;kebabfrites;kebabfrites;;0;;;le-gyros-paris-05;;2.8;2;1;0;0
+412;Le Kebs;;Le Kebs;35 Rue Davy;75017;2.32342;48.891544;kebabfrites;kebabfrites;;0;;;le-kebs-paris-17;;;0;1;0;0
+413;Le Kervan;Restaurant Saray;Le Kervan;64 Boulevard de la Villette;75019;2.373916;48.87514;kebabfrites;les_deux;distance_15m;1;2.2;node2882557432;le-kervan-paris-19;kebab;3.1;4;1;0;0
+414;Le Maghreb;;Le Maghreb;124 Boulevard de la Chapelle;75018;2.350097;48.883979;kebabfrites;kebabfrites;;0;;;le-maghreb-paris-18;;;0;1;0;0
+415;Le Manolya;Snap Food;Le Manolya;136 Boulevard Vincent Auriol;75013;2.361025;48.832823;kebabfrites;les_deux;distance_15m;1;5.2;node1910433734;le-manolya-paris-13;kebab;3.2;3;1;0;0
+416;Le Med;;Le Med;145 Avenue de Clichy;75017;2.318881;48.891194;kebabfrites;kebabfrites;;0;;;le-med-paris-17;;;0;1;0;0
+417;Le Méditérranée;;Le Méditérranée;80 Boulevard Ornano;75018;2.345283;48.897151;kebabfrites;kebabfrites;;0;;;le-mediterranee-paris-18;;;0;1;0;0
+418;Le Mimosa;;Le Mimosa;79 Rue Croix Nivert;75015;2.296137;48.84385;kebabfrites;kebabfrites;;0;;;le-mimosa-paris-15;;2.2;7;1;0;0
+419;Le Nilu's;Le Nilu's;Le Nilu's;192 Rue Faubourg Saint Antoine;75012;2.383757;48.850086;kebabfrites;les_deux;nom;0;1.2;node1468378337;le-nilus-paris-12;kebab;2.9;8;1;0;0
+420;Le Pacha Grill;Le Pacha Grill;Le Pacha Grill;120 Cours de Vincennes;75012;2.41062;48.846701;kebabfrites;les_deux;nom;0;9.5;node2256110879;le-pacha-grill-paris-12;kebab;2.4;2;1;0;0
+421;Le Palace;La Cascade Istanbul;Le Palace;42 Boulevard Ornano;75018;2.347611;48.894371;kebabfrites;les_deux;distance_15m;1;1.9;node14305866299;le-palace-paris-18;kebab;1.6;3;1;0;0
+422;Le palais du sandwich;;Le palais du sandwich;137 Rue d'Alèsia;75014;2.321614;48.829562;kebabfrites;kebabfrites;;0;;;le-palais-du-sandwich-paris-14;;;0;1;0;0
+423;Le Paname;;Le Paname;23 Rue de la Chapelle;75018;2.359678;48.891976;kebabfrites;kebabfrites;;0;;;le-paname-paris-18;;3.0;2;1;0;0
+424;Le Penalty;;Le Penalty;132 Rue de la Tombe Issoire;75014;2.331064;48.82452;kebabfrites;kebabfrites;;0;;;le-penalty-paris-14;;;0;1;0;0
+425;Le Petit Sultan;;Le Petit Sultan;1 bis Rue Bleue;75009;2.347762;48.875753;kebabfrites;kebabfrites;;0;;;le-petit-sultan-paris-09;;;0;1;0;0
+426;Le Plaisir indien;;Le Plaisir indien;19 Rue du Faubourg du Temple;75010;2.36614;48.868464;kebabfrites;kebabfrites;;0;;;le-plaisir-indien-paris-10;;3.7;13;1;0;0
+427;Le Prélud;;Le Prélud;34 Rue de Ponthieu;75008;2.308342;48.871145;kebabfrites;kebabfrites;;0;;;le-prelud-paris-08;;3.8;2;1;0;0
+428;Le Rapid de Lyon;;Le Rapid de Lyon;11 Rue Emile Gilbert;75012;2.373048;48.846635;kebabfrites;kebabfrites;;0;;;le-rapid-de-lyon-paris-12;;0.8;1;1;0;0
+429;Le Rapide Montmartre;;Le Rapide Montmartre;8 Rue du Faubourg Montmartre;75009;2.343306;48.872149;kebabfrites;kebabfrites;;0;;;le-rapide-montmartre-paris-09;;4.6;3;1;0;0
+430;Le Relais de la Bastille;;Le Relais de la Bastille;11 Rue de la Roquette;75011;2.371009;48.854133;kebabfrites;kebabfrites;;0;;;le-relais-de-la-bastille-paris-11;;2.2;3;1;0;0
+431;Le rencard;Le rencard;;;;2.313655;48.8314409;osm;osm;;0;;node8855964840;;kebab;;;1;0;0
+432;Le Rencard;Le Rencard;;;;2.3599624;48.8380567;osm;osm;;0;;way259655407;;kebab / pizza;;;1;0;0
+433;Le Riyad Parisien;;Le Riyad Parisien;59 Rue Ordener;75018;2.351134;48.891173;kebabfrites;kebabfrites;;0;;;le-riyad-parisien-paris-18;;;0;1;0;0
+434;Le Roi du Délice;Le Roi du Délice;;;;2.3536819;48.8468934;osm;osm;;0;;node5887993615;;kebab;;;1;0;0
+435;Le Royal;;Le Royal;6 Boulevard de l'Hôpital;75005;2.363532;48.842744;kebabfrites;kebabfrites;;0;;;le-royal-paris-05;;3.1;1;1;0;0
+436;Le Royal 13;Restaurant grill du Campus;Le Royal 13;87 Rue de Tolbiac;75013;2.36721;48.827016;kebabfrites;les_deux;distance_15m;1;3.6;node4366473578;le-royal-13-paris-13;kebab;;0;1;0;0
+437;Le Royal Palace;Le Royal Palace;Le Royal Palace;337 Rue de Vaugirard;75015;2.296982;48.837409;kebabfrites;les_deux;nom;0;4.2;node629382818;le-royal-palace-paris-15;kebab;2.0;9;1;0;0
+438;Le Royal Pasteur;Pasteur Express;Le Royal Pasteur;22 Boulevard Pasteur;75015;2.312414;48.842587;kebabfrites;les_deux;distance_15m;1;6.4;node3308073462;le-royal-pasteur-paris-15;kebab;2.0;4;1;0;0
+439;Le Saint Cyrille;;Le Saint Cyrille;1 Rue Desnouettes;75015;2.292979;48.836043;kebabfrites;kebabfrites;;0;;;le-saint-cyrille-paris-15;;2.3;3;1;0;0
+440;Le Saint Paul;;Le Saint Paul;61 Rue Saint Antoine;75004;2.363797;48.854132;kebabfrites;kebabfrites;;0;;;le-saint-paul-paris-04;;2.1;8;1;0;0
+441;Le Savoureux Chaptal;Le Savoureux Kebab;Le Savoureux Chaptal;74 Boulevard des Batignolles;75017;2.319784;48.882176;kebabfrites;les_deux;distance_15m;1;4.5;node6563579387;le-savoureux-chaptal-paris-17;kebab;2.8;2;1;0;0
+442;Le Shem's;;Le Shem's;9 Rue Pierre Fontaine;75009;2.334446;48.881105;kebabfrites;kebabfrites;;0;;;le-shems-paris-09;;3.8;5;1;0;0
+443;Le Soleil;Le Soleil;Le Soleil;146 Avenue de Flandre;75019;2.381137;48.893737;kebabfrites;les_deux;nom;0;4.9;node8438473044;le-soleil-paris-19;kebab;;0;1;0;0
+444;Le Soleil d'Anatolie;Le soleil d'Anatolie;Le Soleil d'Anatolie;141 Avenue Parmentier;75010;2.370521;48.870456;kebabfrites;les_deux;nom;0;4.7;node8304765018;le-soleil-danatolie-paris-11;kebab;4.3;3;1;0;0
+445;Le soleil de Bodrum;;Le soleil de Bodrum;77 Avenue Jean Jaures;75019;2.378246;48.885049;kebabfrites;kebabfrites;;0;;;le-soleil-de-bodrum-paris-19;;2.1;8;1;0;0
+446;Le soleil de Marrakech;;Le soleil de Marrakech;48 Boulevard de Clichy;75009;2.334233;48.883027;kebabfrites;kebabfrites;;0;;;le-soleil-de-marrakech-paris-09;;;0;0;0;0
+447;Le Souvlaki;;Le Souvlaki;23 Rue de la Huchette;75005;2.345354;48.853025;kebabfrites;kebabfrites;;0;;;le-souvlaki-paris-05;;3.3;5;1;0;0
+448;Le Titanic II;;Le Titanic II;6 Boulevard St Marcel;75005;2.361104;48.839944;kebabfrites;kebabfrites;;0;;;le-titanic-ii-paris-05;;;0;1;0;0
+449;Le Topoly (Kiki Mimi);La Maison du Kebab;Le Topoly (Kiki Mimi);23 Rue St André des Arts;75006;2.342594;48.853259;kebabfrites;les_deux;distance_15m;1;1.4;node6097031663;le-topoly-kiki-mimi-paris-06;kebab;4.5;1;1;0;0
+450;Le vrai gout du Liban;;Le vrai gout du Liban;36 Rue St André des Arts;75006;2.341726;48.853396;kebabfrites;kebabfrites;;0;;;le-vrai-gout-du-liban-paris-06;;;0;1;0;0
+451;Le Wagon Du Nord;;Le Wagon Du Nord;1 Rue Compiegne;75010;2.353366;48.879841;kebabfrites;kebabfrites;;0;;;le-wagon-du-nord-paris-10;;;0;1;0;0
+452;Les délices d'amour;Les délices d'amour;Les délices d'amour;10 Avenue Jean Jaurès;75019;2.371239;48.882887;kebabfrites;les_deux;nom;0;46.3;node2951568406;les-delices-damour-paris-19;kebab;3.8;24;1;0;0
+453;Les délices d'Orient;;Les délices d'Orient;100 Boulevard Magenta;75010;2.354926;48.877835;kebabfrites;kebabfrites;;0;;;les-delices-dorient-paris-10;;3.2;2;1;0;0
+454;Les Délices de Broca;;Les Délices de Broca;69 Rue Broca;75013;2.347006;48.836928;kebabfrites;kebabfrites;;0;;;les-delices-de-broca-paris-13;;4.3;7;1;0;0
+455;Les Délices Du 16;New Delices;Les Délices Du 16;41 Rue des Belles Feuilles;75116;2.281388;48.867421;kebabfrites;les_deux;distance_15m;1;3.1;node5401710621;les-delices-du-16-paris-16;kebab;;0;1;0;0
+456;Les Délices Saint-marcel;;Les Délices Saint-marcel;55 Boulevard Saint Marcel;75005;2.356958;48.838624;kebabfrites;kebabfrites;;0;;;les-delices-saint-marcel-paris-05;;;0;0;0;0
+457;Les Diamantaires;;Les Diamantaires;60 Rue la Fayette;75009;2.342687;48.875446;kebabfrites;kebabfrites;;0;;;les-diamantaires-paris-09;;;0;1;0;0
+458;Les festins du maghreb;;Les festins du maghreb;14 Rue Guy Moquet;75017;2.320562;48.891501;kebabfrites;kebabfrites;;0;;;les-festins-du-maghreb-paris-17;;4.0;2;1;0;0
+459;Les Frangins;;Les Frangins;27 Boulevard Bessieres;75017;2.325891;48.89737;kebabfrites;kebabfrites;;0;;;les-frangins-paris-17;;;0;1;0;0
+460;Les Frères Des Batignolles;Les frères des Batignolles;Les Frères Des Batignolles;43 Rue des Batignolles;75017;2.31992;48.885465;kebabfrites;les_deux;nom;0;6.6;node7995899114;les-freres-des-batignolles-paris-17;kebab;;0;1;0;1
+461;Les grillades du désert;Impact;Les grillades du désert;189 Rue Saint-Denis;75002;2.35075;48.866118;kebabfrites;les_deux;distance_15m;1;9.9;node5955646302;les-grillades-du-desert-paris-02;kebab;;0;1;0;0
+462;Les Jardins d'Istanbul;;Les Jardins d'Istanbul;294 Rue des Pyrénées;75020;2.392509;48.871637;kebabfrites;kebabfrites;;0;;;les-jardins-distanbul-paris-20;;;0;1;0;0
+463;Les Sandwichs Turcs;;Les Sandwichs Turcs;88 Rue de Rochechouart;75009;2.346904;48.882728;kebabfrites;kebabfrites;;0;;;les-sandwichs-turcs-paris-09;;4.8;1;1;0;0
+464;Les Saveurs de Versailles;;Les Saveurs de Versailles;43 Avenue de Versailles;75016;2.275413;48.848825;kebabfrites;kebabfrites;;0;;;les-saveurs-de-versailles-paris-16;;4.9;3;1;0;0
+465;Libanessence;Libanessence;;129 Rue Saint-Honoré;75001;2.3414377;48.8615831;osm;osm;;0;;node3650935229;;kebab;;;1;0;0
+466;Linné Express;Berliner;Linné Express;13 Rue Linné;75005;2.354599;48.844532;kebabfrites;les_deux;distance_15m;1;4.8;node6098939535;linne-express-paris-05;kebab;3.9;4;1;0;0
+467;Los Brothers;Los Brothers;;73 Rue Saint-Denis;;2.3489889;48.8616376;osm;osm;;0;;node11503924570;;kebab / burger / sandwich;;;1;0;0
+468;Lüks;Lüks;;38 Rue de la Grange aux Belles;75010;2.3697281;48.8772155;osm;osm;;0;;node3621427795;;kebab;;;1;0;0
+469;Lüks kebab;Lüks kebab;;;;2.3487324;48.8765916;osm;osm;;0;;node3519439132;;kebab;;;1;0;0
+470;LÜks Kebab;DamDam;LÜks Kebab;24 Rue de la Grange aux Belles;75010;2.369001;48.876521;kebabfrites;les_deux;distance_15m;1;2.6;node7615324186;lks-kebab-paris-10;kebab;;0;1;0;0
+471;LÜks Kebab;Lüks;LÜks Kebab;6 Rue du Père Guérin;75013;2.354428;48.830467;kebabfrites;les_deux;nom;0;3.5;node2705375934;lks-kebab-paris-13;kebab / sandwich;;0;1;0;0
+472;Lunch Express;Lunch Express;;;;2.3255616;48.8244109;osm;osm;;0;;node1297119480;;kebab;;;1;0;0
+473;Lyon Fast;;Lyon Fast;9 Rue Hector Malot;75012;2.375619;48.845806;kebabfrites;kebabfrites;;0;;;lyon-fast-paris-12;;3.6;3;1;0;0
+474;Lyonen;Lyonen;;;;2.3701195;48.8456137;osm;osm;;0;;node535936810;;kebab;;;1;0;0
+475;M K Fast Food;;M K Fast Food;58 Rue de la Santé;75014;2.341138;48.831042;kebabfrites;kebabfrites;;0;;;m-k-fast-food-paris-14;;4.0;3;1;0;0
+476;Mac Beni;Mac Beni;Mac Beni;16 Place de la Chapelle;75018;2.360027;48.884976;kebabfrites;les_deux;nom;0;4.1;node6388060052;mac-beni-paris-18;pizza / kebab / burger;2.5;7;1;0;0
+477;Mac Doner;Mac Doner;;;;2.2762743;48.8625589;osm;osm;;0;;node1447944150;;kebab;;;1;0;0
+478;Mac Doner;Mac Doner;Mac Doner;112 bis Rue de Rennes;75006;2.327371;48.847696;kebabfrites;les_deux;nom;0;5.3;node10313185118;mac-doner-paris-06;kebab;1.8;2;1;0;0
+479;Mac Doner;Les Deux Frères;Mac Doner;49 Boulevard Voltaire;75011;2.372673;48.862431;kebabfrites;les_deux;distance_15m;1;4.6;node3073078056;mac-doner-paris-11;kebab;3.3;4;1;0;0
+480;Mac Doner;;Mac Doner;64 Rue de la Pompe;75016;2.277844;48.857998;kebabfrites;kebabfrites;;0;;;mac-doner-paris-16;;1.6;7;1;0;0
+481;Mac doner;Döni Berliner;Mac doner;14 Avenue de Clichy;75018;2.327083;48.884637;kebabfrites;les_deux;distance_15m;1;1.4;node3414484830;mac-doner-paris-18;kebab;3.5;5;1;0;0
+482;Mac Food;Mac Food;Mac Food;60 Rue du Chemin Vert;75011;2.376156;48.859473;kebabfrites;les_deux;nom;0;1.3;node9968289617;mac-food-paris-11;kebab;4.9;1;1;0;0
+483;Madrevo;La Bonne Nouvelle;Madrevo;44 Rue Poissonière;75002;2.347978;48.870314;kebabfrites;les_deux;distance_15m;1;6.4;node7899778432;madrevo-paris-02;kebab;3.4;7;1;0;0
+484;Maison de Gyros;Maison de Gyros;;Rue de la Harpe;;2.3446766;48.8522996;osm;osm;;0;;node2445522886;;kebab;;;1;0;0
+485;Maison du Gyros;;Maison du Gyros;28 Rue de la Huchette;75005;2.345035;48.853198;kebabfrites;kebabfrites;;0;;;maison-du-gyros-paris-05;;2.3;3;1;0;0
+486;Maison du Gyros;Maison de Gyros;Maison du Gyros;26 Rue Saint-Séverin;75005;2.34508;48.852503;kebabfrites;les_deux;nom;0;2.8;node2575207516;maison-du-gyros-paris-05-1;kebab;3.1;3;1;0;1
+487;Maître Kebabier;Maître Kebabier;;104 Rue Saint-Lazare;75009;2.327251;48.8757429;osm;osm;;0;;node2853832966;;kebab;;;1;0;0
+488;Mangez Moi;;Mangez Moi;80 Rue de Patay;75013;2.373662;48.826178;kebabfrites;kebabfrites;;0;;;mangez-moi-paris-13;;3.3;5;0;0;0
+489;Marmar;;Marmar;99 Rue des Dames;75017;2.318337;48.883003;kebabfrites;kebabfrites;;0;;;marmar-paris-17;;;0;1;0;0
+490;Marmara House;;Marmara House;3 Rue de Constantinople;75008;2.321386;48.879576;kebabfrites;kebabfrites;;0;;;marmara-house-paris-08;;;0;1;0;0
+491;Marmara kebab;;Marmara kebab;4 Rue Budapest;75009;2.327726;48.876077;kebabfrites;kebabfrites;;0;;;marmara-kebab-paris-09;;3.9;2;1;0;0
+492;Marmara Restaurant;;Marmara Restaurant;3 Rue des Petites Ecuries;75010;2.353961;48.872875;kebabfrites;kebabfrites;;0;;;marmara-restaurant-paris-10;;3.5;4;1;0;0
+493;Marmaris;;Marmaris;17 Rue Saint Denis;75001;2.34774;48.859409;kebabfrites;kebabfrites;;0;;;marmaris-paris-01;;3.0;5;1;0;0
+494;Matisse;;Matisse;60 Avenue du Général Leclerc;75014;2.328413;48.829942;kebabfrites;kebabfrites;;0;;;matisse-paris-14;;4.4;5;1;0;0
+495;Maxi Grill;;Maxi Grill;42 Rue de Ménilmontant;75020;2.386914;48.867921;kebabfrites;kebabfrites;;0;;;maxi-grill-paris-20;;4.3;2;1;0;0
+496;Mega Kebap;;Mega Kebap;94 Rue de Belleville;75020;2.391208;48.874663;kebabfrites;kebabfrites;;0;;;mega-kebap-paris-20;;4.2;1;0;0;0
+497;Mehmet;Mehmet;Mehmet;43 Rue Ramey;75018;2.345991;48.889603;kebabfrites;les_deux;nom;0;2.4;node13592453301;mehmet-paris-18;kebab;;0;1;0;0
+498;Meister;Meister;;;;2.3211895;48.8449953;osm;osm;;0;;node9920097650;;kebab;;;1;0;0
+499;Mélodie;Mélodie;Mélodie;22 Rue d'Amsterdam;75009;2.326994;48.876794;kebabfrites;les_deux;nom;0;3.0;node2826101901;melodie-paris-09;kebab;1.5;3;1;0;0
+500;Memo's Resto;;Memo's Resto;52 Rue du Chevaleret;75013;2.376187;48.829239;kebabfrites;kebabfrites;;0;;;memos-resto-paris-13;;4.4;6;1;0;0
+501;Merina;;Merina;58 Rue du Chateau Landon;75010;2.364597;48.88403;kebabfrites;kebabfrites;;0;;;merina-paris-10;;4.8;1;1;0;0
+502;Mevlana;;Mevlana;72 Rue Marx Dormoy;75018;2.360101;48.889368;kebabfrites;kebabfrites;;0;;;mevlana-paris-18;;4.4;4;1;0;0
+503;Mezzo Mezze;;Mezzo Mezze;85 Rue Lafayette;75009;2.348057;48.877064;kebabfrites;kebabfrites;;0;;;mezzo-mezze-paris-09;;4.3;4;1;0;0
+504;MG Maison de Gyros;;MG Maison de Gyros;8 Rue Xavier Privas;75005;2.345563;48.852944;kebabfrites;kebabfrites;;0;;;mg-maison-de-gyros-paris-05;;3.0;18;1;0;0
+505;Mi va mi;;Mi va mi;27 Rue des Ecouffes;75004;2.358956;48.857309;kebabfrites;kebabfrites;;0;;;mi-va-mi-paris-04;;4.1;5;1;0;0
+506;Miami;;Miami;14 Rue de Ménilmontant;75020;2.384438;48.867313;kebabfrites;kebabfrites;;0;;;miami-paris-20;;;0;1;0;0
+507;Micky's Deli;;Micky's Deli;23 bis Rue des Rosiers;75004;2.358724;48.857508;kebabfrites;kebabfrites;;0;;;mickys-deli-paris-04;;;0;1;0;0
+508;Midi express;DownTown;Midi express;225 Rue de Tolbiac;75013;2.345597;48.825776;kebabfrites;les_deux;distance_15m;1;6.3;node2193385665;midi-express-paris-13;kebab / pizza / sandwich / turkish;3.4;2;1;0;0
+509;Mimosa;Mimosa;Mimosa;159 Rue Montmartre;75002;2.342715;48.870835;kebabfrites;les_deux;nom;0;4.4;node2965964975;mimosa-paris-02;kebab;3.5;8;1;0;0
+510;Mini Bouffe;Enzo Dürüm;Mini Bouffe;46 Boulevard Diderot;75012;2.378612;48.84626;kebabfrites;les_deux;distance_15m;1;5.9;node428158410;mini-bouffe-paris-12;kebab;2.5;4;1;0;0
+511;Mistral du nord;Sandwich Kebab;Mistral du nord;1 Boulevard de Denain;75010;2.354031;48.879025;kebabfrites;les_deux;distance_15m;1;2.7;node4988198446;mistral-du-nord-paris-10;kebab;;0;1;0;0
+512;Mondial Kebab;;Mondial Kebab;190 Avenue de Clichy;75017;2.315358;48.893522;kebabfrites;kebabfrites;;0;;;mondial-kebab-paris-17;;4.7;19;1;0;0
+513;Monsieur Kebab;Monsieur Kebab;;32 Rue Cavé;75018;2.3538959;48.88681;osm;osm;;0;;node13786877401;;kebab;;;1;0;0
+514;Montathal Mohamed;Street Point;Montathal Mohamed;57 Rue Beaunier;75014;2.326305;48.824593;kebabfrites;les_deux;distance_15m;1;4.3;node2273154245;montathal-mohamed-paris-14;burger / chicken / kebab / sandwich;4.8;2;1;0;0
+515;Moulin de Marmaris;;Moulin de Marmaris;182 Avenue de Clichy;75017;2.316394;48.892922;kebabfrites;kebabfrites;;0;;;moulin-de-marmaris-paris-17;;4.0;10;1;0;0
+516;Munich Kebab Paris;Munich Kebab;Munich Kebab Paris;71 Rue Fbg St Denis;75010;2.354203;48.872728;kebabfrites;les_deux;nom;0;5.3;node1802179924;munich-kebab-paris-paris-10;kebab;;0;1;0;0
+517;Music lunch;Music lunch;;;;2.3917496;48.8882551;osm;osm;;0;;node10858112401;;kebab / pizza;;;1;0;0
+518;My French Kebab;;My French Kebab;136 Rue Crimée;75019;2.381384;48.886747;kebabfrites;kebabfrites;;0;;;my-french-kebab-paris-19;;;0;1;0;0
+519;Naan Kebab;;Naan Kebab;71 Rue Poissonnière;75018;2.351579;48.891394;kebabfrites;kebabfrites;;0;;;naan-kebab-paris-18;;;0;1;0;0
+520;Naan Nation;Naan Nation;;275 Boulevard Voltaire;75011;2.3942865;48.8496217;osm;osm;;0;;node13002259702;;kebab;;;1;0;0
+521;Naan Stop;Naan Stop;;;;2.3244937;48.8882568;osm;osm;;0;;node5648426071;;kebab;;;1;0;0
+522;Naan Stop;Naan Stop Charenton;Naan Stop;260 Rue de Charenton;75012;2.390915;48.837419;kebabfrites;les_deux;distance_15m;1;2.0;node13850157602;naan-stop-paris-12;indian / kebab / steak_house;4.2;4;1;0;0
+523;Nabab Kebab;;Nabab Kebab;72 Rue de Rambuteau;75001;2.349831;48.862135;kebabfrites;kebabfrites;;0;;;nabab-kebab-paris-01;;3.9;21;1;0;0
+524;Nabab Kebab;;Nabab Kebab;17 Boulevard Montmartre;75009;2.341746;48.871876;kebabfrites;kebabfrites;;0;;;nabab-kebab-paris-09;;4.1;17;0;0;0
+525;Nawab;Nawab;;252 Rue du Faubourg Saint-Martin;75010;2.367089;48.8824581;osm;osm;;0;;node11283106831;;kebab;;;1;0;0
+526;Nawab;Nawab;;;;2.3603013;48.8384271;osm;osm;;0;;node2650968883;;kebab;;;1;0;0
+527;Nawab;Nawab;;;;2.406367;48.8526603;osm;osm;;0;;node8929350226;;kebab;;;1;0;0
+528;Nazar;Turkuaz;Nazar;161 Rue de Rome;75017;2.314688;48.887;kebabfrites;les_deux;distance_15m;1;2.1;node5120484770;nazar-paris-17;kebab;4.0;4;1;0;0
+529;Nemrut;;Nemrut;57 Boulevard Ornano;75018;2.345616;48.896158;kebabfrites;kebabfrites;;0;;;nemrut-paris-18;;;0;1;0;0
+530;New Delice's;;New Delice's;116 Rue Michel Ange;75016;2.257387;48.838915;kebabfrites;kebabfrites;;0;;;new-delices-paris-16;;2.4;6;1;0;0
+531;Niekebab;;Niekebab;1 Rue Vapillon;75002;2.333804;48.868003;kebabfrites;kebabfrites;;0;;;niekebab-paris-02;;;0;1;0;0
+532;Nour;Maji;Nour;5 Rue Françoise Dolto;75013;2.382581;48.829225;kebabfrites;les_deux;distance_15m;1;9.4;node3398657934;nour-paris-13;kebab;4.5;2;1;0;0
+533;O Berthier;O Berthier;;;;2.3134193;48.8940366;osm;osm;;0;;node6544798452;;kebab;;;1;0;0
+534;O'BK;O'BK;;19 Rue Popincourt;75011;2.3770155;48.8577575;osm;osm;;0;;node6870500894;;kebab;;;1;0;0
+535;Ô' Cheez;Ô' Cheez;;;;2.2944639;48.8333525;osm;osm;;0;;node6438386286;;kebab;;;1;0;0
+536;Ô-délice;El Magrous;Ô-délice;48 Boulevard Gouvion Saint Cyr;75017;2.285409;48.88133;kebabfrites;les_deux;distance_15m;1;1.1;node14231319812;o-delice-paris-17;kebab;;0;1;0;0
+537;O'Delice;;O'Delice;32 Rue Regnault;75013;2.376571;48.82458;kebabfrites;kebabfrites;;0;;;odelice-paris-13;;2.5;4;1;0;0
+538;O'Délice;;O'Délice;171 Avenue de Clichy;75017;2.316661;48.892474;kebabfrites;kebabfrites;;0;;;odelice-paris-17;;4.2;4;1;0;0
+539;O l'ami;;O l'ami;30 Boulevard de Vaugirard;75015;2.317805;48.841508;kebabfrites;kebabfrites;;0;;;o-lami-paris-15;;2.8;1;1;0;0
+540;O'Moon;;O'Moon;103 Boulevard Bessières;75017;2.317315;48.895533;kebabfrites;kebabfrites;;0;;;omoon-paris-17;;;0;1;0;1
+541;O'nan Kebab;O'nan Kebab;;;;2.325782;48.886412;osm;osm;;0;;node3408837600;;kebab;;;1;0;0
+542;O'Prestige;;O'Prestige;73 Rue Pernety;75014;2.31665;48.834798;kebabfrites;kebabfrites;;0;;;oprestige-paris-14;;2.8;3;1;0;0
+543;O’royal Restaurant /kebab Pizza Tacos;;O’royal Restaurant /kebab Pizza Tacos;7 bis Rue Riquet;75019;2.376112;48.888193;kebabfrites;kebabfrites;;0;;;oroyal-restaurant-kebab-pizza-tacos-paris-19;;;0;1;0;0
+544;Oasis Géode;Oasis Géode;Oasis Géode;23 Avenue Corentin Cariou;75019;2.384401;48.896903;kebabfrites;les_deux;nom;0;3.7;node11232454312;oasis-geode-paris-19;kebab;2.8;2;1;0;0
+545;OH Kebab Et Crousti;OH Kebab Et Crousti;;14 Boulevard de l'Hôpital;75005;2.3631638;48.8423034;osm;osm;;0;;node7218142085;;kebab;;;1;0;0
+546;Omer Kebab;;Omer Kebab;22 Rue des Francs Bourgeois;75003;2.361164;48.857551;kebabfrites;kebabfrites;;0;;;omer-kebab-paris-03;;;0;1;0;0
+547;One Way;Les Orangères;One Way;53 Rue Saint Fargeau;75020;2.405074;48.871967;kebabfrites;les_deux;distance_15m;1;2.5;node5679779621;one-way-paris-20;kebab;;0;1;0;0
+548;Opéra Food;Opera Food;Opéra Food;1 Rue Daunou;75002;2.332441;48.869106;kebabfrites;les_deux;nom;0;3.7;node9974619763;opera-food-paris-02;kebab;2.3;3;1;0;0
+549;Orient Dürüm;Orient Dürüm;Orient Dürüm;4 Rue Mathis;75019;2.376265;48.890727;kebabfrites;les_deux;nom;0;2.3;node1619521181;orient-durum-paris-19;sandwich / kebab;;0;1;0;0
+550;Orient Express;Orient Express;;158 Rue La Fayette;75010;2.3573016;48.8792586;osm;osm;;0;;node1488772101;;middle_eastern / kebab;;;1;0;0
+551;Orient express;;Orient express;39 Rue de Reuilly;75012;2.387625;48.846609;kebabfrites;kebabfrites;;0;;;orient-express-paris-12;;;0;1;0;0
+552;Orient Express 2;;Orient Express 2;Rue des Petits Carreaux;75002;2.347327;48.867313;kebabfrites;kebabfrites;;0;;;orient-express-2-paris-02;;2.5;1;0;0;0
+553;Owit;Owit;;;;2.3168282;48.8287921;osm;osm;;0;;node10206905589;;kebab / burger;;;1;0;0
+554;Ôzgül;Ôzgül;;117 Rue de la Roquette;;2.3816625;48.8581355;osm;osm;;0;;node3116695150;;kebab;;;1;0;0
+555;Ozlem Snack;Özlem;Ozlem Snack;57 Rue Petites Ecuries;75010;2.34857;48.87392;kebabfrites;les_deux;nom;0;2.4;node6112040861;ozlem-snack-paris-10;kebab / turkish;3.9;4;1;0;0
+556;Pacha Kebab;Pacha Kebab;Pacha Kebab;21 Rue Amsterdam;75008;2.326837;48.877637;kebabfrites;les_deux;nom;0;3.3;node2001258717;pacha-kebab-paris-08;kebab;;0;1;0;0
+557;Pacha Kebab;;Pacha Kebab;19 Rue d'Amsterdam;75009;2.327106;48.879532;kebabfrites;kebabfrites;;0;;;pacha-kebab-paris-09;;2.8;10;0;0;0
+558;Pacha Kebab;Pacha Kebab;Pacha Kebab;94 Rue du Faubourg du Temple;75011;2.374277;48.871037;kebabfrites;les_deux;nom;0;2.4;node1023168193;pacha-kebab-paris-11;kebab;4.1;3;1;0;0
+559;Pam Pam Istanbul;;Pam Pam Istanbul;42 Rue Ordener;75018;2.350094;48.89157;kebabfrites;kebabfrites;;0;;;pam-pam-istanbul-paris-18;;;0;1;0;0
+560;Pamukkale Kebab;;Pamukkale Kebab;141 Rue de Charonne;75011;2.387777;48.855283;kebabfrites;kebabfrites;;0;;;pamukkale-kebab-paris-11;;;0;1;0;0
+561;Panini Jourdain;;Panini Jourdain;6 Rue Levert;75020;2.390291;48.873468;kebabfrites;kebabfrites;;0;;;panini-jourdain-paris-20;;4.8;2;1;0;0
+562;Papy Youda;;Papy Youda;1 bis Rue Goubet;75019;2.390052;48.884288;kebabfrites;kebabfrites;;0;;;papy-youda-paris-19;;4.4;1;1;0;0
+563;Paris 13;Paris 13;;;;2.3644444;48.8196076;osm;osm;;0;;node8857609298;;kebab;;;1;0;0
+564;Paris Fried Chicken Pfc;;Paris Fried Chicken Pfc;149 Boulevard de la Villette;75010;2.367955;48.883959;kebabfrites;kebabfrites;;0;;;paris-fried-chicken-pfc-paris-10;;2.3;1;1;0;0
+565;Paris istambul;;Paris istambul;16 Rue Brézin;75014;2.328062;48.831221;kebabfrites;kebabfrites;;0;;;paris-istambul-paris-14;;4.0;6;1;0;0
+566;Paris Istambul;;Paris Istambul;343 Rue de Belleville;75019;2.405423;48.876987;kebabfrites;kebabfrites;;0;;;paris-istambul-paris-19;;;0;1;0;0
+567;Paris Istanbul;Paristanbul;Paris Istanbul;47 Rue de Clignancourt;75018;2.347497;48.886652;kebabfrites;les_deux;nom;0;9.5;node12801035766;paris-istanbul-paris-18;kebab;4.8;1;1;0;0
+568;Paris Sud;Paris Sud;Paris Sud;68 Avenue d'Italie;75013;2.356745;48.826914;kebabfrites;les_deux;nom;0;44.8;node2301459166;paris-sud-paris-13;kebab;3.2;5;1;0;0
+569;Paris Victor;;Paris Victor;17 Boulevard Victor;75015;2.283153;48.834909;kebabfrites;kebabfrites;;0;;;paris-victor-paris-15;;3.8;3;1;0;0
+570;Paristanbul;Paristanbul;;113 Avenue de Saint-Ouen;75017;2.3278675;48.8948571;osm;osm;;0;;node7370579288;;turkish / kebab;;;1;0;0
+571;Paristanbul;Paristanbul;Paristanbul;37 Rue Petits Carreaux;75002;2.347273;48.867695;kebabfrites;les_deux;nom;0;2.9;node10089952627;paristanbul-paris-02;kebab;2.8;1;1;0;0
+572;Paristanbul;Paristanbul;Paristanbul;16 Rue Saint-Lazare;75009;2.33786;48.876881;kebabfrites;les_deux;nom;0;13.5;node1483017739;paristanbul-paris-09;kebab;4.3;6;1;0;0
+573;Paristanbul;Paristanbul;Paristanbul;152 Rue du Chemin Vert;75011;2.386914;48.86269;kebabfrites;les_deux;nom;0;7.0;node3621407636;paristanbul-paris-11;kebab;2.9;1;1;0;0
+574;"Paristanbul Gare De L&#39;est";;"Paristanbul Gare De L&#39;est";116 Rue du Faubourg Saint-Martin;75010;2.358561;48.87395;kebabfrites;kebabfrites;;0;;;paristanbul-gare-de-l-39est-paris-10;;;0;1;0;0
+575;Pita Kabab;;Pita Kabab;72 Rue Saint-Denis;75001;2.349249;48.861735;kebabfrites;kebabfrites;;0;;;pita-kabab-paris-01;;4.3;2;1;0;0
+576;Pita Kebab;Pita Kebab;;;;2.3270121;48.8766444;osm;osm;;0;;node819176199;;kebab;;;1;0;0
+577;Pitzman;;Pitzman;8 Rue Pavée;75004;2.360413;48.855916;kebabfrites;kebabfrites;;0;;;pitzman-paris-04;;5.0;1;1;0;0
+578;Pizza Grill Istanbul;Pizza Grill Istanbul;;66 Rue du Faubourg Saint-Denis;75010;2.3544192;48.8726297;osm;osm;;0;;node13283050130;;kebab / mediterranean;;;1;0;0
+579;Pizza House;;Pizza House;152 Boulevard Vincent Auriol;75013;2.359854;48.832432;kebabfrites;kebabfrites;;0;;;pizza-house-paris-13;;;0;1;0;0
+580;Pizza Istambul;;Pizza Istambul;116 Rue d'Avron;75020;2.407382;48.852835;kebabfrites;kebabfrites;;0;;;pizza-istambul-paris-20;;;0;1;0;0
+581;Pizza Plus;;Pizza Plus;118 Avenue Clichy;75017;2.321452;48.89001;kebabfrites;kebabfrites;;0;;;pizza-plus-paris-17;;4.4;1;1;0;1
+582;Pizza Zizou;;Pizza Zizou;1 Rue Francis de Préssencé;75014;2.316182;48.834171;kebabfrites;kebabfrites;;0;;;pizza-zizou-paris-14;;;0;1;0;0
+583;Planet food;Planet food;;;;2.3771166;48.8707741;osm;osm;;0;;node8488865318;;kebab;;;1;0;0
+584;Planet Food;Planet Food;Planet Food;138 Avenue Général Leclerc;75014;2.325409;48.82366;kebabfrites;les_deux;nom;0;1.6;node2670774956;planet-food-paris-14;kebab;3.0;5;1;0;0
+585;Planet Food;;Planet Food;7 Rue du Départ;75014;2.32402;48.842894;kebabfrites;kebabfrites;;0;;;planet-food-paris-14-1;;2.3;7;1;0;0
+586;Planet Food;;Planet Food;108 Rue de la Convention;75015;2.287521;48.841156;kebabfrites;kebabfrites;;0;;;planet-food-paris-15;;2.5;1;1;0;0
+587;Planet Istambul;;Planet Istambul;Rue du Faubourg du Temple;75010;2.370774;48.870012;kebabfrites;kebabfrites;;0;;;planet-istambul-paris-10;;3.2;1;0;0;0
+588;Planet Istanbul;Planet Istanbul;Planet Istanbul;24 Rue du Faubourg du Temple;75011;2.366565;48.868465;kebabfrites;les_deux;nom;0;2.4;node3361545337;planet-istanbul-paris-11;kebab;3.2;3;1;0;0
+589;Planete Sandwichs;;Planete Sandwichs;14 Boulevard Brune;75014;2.30621;48.827313;kebabfrites;kebabfrites;;0;;;planete-sandwichs-paris-14;;2.9;4;1;0;0
+590;Pyrénées Kebab;Grill Mesopotamia;Pyrénées Kebab;109 Rue de Belleville;75019;2.386891;48.874699;kebabfrites;les_deux;distance_15m;1;2.9;node2963154580;pyrenees-kebab-paris-19;kebab;;0;1;0;0
+591;Quart Diner;;Quart Diner;77 Rue Cardinet;75017;2.309084;48.884274;kebabfrites;kebabfrites;;0;;;quart-diner-paris-17;;2.8;2;1;0;0
+592;Rapido Legendre;Rapido Legendre;Rapido Legendre;58 Rue Legendre;75017;2.316174;48.885207;kebabfrites;les_deux;nom;0;8.1;node8372085350;rapido-legendre-paris-17;kebab;3.5;6;1;0;0
+593;Relais Vaugirard;;Relais Vaugirard;254 Rue de Vaugirard;75015;2.301711;48.839831;kebabfrites;kebabfrites;;0;;;relais-vaugirard-paris-15;;3.4;3;1;0;0
+594;Repas Express;;Repas Express;17 Rue Lemercier;75017;2.324263;48.886044;kebabfrites;kebabfrites;;0;;;repas-express-paris-17;;;0;1;0;0
+595;Repère Gourmand;;Repère Gourmand;31 Boulevard Murat;75016;2.257597;48.844964;kebabfrites;kebabfrites;;0;;;repere-gourmand-paris-16;;4.4;23;1;0;0
+596;Restaurant Adana;Adana Kebab;Restaurant Adana;190 Rue de Crimée;75019;2.376221;48.891299;kebabfrites;les_deux;nom;0;24.7;node4332511492;restaurant-adana-paris-19;kebab / turkish;4.4;13;1;0;0
+597;Restaurant Akdeniz;Grill Akdeniz;Restaurant Akdeniz;64 Avenue de Flandre;75019;2.374452;48.888473;kebabfrites;les_deux;nom;0;32.6;node6100665119;restaurant-akdeniz-paris-19;kebab;2.6;3;1;0;0
+598;Restaurant Alim;;Restaurant Alim;49 Rue Oberkampf;75011;2.372031;48.864615;kebabfrites;kebabfrites;;0;;;restaurant-alim-paris-11;;3.9;4;1;0;0
+599;Restaurant Ami;Restaurant Ami;;18 Rue Saint-Laurent;75010;2.3572955;48.8755814;osm;osm;;0;;node5238364562;;kebab;;;1;0;0
+600;Restaurant Anatolie;Restaurant Anatolie;;;;2.3251545;48.8878728;osm;osm;;0;;node3974817297;;kebab;;;1;0;0
+601;Restaurant Anatolie;;Restaurant Anatolie;52 Avenue de Flandre;75019;2.37328;48.887499;kebabfrites;kebabfrites;;0;;;restaurant-anatolie-paris-19;;;0;1;0;0
+602;Restaurant Antalya;Antalya;Restaurant Antalya;284 Rue de Charenton;75012;2.391906;48.836242;kebabfrites;les_deux;nom;0;3.8;node9428533045;restaurant-antalya-paris-12;kebab;2.9;4;1;0;0
+603;Restaurant Antalya;Antalya;Restaurant Antalya;19 Rue Pernety;75014;2.319694;48.832911;kebabfrites;les_deux;nom;0;2.0;node6699385043;restaurant-antalya-paris-14;kebab;4.5;31;1;0;0
+604;Restaurant Antalya;;Restaurant Antalya;4 Place Martin Nadaud;75020;2.394764;48.865145;kebabfrites;kebabfrites;;0;;;restaurant-antalya-paris-20;;;0;1;0;0
+605;Restaurant Antioche;;Restaurant Antioche;82 Rue des Rigoles;75020;2.390159;48.873728;kebabfrites;kebabfrites;;0;;;restaurant-antioche-paris-20;;;0;1;0;0
+606;Restaurant As;;Restaurant As;55 Rue du Faubourg Poissonnière;75009;2.347945;48.874757;kebabfrites;kebabfrites;;0;;;restaurant-as-paris-09;;;0;1;0;0
+607;Restaurant Bircan;Antalya;Restaurant Bircan;160 Rue du Faubourg Saint-Denis;75010;2.357054;48.878974;kebabfrites;les_deux;distance_15m;1;3.7;node4399430995;restaurant-bircan-paris-10;kebab;3.6;1;1;0;0
+608;Restaurant Bodrum;Bodrum;Restaurant Bodrum;1 Rue Abel;75012;2.37437;48.846178;kebabfrites;les_deux;nom;0;4.6;node534911688;restaurant-bodrum-paris-12;kebab;4.0;1;1;0;0
+609;Restaurant Bolivar;Restaurant Bolivar;;;;2.3738003;48.8806706;osm;osm;;0;;node2888196841;;kebab;;;1;0;0
+610;Restaurant Bosphore;Restaurant Hevi;Restaurant Bosphore;168 Boulevard Vincent Auriol;75013;2.358085;48.831842;kebabfrites;les_deux;distance_15m;1;7.7;node4415288798;restaurant-bosphore-paris-13;kebab;3.3;3;1;0;0
+611;Restaurant Burak;Burak;Restaurant Burak;81 Avenue Parmentier;75011;2.374635;48.864893;kebabfrites;les_deux;nom;0;2.0;node9403756338;restaurant-burak-paris-11;kebab;;0;1;0;0
+612;Restaurant Burkay;;Restaurant Burkay;41 Rue Timbaud;75011;2.373039;48.866614;kebabfrites;kebabfrites;;0;;;restaurant-burkay-paris-11;;;0;1;0;0
+613;Restaurant Cinar;;Restaurant Cinar;218 Rue du Faubourg Saint Antoine;75012;2.387156;48.849591;kebabfrites;kebabfrites;;0;;;restaurant-cinar-paris-12;;4.7;1;1;0;0
+614;Restaurant Cizbiz;Dorum Istanbul;Restaurant Cizbiz;3 Avenue Philippe Auguste;75011;2.394915;48.849616;kebabfrites;les_deux;distance_15m;1;4.6;node12847338882;saray-paris-11;kebab;3.2;2;1;0;0
+615;Restaurant d'Oré;;Restaurant d'Oré;8-12 Rue des Meuniers;75012;2.398641;48.833607;kebabfrites;kebabfrites;;0;;;restaurant-dore-paris-12;;;0;1;0;0
+616;Restaurant Delicious;;Restaurant Delicious;62 Rue d'Avron;75020;2.403634;48.852166;kebabfrites;kebabfrites;;0;;;restaurant-delicious-paris-20;;;0;1;0;0
+617;Restaurant Delphe;;Restaurant Delphe;130 Rue du Faubourg Saint-Denis;75010;2.356343;48.876932;kebabfrites;kebabfrites;;0;;;restaurant-delphe-paris-10;;;0;1;0;0
+618;Restaurant Deluxe;;Restaurant Deluxe;50 Rue du Faubourg Saint-Denis;75010;2.35397;48.871946;kebabfrites;kebabfrites;;0;;;restaurant-deluxe-paris-10;;;0;1;0;0
+619;Restaurant des Princes;Ephes 2;Restaurant des Princes;10 Avenue de Flandre;75019;2.369992;48.884824;kebabfrites;les_deux;distance_15m;1;11.4;node4923502121;restaurant-des-princes-paris-19;kebab;3.9;2;1;0;0
+620;Restaurant Dilan;;Restaurant Dilan;11 Rue Mandar;75002;2.345252;48.865693;kebabfrites;kebabfrites;;0;;;restaurant-dilan-paris-02;;3.2;1;1;0;0
+621;Restaurant Diren;Diren;Restaurant Diren;117 Av de Clichy;75017;2.321249;48.889828;kebabfrites;les_deux;nom;0;14.1;node8637753872;restaurant-diren-paris-17;kebab / turkish;3.1;2;1;0;0
+622;Restaurant Dost;;Restaurant Dost;12 Avenue de Clichy;75017;2.319866;48.890105;kebabfrites;kebabfrites;;0;;;restaurant-dost-paris-17;;;0;0;0;0
+623;Restaurant Doy;Chicken King;Restaurant Doy;102 Boulevard de la Villette;75019;2.371858;48.876941;kebabfrites;les_deux;distance_15m;1;2.6;node2957834435;restaurant-doy-paris-19;kebab;3.8;1;1;0;0
+624;Restaurant du Parc;Snack du Parc;Restaurant du Parc;3 Avenue de la Porte de la Plaine;75015;2.292521;48.83032;kebabfrites;les_deux;nom;0;24.2;node2258795707;restaurant-du-parc-paris-15;kebab;1.4;2;1;0;0
+625;Restaurant Du Parc;;Restaurant Du Parc;1 Rue Adolphe Mille;75019;2.389061;48.887954;kebabfrites;kebabfrites;;0;;;restaurant-du-parc-paris-19;;3.5;2;1;0;0
+626;Restaurant Efes;;Restaurant Efes;25 Rue du Faubourg du Temple;75010;2.366546;48.868581;kebabfrites;kebabfrites;;0;;;restaurant-efes-paris-10;;3.3;2;1;0;1
+627;Restaurant Efes;;Restaurant Efes;25 Rue du Faubourg du Temple;75011;2.371359;48.870004;kebabfrites;kebabfrites;;0;;;restaurant-efes-paris-11;;3.1;1;0;0;0
+628;Restaurant Elite;;Restaurant Elite;4 Boulevard Brune;75014;2.304644;48.82766;kebabfrites;kebabfrites;;0;;;restaurant-elite-paris-14;;2.7;2;1;0;0
+629;Restaurant Enginar;Meister;Restaurant Enginar;153 Rue de Crimée;75019;2.380055;48.887701;kebabfrites;les_deux;distance_15m;1;8.9;node11862577168;restaurant-enginar-paris-19;kebab;3.9;1;1;0;0
+630;Restaurant Ephese;;Restaurant Ephese;58 Rue Doudeauville;75018;2.353168;48.888519;kebabfrites;kebabfrites;;0;;;restaurant-ephese-paris-18;;;0;1;0;0
+631;Restaurant Evan;;Restaurant Evan;183 Rue Saint-Denis;75002;2.350594;48.865861;kebabfrites;kebabfrites;;0;;;restaurant-evan-paris-02;;;0;1;0;0
+632;Restaurant Gap;;Restaurant Gap;39 Rue Pascal;75005;2.349459;48.83811;kebabfrites;kebabfrites;;0;;;restaurant-gap-paris-05;;4.0;6;0;0;0
+633;Restaurant Gap;;Restaurant Gap;169 Avenue de Clichy;75017;2.316801;48.892393;kebabfrites;kebabfrites;;0;;;restaurant-gap-paris-17;;3.9;1;1;0;0
+634;Restaurant GAP;;Restaurant GAP;Rue de Clignancourt;75018;2.348213;48.889362;kebabfrites;kebabfrites;;0;;;restaurant-gap-paris-18;;;0;0;0;0
+635;Restaurant Gül;AZ Döner;Restaurant Gül;228 Boulevard Voltaire;75011;2.388759;48.852459;kebabfrites;les_deux;distance_15m;1;2.9;node667304739;restaurant-gul-paris-11;kebab;4.4;5;1;0;0
+636;Restaurant Gulum;Borum;Restaurant Gulum;82 Avenue de Flandre;75019;2.375804;48.889557;kebabfrites;les_deux;distance_15m;1;8.1;node6100664688;restaurant-gulum-paris-19;kebab;5.0;1;1;0;0
+637;Restaurant Hunkar;Reina Dürüm;Restaurant Hunkar;16 Rue de Ménilmontant;75020;2.384571;48.867346;kebabfrites;les_deux;distance_15m;1;3.1;node3358721702;restaurant-hunkar-paris-20;kebab;;0;1;0;0
+638;Restaurant Istanbul;Restaurant Istanbul;;;;2.3544188;48.8458615;osm;osm;;0;;node2838978001;;kebab / turkish;;;1;0;0
+639;Restaurant Istanbul;Delena;Restaurant Istanbul;56 Boulevard de Magenta;75010;2.358858;48.873446;kebabfrites;les_deux;distance_15m;1;2.0;node3214509214;restaurant-istanbul-paris-10;kebab;;0;1;0;0
+640;Restaurant Istanbul;;Restaurant Istanbul;42 Rue de l'Orillon;75011;2.378049;48.87065;kebabfrites;kebabfrites;;0;;;restaurant-istanbul-paris-11;;3.9;1;1;0;0
+641;Restaurant Istanbul;;Restaurant Istanbul;46 Avenue des Gobelins;75013;2.353231;48.83436;kebabfrites;kebabfrites;;0;;;restaurant-istanbul-paris-13;;;0;1;0;0
+642;Restaurant Istanbul;Pizza Yolo;Restaurant Istanbul;69 Avenue Clichy;75017;2.324882;48.887734;kebabfrites;les_deux;distance_15m;1;2.1;node9481401462;restaurant-istanbul-paris-17;pizza / burger / kebab / sandwich;;0;1;0;0
+643;Restaurant Istanbul;;Restaurant Istanbul;10 Rue Marx Dormoy;75018;2.359565;48.885414;kebabfrites;kebabfrites;;0;;;restaurant-istanbul-paris-18;;3.2;5;1;0;0
+644;Restaurant Izmir;;Restaurant Izmir;62 Rue Rue Jean-Baptiste Pigalle;75009;2.336763;48.881576;kebabfrites;kebabfrites;;0;;;restaurant-izmir-paris-09;;3.4;4;1;0;0
+645;Restaurant Kalim;;Restaurant Kalim;268 Rue du Faubourg Saint-Antoine;75012;2.392752;48.848565;kebabfrites;kebabfrites;;0;;;restaurant-kalim-paris-12;;2.4;3;1;0;0
+646;Restaurant KB9;Restaurant KB9;;;;2.3736452;48.8939458;osm;osm;;0;;node12344793580;;kebab;;;1;0;0
+647;Restaurant Kemer;Restaurant Kemer;Restaurant Kemer;64 Rue Faubourg Montmartre;75009;2.340042;48.876259;kebabfrites;les_deux;nom;0;29.2;node1827138906;restaurant-kemer-paris-09;kebab;3.4;2;1;0;0
+648;Restaurant Kemer;Kemer;Restaurant Kemer;42 Rue du Faubourg Saint-Denis;75010;2.353676;48.871438;kebabfrites;les_deux;nom;0;7.0;node8380364317;restaurant-kemer-paris-10;kebab / sandwich;;0;1;0;0
+649;Restaurant Kiraz;Restaurant Kiraz;Restaurant Kiraz;24 Rue de Wattignies;75012;2.394384;48.83623;kebabfrites;les_deux;nom;0;3.9;node1986773305;restaurant-kiraz-paris-12;kebab;4.1;18;1;0;0
+650;Restaurant La Paix;;Restaurant La Paix;52 Rue Godefroy Cavaignac;75011;2.380053;48.857046;kebabfrites;kebabfrites;;0;;;restaurant-la-paix-paris-11;;;0;1;0;0
+651;Restaurant Lara;Restaurant Lara;;88 Boulevard Diderot;75012;2.3840282;48.8468502;osm;osm;;0;;node2876169595;;kebab / turkish;;;1;0;0
+652;Restaurant Layal;;Restaurant Layal;98 Rue de la Boétie;75008;2.308816;48.872115;kebabfrites;kebabfrites;;0;;;restaurant-layal-paris-08;;3.6;3;1;0;0
+653;Restaurant le Y;;Restaurant le Y;24 Rue Godot de Mauroy;75009;2.327244;48.871592;kebabfrites;kebabfrites;;0;;;restaurant-le-y-paris-09;;;0;1;0;0
+654;Restaurant Lider;;Restaurant Lider;3 Rue de Clery;75002;2.344248;48.867466;kebabfrites;kebabfrites;;0;;;restaurant-lider-paris-02;;;0;1;0;0
+655;Restaurant Marmara;;Restaurant Marmara;137 Avenue de Saint-Ouen;75017;2.328435;48.896508;kebabfrites;kebabfrites;;0;;;restaurant-marmara-paris-17;;4.5;2;1;0;0
+656;Restaurant Maxim;;Restaurant Maxim;13 Rue de Bagnolet;75020;2.395525;48.856782;kebabfrites;kebabfrites;;0;;;restaurant-maxim-paris-20;;;0;1;0;0
+657;Restaurant MBH Iris;Restaurant MBH Iris;;;;2.3421175;48.8768467;osm;osm;;0;;node9558811817;;grill / kebab;;;1;0;0
+658;Restaurant Méditerranée;;Restaurant Méditerranée;2 Place de l'Odéon;75006;2.338522;48.850089;kebabfrites;kebabfrites;;0;;;restaurant-mediterranee-paris-05;;3.3;3;1;0;0
+659;Restaurant Mula;;Restaurant Mula;17 Boulevard de Belleville;75011;2.381441;48.868095;kebabfrites;kebabfrites;;0;;;restaurant-mula-paris-11;;2.7;2;1;0;0
+660;Restaurant Naline;;Restaurant Naline;77 bis Rue de la Tombe Issoire;75014;2.332588;48.82766;kebabfrites;kebabfrites;;0;;;restaurant-naline-paris-14;;4.4;6;1;0;0
+661;Restaurant Nassim;Nassim;Restaurant Nassim;76 Rue du Faubourg Poissonnière;75010;2.348609;48.876377;kebabfrites;les_deux;nom;0;3.1;node12647813081;restaurant-nassim-paris-10;kebab;;0;1;0;0
+662;Restaurant Newroz;Paris Antalya;Restaurant Newroz;24 Rue Saint-Séverin;75005;2.345207;48.852463;kebabfrites;les_deux;distance_15m;1;2.3;node2575207491;restaurant-newroz-paris-05;kebab;3.9;1;1;0;0
+663;Restaurant Pacha;;Restaurant Pacha;4bis Rue des Ecoles;75005;2.351957;48.847859;kebabfrites;kebabfrites;;0;;;restaurant-pacha-paris-05;;3.8;7;1;0;0
+664;Restaurant Pachamanca;;Restaurant Pachamanca;2 Impasse Berthaud;75003;2.353826;48.861343;kebabfrites;kebabfrites;;0;;;restaurant-pachamanca-paris-03;;;0;1;0;0
+665;Restaurant Paris Istanbul;;Restaurant Paris Istanbul;6 Rue Caulaincourt;75018;2.330368;48.885024;kebabfrites;kebabfrites;;0;;;restaurant-paris-istanbul-paris-18;;;0;1;0;0
+666;Restaurant Paristanbul;;Restaurant Paristanbul;113 Avenue de Saint Ouen;75018;2.327461;48.892543;kebabfrites;kebabfrites;;0;;;restaurant-paristanbul-paris-18;;4.0;6;0;0;0
+667;Restaurant Pera;;Restaurant Pera;15 Rue Castellane;75008;2.324559;48.872384;kebabfrites;kebabfrites;;0;;;restaurant-pera-paris-08;;3.0;6;1;0;0
+668;Restaurant Petit Istanbul;;Restaurant Petit Istanbul;71 Rue Léon Frot;75011;2.384972;48.857126;kebabfrites;kebabfrites;;0;;;restaurant-petit-istanbul-paris-11;;;0;1;0;0
+669;Restaurant Pixexpress;Restaurant Pixexpress;Restaurant Pixexpress;86 Rue Pixerecourt;75020;2.3956;48.874929;kebabfrites;les_deux;nom;0;4.0;node11049728015;restaurant-pixexpress-paris-20;kebab;1.7;2;1;0;0
+670;Restaurant Rayan;;Restaurant Rayan;11 Rue Chaligny;75012;2.383407;48.845887;kebabfrites;kebabfrites;;0;;;restaurant-rayan-paris-12;;;0;1;0;0
+671;Restaurant Redo;;Restaurant Redo;48 Avenue de Saint Ouen;75018;2.326753;48.890453;kebabfrites;kebabfrites;;0;;;restaurant-redo-paris-18;;;0;1;0;0
+672;Restaurant Rime;;Restaurant Rime;50 Rue Marx Dormoy;75018;2.360017;48.887742;kebabfrites;kebabfrites;;0;;;restaurant-rime-paris-18;;3.3;3;1;0;0
+673;Restaurant Ronay;;Restaurant Ronay;115 Rue du Chemin Vert;75011;2.382336;48.861566;kebabfrites;kebabfrites;;0;;;restaurant-ronay-paris-11;;;0;1;0;0
+674;Restaurant Roni;;Restaurant Roni;110 Boulevard Davout;75020;2.410036;48.858501;kebabfrites;kebabfrites;;0;;;restaurant-roni-paris-20;;;0;1;0;0
+675;Restaurant Rosa;;Restaurant Rosa;10 Place du Colonel Bourgoin;75012;2.383474;48.844585;kebabfrites;kebabfrites;;0;;;restaurant-rosa-paris-12;;2.4;1;1;0;0
+676;Restaurant Rosa;;Restaurant Rosa;58 Avenue du Général Leclerc;75014;2.328509;48.830053;kebabfrites;kebabfrites;;0;;;restaurant-rosa-paris-14;;0.8;1;1;0;0
+677;Restaurant Royal Kebab;;Restaurant Royal Kebab;144 Rue d'Avron;75020;2.409776;48.853263;kebabfrites;kebabfrites;;0;;;restaurant-royal-kebab-paris-20;;;0;1;0;0
+678;Restaurant Sancak;Restaurant Sancak;Restaurant Sancak;39 Rue du Faubourg Saint-Denis;75010;2.353316;48.871233;kebabfrites;les_deux;nom;0;4.6;node5270612921;restaurant-sancak-paris-10;sandwich / lebanese / grill / chicken / kebab / turkish;3.0;4;1;0;0
+679;Restaurant Sancak;TURKITCH;Restaurant Sancak;93 Rue Ordener;75018;2.347188;48.891901;kebabfrites;les_deux;distance_15m;1;1.1;node13807106702;restaurant-sancak-paris-18;kebab / turkish;;0;1;0;0
+680;Restaurant Saray;;Restaurant Saray;112 Rue du Chemin Vert;75011;2.383143;48.861689;kebabfrites;kebabfrites;;0;;;restaurant-saray-paris-11;;;0;1;0;0
+681;Restaurant Seç;;Restaurant Seç;42 Rue des Cloys;75018;2.337673;48.893214;kebabfrites;kebabfrites;;0;;;restaurant-sec-paris-18;;;0;1;0;0
+682;Restaurant Sibel;Sibel;Restaurant Sibel;61 Rue Raymond Losserand;75014;2.319212;48.834447;kebabfrites;les_deux;nom;0;3.2;node7046855034;restaurant-sibel-paris-14;kebab;3.4;11;1;0;0
+683;Restaurant Taksim;;Restaurant Taksim;1 Rue Forest;75018;2.329341;48.884872;kebabfrites;kebabfrites;;0;;;restaurant-taksim-paris-18;;;0;1;0;0
+684;Restaurant Titanic;O'Mega Food;Restaurant Titanic;111 Rue Raymond Losserand;75014;2.316096;48.832795;kebabfrites;les_deux;distance_15m;1;1.4;node7374672488;restaurant-titanic-paris-14;kebab;2.6;2;1;0;0
+685;Restaurant Titanic;;Restaurant Titanic;42 Rue Marx Dormoy;75018;2.359984;48.887209;kebabfrites;kebabfrites;;0;;;restaurant-titanic-paris-18;;;0;1;0;0
+686;Restaurant Tuna;;Restaurant Tuna;171 Boulevard de la Villette;75010;2.365019;48.884146;kebabfrites;kebabfrites;;0;;;restaurant-tuna-paris-10;;;0;1;0;0
+687;Restaurant Zam Zam;;Restaurant Zam Zam;70 Rue Rambuteau;75001;2.34783;48.862518;kebabfrites;kebabfrites;;0;;;restaurant-zam-zam-paris-01;;2.7;3;0;0;0
+688;Restauration Delices;;Restauration Delices;10 Rue du Faubourg Saint-Denis;75010;2.353021;48.870209;kebabfrites;kebabfrites;;0;;;restauration-delices-paris-10;;3.6;4;1;0;0
+689;Restauration Rapide;Marmaris;Restauration Rapide;190 Rue de Belleville;75020;2.393842;48.875241;kebabfrites;les_deux;distance_15m;1;2.4;node3023086887;restauration-rapide-paris-20;kebab;5.0;3;1;0;0
+690;Resto Beaubourg;Resto Beaubourg;;;;2.3503044;48.8599373;osm;osm;;0;;node9383736461;;bubble_tea / burger / crepe / kebab / pasta / pizza;;;1;0;0
+691;Resto Delice;;Resto Delice;Place de l'Abbé Georges Hénocque;75013;2.353433;48.823871;kebabfrites;kebabfrites;;0;;;resto-delice-paris-13;;4.8;1;0;0;0
+692;Resto En Cas;;Resto En Cas;62 Boulevard de Clichy;75009;2.334233;48.883027;kebabfrites;kebabfrites;;0;;;resto-en-cas-paris-09;;;0;0;0;0
+693;Resto L'Espoir;;Resto L'Espoir;41 Rue des Entrepreneurs;75015;2.286869;48.846179;kebabfrites;kebabfrites;;0;;;resto-lespoir-paris-15;;3.3;7;1;0;0
+694;Rihab;;Rihab;50 Boulevard Serurier;75019;2.399991;48.879566;kebabfrites;kebabfrites;;0;;;rihab-paris-19;;;0;1;0;0
+695;Robin Food;Robin Food;;;;2.382094;48.8502208;osm;osm;;0;;node13322326307;;kebab;;;1;0;0
+696;Rococo;;Rococo;4 Rue du Faubourg Saint Martin;75010;2.355902;48.869345;kebabfrites;kebabfrites;;0;;;rococo-paris-10;;;0;1;0;0
+697;Roots of Berlin;Roots of Berlin;;;;2.4075926;48.8367882;osm;osm;;0;;node13484741291;;kebab;;;1;0;0
+698;Royal;Restaurant Royal;Royal;30 Rue du Faubourg Saint Jacques;75014;2.338343;48.836983;kebabfrites;les_deux;nom;0;6.4;node4416368604;royal-paris-14;burger / kebab;2.7;6;1;0;0
+699;Royal Carthage;Grill Marmara;Royal Carthage;118 Avenue de Flandre;75019;2.379123;48.892171;kebabfrites;les_deux;distance_15m;1;5.2;node12991840941;royal-carthage-paris-19;kebab;;0;1;0;0
+700;Royal Délices;;Royal Délices;3 Rue du Faubourg Saint-Jacques;75014;2.339586;48.838547;kebabfrites;kebabfrites;;0;;;royal-delices-paris-14;;2.0;1;1;0;0
+701;Royal Express;;Royal Express;21 Rue Berthollet;75005;2.345793;48.83866;kebabfrites;kebabfrites;;0;;;royal-express-paris-05;;2.1;3;1;0;0
+702;S-Y Resto;S-Y Resto;;;;2.3546066;48.8845921;osm;osm;;0;;node14136708814;;kebab;;;1;0;0
+703;Sabrina;;Sabrina;1 Rue Pierre Bayle;75020;2.390183;48.85857;kebabfrites;kebabfrites;;0;;;sabrina-paris-20;;;0;1;0;0
+704;Saint Amat;;Saint Amat;56 Boulevard de Clichy;75018;2.334973;48.883307;kebabfrites;kebabfrites;;0;;;saint-amat-paris-18;;;0;1;0;0
+705;Sandwich Doner;Famous Slice;Sandwich Doner;6 Rue Odessa;75014;2.324326;48.842756;kebabfrites;les_deux;distance_15m;1;2.9;node6287698549;sandwich-doner-paris-14;kebab / pizza;3.2;2;1;0;0
+706;Sandwich Pizza;;Sandwich Pizza;117 Avenue du Général Leclerc;75014;2.326041;48.824342;kebabfrites;kebabfrites;;0;;;sandwich-pizza-paris-14;;3.4;2;1;0;0
+707;Sandwicherie du Parc;Sandwicherie du Parc;;;;2.3415131;48.8256029;osm;osm;;0;;node2207100500;;kebab;;;1;0;0
+708;Sandwicherie du Parc;;Sandwicherie du Parc;Rue de l'Amiral Mouchez;75013;2.342575;48.822737;kebabfrites;kebabfrites;;0;;;sandwicherie-du-parc-paris-13;;4.1;2;0;0;0
+709;Sandwicherie Grec;Sandwicherie Grec;Sandwicherie Grec;67 Rue Brancion;75015;2.303361;48.832442;kebabfrites;les_deux;nom;0;3.1;node9924537227;sandwicherie-grec-paris-15;kebab;4.0;7;1;0;0
+710;Sandwicherie Grec;;Sandwicherie Grec;Place des Fêtes;75019;2.393049;48.877435;kebabfrites;kebabfrites;;0;;;sandwicherie-grec-paris-19;;;0;0;0;0
+711;Sandwicherie rapide Alésia;;Sandwicherie rapide Alésia;155 Rue d'Alésia;75014;2.319441;48.830343;kebabfrites;kebabfrites;;0;;;sandwicherie-rapide-alesia-paris-14;;;0;1;0;0
+712;Sanli Urfa;;Sanli Urfa;7 Boulevard Davout;75020;2.410966;48.84796;kebabfrites;kebabfrites;;0;;;sanli-urfa-paris-20;;2.1;2;1;0;0
+713;Saray;;Saray;75 Rue du Faubourg Saint Denis;75010;2.354336;48.872943;kebabfrites;kebabfrites;;0;;;saray-paris-10;;4.7;1;1;0;0
+714;Saray Istanbul;Saray Istanbul;;;;2.3849691;48.8974747;osm;osm;;0;;node11232454320;;kebab;;;1;0;0
+715;Savour;;Savour;46 Rue Dutot;75015;2.309327;48.839363;kebabfrites;kebabfrites;;0;;;savour-paris-15;;4.5;2;1;0;0
+716;Saz;Saz;Saz;24 Rue du Quatre Septembre;75002;2.335153;48.869947;kebabfrites;les_deux;nom;0;17.0;node3429929585;saz-paris-02;kebab;;0;1;0;0
+717;Scarfood;Sürpriz;Scarfood;28 Rue Pierre Fontaine;75009;2.3337;48.882316;kebabfrites;les_deux;distance_15m;1;5.4;node10940357141;scarfood-paris-09;kebab;3.5;6;1;0;0
+718;Sefa Antalya;Sefa Antalya;Sefa Antalya;74 Boulevard Diderot;75012;2.382154;48.846664;kebabfrites;les_deux;nom;0;13.4;node508588082;karanfil-paris-12;kebab;3.6;28;1;0;0
+719;Semra;;Semra;27 Rue de Clignancourt;75018;2.347255;48.885504;kebabfrites;kebabfrites;;0;;;semra-paris-18;;1.0;2;1;0;0
+720;Shawarma Lovers;;Shawarma Lovers;79 Rue Saint-Martin;75004;2.350488;48.859534;kebabfrites;kebabfrites;;0;;;shawarma-lovers-paris-04;;;0;1;0;0
+721;Sidi Boussaïd;;Sidi Boussaïd;38 Rue du Faubourg Saint-Denis;75010;2.353576;48.871255;kebabfrites;kebabfrites;;0;;;sidi-boussaid-paris-10;;;0;1;0;0
+722;Snack Beyrouth;Five Chicken;Snack Beyrouth;59 Rue de Vouillé;75015;2.309635;48.833549;kebabfrites;les_deux;distance_15m;1;11.7;node4132454589;snack-beyrouth-paris-15;indian / kebab;4.2;1;1;0;0
+723;Snack Bonne Bouffe;;Snack Bonne Bouffe;7 Rue de Chabrol;75010;2.355302;48.876501;kebabfrites;kebabfrites;;0;;;snack-bonne-bouffe-paris-10;;;0;1;0;0
+724;Snack Kiziroglu Ali Baba;;Snack Kiziroglu Ali Baba;235 Rue de Bercy;75012;2.369199;48.846889;kebabfrites;kebabfrites;;0;;;snack-kiziroglu-ali-baba-paris-12;;;0;1;0;0
+725;Snack La Goulette;;Snack La Goulette;Rue de la Verrerie;75004;2.353061;48.857935;kebabfrites;kebabfrites;;0;;;snack-la-goulette-paris-04;;2.8;6;0;0;0
+726;Snack Libanais Elysees Chtoura;;Snack Libanais Elysees Chtoura;66 Avenue des Champs Elysées;75008;2.305367;48.870856;kebabfrites;kebabfrites;;0;;;snack-libanais-elysees-chtoura-paris-08;;4.1;3;1;0;0
+727;Snack Time;Samy's Barbecue;Snack Time;96 Boulevard de Rochechouart;75018;2.342041;48.88267;kebabfrites;les_deux;distance_15m;1;2.4;node3421390875;snack-time-paris-18;kebab / pancake;;0;1;0;0
+728;Snack Ugarite;;Snack Ugarite;57 Rue de Belleville;75019;2.381703;48.873307;kebabfrites;kebabfrites;;0;;;snack-ugarite-paris-19;;3.8;2;1;0;0
+729;So Fresh;;So Fresh;27 Rue Saint Marc;75002;2.339546;48.870472;kebabfrites;kebabfrites;;0;;;so-fresh-paris-02;;;0;1;0;0
+730;so good;so good;;32 Rue Frémicourt;75015;2.2996953;48.8475193;osm;osm;;0;;node10580941367;;kebab / burger / tacos / pizza;;;1;0;0
+731;Sole - Mio;Sole - Mio;;39 Rue Stephenson;75018;2.3561008;48.8878716;osm;osm;;0;;node6010103741;;pizza / kebab / shawarma / burger / fried_chicken / chicken;;;1;0;0
+732;"Soleil D&#39;or";;"Soleil D&#39;or";"18 Rue Jouffroy D&#39;abbans";75017;2.311033;48.886544;kebabfrites;kebabfrites;;0;;;soleil-d-39or-paris-17;;;0;1;0;0
+733;Soleil d'Anatolie;Restaurant Soleil d'Anatolie;Soleil d'Anatolie;5 Rue Etienne Dollet;75020;2.383526;48.867681;kebabfrites;les_deux;nom;0;19.9;node8623309370;soleil-danatolie-paris-20;kebab;1.3;1;1;0;0
+734;Soleil d’Istambul;Soleil d’Istambul;;;;2.3829258;48.8666223;osm;osm;;0;;node1988322093;;kebab;;;1;0;0
+735;Sorbonne Eats;Sorbonne Eats;;;;2.4024673;48.8445077;osm;osm;;0;;node13946164066;;kebab;;;1;0;0
+736;Space lunch;Space lunch;;;;2.3019072;48.8467067;osm;osm;;0;;node14159774532;;kebab;;;1;0;0
+737;St Eustache Chawarma;;St Eustache Chawarma;20 Rue de Montmartre;75002;2.343801;48.867891;kebabfrites;kebabfrites;;0;;;st-eustache-chawarma-paris-02;;;0;0;0;0
+738;Station Jaurès;;Station Jaurès;74 Boulevard Jean Jaurès;75019;2.377714;48.88459;kebabfrites;kebabfrites;;0;;;station-jaures-paris-19;;;0;1;0;0
+739;Stella Pizza;;Stella Pizza;90 Rue des Entrepreneurs;75015;2.291753;48.8441;kebabfrites;kebabfrites;;0;;;stella-pizza-paris-15;;2.8;2;1;0;0
+740;Streaters;Streaters;Streaters;39 Rue des Pyrénées;75020;2.406234;48.850668;kebabfrites;les_deux;nom;0;7.1;node13523913001;streaters-paris-20;kebab;4.7;269;1;0;0
+741;Sud Food;;Sud Food;69 Avenue des Gobelins;75013;2.354341;48.833665;kebabfrites;kebabfrites;;0;;;sud-food-paris-13;;3.4;4;1;0;0
+742;Suite Au Kebab;;Suite Au Kebab;7 Rue des Arquebusiers;75003;2.366751;48.859175;kebabfrites;kebabfrites;;0;;;suite-au-kebab-paris-03;;;0;1;0;0
+743;Sultan;;Sultan;13 Rue Saint Denis;75001;2.347677;48.859318;kebabfrites;kebabfrites;;0;;;sultan-paris-01;;;0;1;0;0
+744;Sultan;;Sultan;36 Rue du Faubourg du Temple;75011;2.368382;48.86902;kebabfrites;kebabfrites;;0;;;sultan-paris-11;;3.9;1;1;0;0
+745;Sun Fast Food;;Sun Fast Food;148 Rue de la Fayette;75010;2.355493;48.878802;kebabfrites;kebabfrites;;0;;;sun-fast-food-paris-10;;;0;1;0;0
+746;Sürpriz;Sürpriz;;5 Rue de la Roquette;75011;2.3707317;48.8538738;osm;osm;;0;;node7200192658;;kebab;;;1;0;0
+747;Sürpriz;Sürpriz - Berliner Kebab;Sürpriz;110 Rue Oberkampf;75011;2.37899;48.865961;kebabfrites;les_deux;distance_15m;1;3.6;node6577033200;surpriz-paris-11;kebab;;0;1;0;0
+748;Sürpriz Berliner Kebab;Sürpriz Berliner Kebab;;28 Boulevard Saint-Denis;;2.3530342;48.869876;osm;osm;;0;;node3407049227;;kebab;;;1;0;0
+749;Taksim;Taksim;Taksim;170 Avenue Jean Jaures;75019;2.388806;48.887494;kebabfrites;les_deux;nom;0;11.2;node10858098262;taksim-paris-19;kebab;5.0;3;1;0;0
+750;Tarboush;Tarboush;;14 Rue de la Cossonnerie;;2.3483583;48.8616509;osm;osm;;0;;node7865917311;;kebab;;;1;0;0
+751;Tayba;;Tayba;145 bis Rue de Ménilmontant;75020;2.397004;48.870263;kebabfrites;kebabfrites;;0;;;tayba-paris-20;;;0;1;0;0
+752;The King;The King;;;;2.3474793;48.8886592;osm;osm;;0;;node12643565735;;kebab;;;1;0;0
+753;Time Food;;Time Food;85 Rue des Martyrs;75017;2.321878;48.89172;kebabfrites;kebabfrites;;0;;;time-food-paris-17;;;0;1;0;0
+754;Toqueville;;Toqueville;128 Avenue de Malakoff;75116;2.284369;48.874164;kebabfrites;kebabfrites;;0;;;toqueville-paris-16;;0.5;1;1;0;0
+755;Tour Food;;Tour Food;24 Avenue de Tourville;75007;2.306961;48.854259;kebabfrites;kebabfrites;;0;;;tour-food-paris-07;;2.1;5;1;0;0
+756;Tout Delice;;Tout Delice;31 Boulevard Barbes;75018;2.349339;48.886886;kebabfrites;kebabfrites;;0;;;tout-delice-paris-18;;;0;1;0;0
+757;Traiteur Grec;;Traiteur Grec;93 Rue Lecourbe;75015;2.303966;48.842882;kebabfrites;kebabfrites;;0;;;traiteur-grec-paris-15;;3.3;1;1;0;0
+758;Tubigo Sandwich;Turbigo Sandwich;Tubigo Sandwich;27 Rue de Turbigo;75002;2.350634;48.864329;kebabfrites;les_deux;nom;0;39.1;node702538455;tubigo-sandwich-paris-02;kebab;3.2;2;1;0;0
+759;Turkish Grill & Chicken;;Turkish Grill & Chicken;11 Rue de Bagnolet;75020;2.395372;48.85677;kebabfrites;kebabfrites;;0;;;turkish-grill-chicken-paris-20;;;0;1;0;0
+760;Turkish snack;Turkish Snack;Turkish snack;26 Rue du Faubourg du Temple;75011;2.366703;48.868508;kebabfrites;les_deux;nom;0;2.6;node3361545336;turkish-snack-paris-11;kebab;4.5;1;1;0;0
+761;Turquoise Istanbul;Turquoise Istanbul;;;;2.3546402;48.8782149;osm;osm;;0;;node4892374721;;kebab / turkish;;;1;0;0
+762;Tuz Gölü;;Tuz Gölü;83 Rue Pixérécourt;75020;2.395545;48.874803;kebabfrites;kebabfrites;;0;;;tuz-golu-paris-20;;;0;1;0;0
+763;U';U';;66 Avenue d'Ivry;75013;2.3643646;48.8244963;osm;osm;;0;;node9385617682;;kebab / pizza;;;1;0;0
+764;Urban Grill;Urban Grill;;104 Rue du Faubourg Saint-Antoine;75012;2.3768062;48.8510201;osm;osm;;0;;node9587552539;;kebab;;;1;0;0
+765;Urfa Durum;Urfa Dürüm;Urfa Durum;58 Rue du Faubourg Saint-Denis;75010;2.354264;48.872402;kebabfrites;les_deux;nom;0;2.1;node4448519367;urfa-durum-paris-10;kebab / mediterranean;3.9;8;1;0;0
+766;Urfa kebab;Urfa kebab;Urfa kebab;31 Boulevard Auguste Blanqui;75013;2.35194;48.82992;kebabfrites;les_deux;nom;0;13.2;node13805428728;urfa-kebab-paris-13;kebab;3.1;5;1;0;0
+767;Urfa Kebab;;Urfa Kebab;11 Boulevard Ornano;75018;2.348676;48.892504;kebabfrites;kebabfrites;;0;;;urfa-kebab-paris-18;;4.5;2;1;0;0
+768;Vitamin;Le Durumier;Vitamin;8 Rue d'Avron;75020;2.399455;48.851427;kebabfrites;les_deux;distance_15m;1;10.4;node5014365223;vitamin-paris-20;kebab / seafood / turkish;4.0;7;1;0;0
+769;Welcome to istanbul;;Welcome to istanbul;4 Rue du Petit Pont;75005;2.34638;48.85258;kebabfrites;kebabfrites;;0;;;welcome-to-istanbul-paris-05;;4.0;3;1;0;0
+770;Wokantine;Wokantine;;3 Boulevard de Bonne Nouvelle;;2.3521021;48.869624;osm;osm;;0;;node1822082637;;asian / kebab;;;1;0;0
+771;Zamane;;Zamane;118 Rue Mouffetard;75005;2.349701;48.840315;kebabfrites;kebabfrites;;0;;;zamane-paris-05;;;0;1;0;0
+772;Zarma;Zarma;;;;2.3692464;48.8836074;osm;osm;;0;;node4984367643;;kebab;;;1;0;0
+773;Zarma;;Zarma;64 Rue Jean-Baptiste Pigalle;75009;2.336922;48.881691;kebabfrites;kebabfrites;;0;;;zarma-paris-09;;;0;1;0;0
+774;Ze poulet grillé 2;Ze poulet grillé 2;;;;2.3753708;48.8249651;osm;osm;;0;;node4546826160;;kebab / pizza / sandwich;;;1;0;0
+775;Zelal;Zelal;Zelal;152 Avenue de Clichy;75017;2.319408;48.891188;kebabfrites;les_deux;nom;0;6.1;node7023197993;zelal-paris-17;kebab;4.4;46;1;0;0
+776;Zelal Kebab;Zelal Kebab;;110 Rue du Chemin Vert;75011;2.3829249;48.8615993;osm;osm;;0;;node3249379678;;kebab / sandwich / turkish;;;1;0;0

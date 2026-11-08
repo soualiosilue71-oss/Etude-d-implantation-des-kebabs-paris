@@ -1,29 +1,49 @@
 # Étude de l'implantation des kebabs à Paris
 
-Projet de statistique appliquée (SAE, BUT Science des données, IUT de Perpignan) : comment expliquer la répartition spatiale des kebabs à Paris ?
+Projet de statistique appliquée (SAE, BUT Science des données, IUT de Perpignan) : comment expliquer la répartition spatiale des kebabs à Paris, et la proximité d'une grande gare joue-t-elle un rôle ?
 
-**État : étape 1 (collecte) en cours de finalisation. Dépôt privé, en construction.**
+**État : étape 1 (données). Collecte, nettoyage et fusion faits ; contrôle manuel des fusions incertaines en cours. Dépôt privé.**
 
-## Contenu
+## Arborescence
 
 ```
-data/brutes/   données téléchargées telles quelles, jamais modifiées
-scripts/       scripts qui produisent les données brutes
-perimetre/     choix du périmètre d'analyse
-gantt/         diagramme de Gantt prévisionnel
+perimettre/                 choix du périmètre d'analyse (grille de 200 m)
+diagramme de gantt/         planning prévisionnel
+donnee/
+  donnee/                   une source par dossier
+    base kebab_oms/         kebabs OpenStreetMap
+    base_kebab_frite/       fiches du site kebab-frites.com
+    gare/                   gares de voyageurs SNCF
+      donnee brute/         fichier téléchargé tel quel + script de collecte (+ limites de la collecte)
+      donnee traiter/       1 csv propre + 1 script de nettoyage + limites (+ README des lignes retirées)
+  donnee fusionner/         fusion OSM + kebab-frites : csv, script, limites
+  controle_fusions/         contrôle manuel d'un échantillon de fusions incertaines
 ```
 
-## Données brutes
+## Ordre de traitement
+1. **Brut** : chaque `donnee brute` contient le fichier reçu, jamais modifié, et le script qui l'a téléchargé.
+2. **Traité** : chaque script de `donnee traiter` repart du brut et refait tout le nettoyage.
+3. **Fusion** : `donnee fusionner/script_fusion.py` relie les kebabs OSM et kebab-frites.
+4. **Contrôle** : `controle_fusions/` tire 30 fusions incertaines à vérifier à la main.
 
-| Fichiers | Source | Contenu |
-|---|---|---|
-| `osmap_kebabs_brut.csv` / `.json` | OpenStreetMap (API Overpass), licence ODbL | 351 lieux évoquant le kebab, avec coordonnées |
-| `kebabfrites_brut.csv` | kebab-frites.com | 638 fiches parisiennes : adresse, note, avis (pas de coordonnées) |
-| `gares_france_brut.csv` | SNCF Open Data, licence ODbL | 2 792 gares de voyageurs en France |
-| `gares_brut.csv` / `.json` | OpenStreetMap (API Overpass) | 301 stations de Paris (surtout du métro) |
+Tous les scripts sont en Python, sans bibliothèque à installer, avec des chemins relatifs.
 
-Le HTML brut des fiches de kebab-frites n'est pas publié, car les conditions d'utilisation du site limitent la réutilisation de ses données. Ce dépôt est privé ; il faudra revoir ce point avant toute publication.
+## Chiffres (vérifiés dans les fichiers)
 
-## Données traitées
+| Fichier | Lignes |
+|---|---|
+| `osmap_kebabs_brut.json` (OSM, brut) | 351 lieux |
+| `kebabs_osm_propre.csv` (OSM, propre) | 338 lieux (13 exclus, voir son README) |
+| `kebabfrites_brut.csv` (kebab-frites, brut) | 638 fiches |
+| `kebabfrites_propre.csv` (kebab-frites, propre et géocodé) | 632 fiches (1 hors de Paris, 5 mal localisées) |
+| `gares_france_brut.csv` (SNCF, brut) | 2 792 gares |
+| `gares_paris_propre.csv` (SNCF, propre) | 27 gares de Paris, dont 7 grandes gares |
+| `kebabs_fusion.csv` (fusion) | **776 kebabs** : 194 dans les deux sources, 144 seulement OSM, 438 seulement kebab-frites |
 
-Retirées du dépôt pour l'instant (nettoyage, géocodage, fusion et contrôle manuel en cours). Elles seront de nouveau ajoutées dans `data/traitees/` une fois le contrôle terminé.
+Parmi les 194 fusions, **90 sont incertaines** (noms différents, à moins de 15 m) et sont en cours de contrôle manuel sur un échantillon de 30 (`controle_fusions/`).
+
+## Sources et licences
+- **OpenStreetMap** (API Overpass) : © les contributeurs d'OpenStreetMap, licence ODbL.
+- **SNCF Open Data**, jeu « Gares de voyageurs » (SNCF Gares & Connexions) : licence ODbL.
+- **Base Adresse Nationale** (api-adresse.data.gouv.fr) : géocodage des adresses de kebab-frites, Licence Ouverte (Etalab).
+- **kebab-frites.com** : données relevées le 2 novembre 2026, **à usage pédagogique uniquement**. Les conditions du site interdisent la redistribution : les pages HTML d'origine (`page html/`) ne sont pas publiées (voir `.gitignore`), et ce dépôt doit rester privé tant que ce point n'est pas réglé.

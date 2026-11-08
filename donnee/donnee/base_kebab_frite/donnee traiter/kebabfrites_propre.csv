@@ -1,0 +1,633 @@
+﻿id_kf;nom;rue;cp;note;nb_avis;adresse_partagee;adresse_ban;cp_ban;lon;lat;score_ban;type_ban;precis;cp_different
+1001-nuits-paris-13;1001 Nuits;41 Quai Panhard et Levassor;75013;1.3;1;0;41 Quai Panhard et Levassor 75013 Paris;75013;2.383238;48.829208;0.978;housenumber;1;0
+118-paris-17;118;118 Avenue de Clichy;75017;4.1;2;1;118 Avenue de Clichy 75017 Paris;75017;2.321452;48.89001;0.983;housenumber;1;0
+a-la-moana-paris-15;A La Moana;32 Rue de Vaugirard;75015;2.7;2;0;Rue de Vaugirard 75015 Paris;75015;2.303163;48.839563;0.814;street;0;0
+achiti-paris-09;Achiti;41 Rue de Bellefond;75009;;0;0;41 Rue Marie-Éléonore de Bellefond 75009 Paris;75009;2.345217;48.878231;0.607;housenumber;1;0
+al-baraka-paris-18;Al Baraka;13 Rue Ordener;75018;;0;0;13 Rue Ordener 75018 Paris;75018;2.357975;48.890206;0.984;housenumber;1;0
+al-baraka-paris-19;Al Baraka;76 Avenue Jean Jaurès;75019;;0;0;76 Avenue Jean Jaurès 75019 Paris;75019;2.37793;48.884646;0.984;housenumber;1;0
+al-boustan-paris-01;Al Boustan;21 Rue Montorgueil;75001;3.5;6;0;21 Rue Montorgueil 75001 Paris;75001;2.346454;48.864019;0.963;housenumber;1;0
+al-boustan-paris-16;Al Boustan;37 Rue Saint Didier;75016;4.2;1;0;37 Rue Singer 75016 Paris;75016;2.27457;48.857083;0.589;housenumber;1;0
+al-dar-paris-16;Al Dar;93 Avenue Raymond Poincaré;75016;;0;0;93 Avenue Raymond Poincaré 75116 Paris;75116;2.284923;48.870611;0.805;housenumber;1;0
+al-haeche-paris-19;Al Haeche;26 Rue Manin;75019;2.4;1;0;26 Rue Manin 75019 Paris;75019;2.388673;48.883243;0.981;housenumber;1;0
+alesia-food-paris-14;Alésia Food;223 Rue d'Alésia;75014;3.2;6;0;223 Rue d'Alésia 75014 Paris;75014;2.312875;48.83211;0.983;housenumber;1;0
+ali-baba-paris-17;Ali Baba;Avenue Saint Ouen;75017;1.2;2;0;Avenue de Saint-Ouen 75017 Paris;75017;2.327115;48.892593;0.809;street;0;0
+alto-paris-10;Alto;223 Rue Saint Maur;75010;1.4;3;0;223 Rue Saint-Maur 75010 Paris;75010;2.370471;48.873431;0.973;housenumber;1;0
+amigo-arkadas-paris-18;Amigo Arkadas;134 Avenue de Saint-Ouen;75018;4.0;3;0;134 Avenue de Saint-Ouen 75018 Paris;75018;2.328641;48.896063;0.979;housenumber;1;0
+anamour-paris-paris-19;Anamour Paris;3 Avenue Jean Jaures;75019;4.1;4;0;3 Avenue Jean Jaurès 75019 Paris;75019;2.371273;48.883219;0.984;housenumber;1;0
+anatolie-durum-paris-05;Anatolie Durum;9 Rue de la Harpe;75005;4.5;1;0;9 Rue de la Harpe 75005 Paris;75005;2.344674;48.852756;0.971;housenumber;1;0
+anatolie-paris-10;Anatolie;74 Rue du Faubourg Poissonnière;75010;;0;0;74 Rue du Faubourg Poissonnière 75010 Paris;75010;2.348564;48.876296;0.976;housenumber;1;0
+anatolie-paris-13;Anatolie;79 Boulevard Vincent Auriol;75013;4.4;5;0;79 Boulevard Vincent Auriol 75013 Paris;75013;2.36761;48.834563;0.983;housenumber;1;0
+ankara-paris-18;Ankara;29 Boulevard Ornano;75018;3.7;3;0;29 Boulevard Ornano 75018 Paris;75018;2.347399;48.894028;0.98;housenumber;1;0
+anood-paris-15;Anood;144 Rue Emile Zola;75015;3.4;2;0;144 Avenue Émile Zola 75015 Paris;75015;2.294099;48.846858;0.723;housenumber;1;0
+antalya-paris-15;Antalya;18 Rue de l'Arrivée;75015;3.2;6;0;18 Rue de l'Arrivée 75015 Paris;75015;2.321508;48.843146;0.976;housenumber;1;0
+anytime-food-paris-18;Anytime Food;6 Boulevard de Clichy;75018;;0;0;6 Boulevard de Clichy 75018 Paris;75018;2.339014;48.882343;0.979;housenumber;1;0
+apollon-paris-07;Apollon;24 Rue Jean Nicot;75007;3.4;48;0;24 Rue Jean Nicot 75007 Paris;75007;2.307616;48.859895;0.969;housenumber;1;0
+apollon-paris-10;Apollon;87 Rue du Faubourg Saint Denis;75010;;0;0;87 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.354916;48.873779;0.98;housenumber;1;0
+ardahan-express-paris-19;Ardahan Express;52 Rue d'Hautpoul;75019;;0;0;52 Rue d'Hautpoul 75019 Paris;75019;2.387278;48.884971;0.98;housenumber;1;0
+ariana-paris-19;Ariana;100 Avenue de Flandre;75019;;0;0;100 Avenue de Flandre 75019 Paris;75019;2.377396;48.890811;0.983;housenumber;1;0
+art-kebab-paris-10;Art kebab;7 Faubourg Saint Denis;75010;;0;0;7 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.352725;48.870125;0.746;housenumber;1;0
+aspendos-paris-11;Aspendos;67 Rue de la Roquette;75011;;0;0;67 Rue de la Roquette 75011 Paris;75011;2.376555;48.856383;0.982;housenumber;1;0
+assoce-paris-11;Assoce;48 bis Rue Saint Maur;75011;;0;0;48B Rue Saint-Maur 75011 Paris;75011;2.380023;48.862395;0.722;housenumber;1;0
+asteria-paris-05;Asteria;15 Rue de la Huchette;75005;2.3;1;0;15 Rue de la Huchette 75005 Paris;75005;2.345818;48.852911;0.97;housenumber;1;0
+au-ptit-grec-paris-05;"Au p&#39;tit grec";68 Rue Mouffetard;75005;3.1;1;0;68 Rue Mouffetard 75005 Paris;75005;2.349607;48.842778;0.976;housenumber;1;0
+au-ptit-snack-paris-06;Au p'tit Snack;21 Rue Saint André des Arts;75006;1.8;3;0;21 Rue Saint-André des Arts 75006 Paris;75006;2.342659;48.853253;0.97;housenumber;1;0
+aux-delices-de-la-chapelle-paris-18;Aux Délices De La Chapelle;87 Rue de la Chapelle;75018;;0;0;87 Rue de la Chapelle 75018 Paris;75018;2.358689;48.897611;0.982;housenumber;1;0
+aux-delices-dorient-paris-13;Aux délices d'Orient;65 Boulevard Kellermann;75013;4.2;1;0;65 Boulevard Kellermann 75013 Paris;75013;2.350003;48.820547;0.981;housenumber;1;0
+avs-a-votre-service-paris-19;A.V.S ( A votre service );30 Avenue Jaures;75019;;0;0;30 Avenue Jean Jaurès 75019 Paris;75019;2.372915;48.883328;0.766;housenumber;1;0
+azur-galatasaray-paris-18;Azur Galatasaray;76 Boulevard Ornano;75018;3.2;2;0;76 Boulevard Ornano 75018 Paris;75018;2.345502;48.89689;0.98;housenumber;1;0
+babatonguz-paris-09;Babatonguz;12 Rue Fontaine;75009;3.8;2;0;12 Rue Pierre Fontaine 75009 Paris;75009;2.334666;48.8811;0.708;housenumber;1;0
+baobab-paris-01-1;Baobab;74 Rue St Denis;75001;;0;0;74 Rue Saint-Denis 75001 Paris;75001;2.349278;48.861795;0.743;housenumber;1;0
+barak-paris-10;Barak;62 Rue du Faubourg Poissonnière;75010;;0;0;62 Rue du Faubourg Poissonnière 75010 Paris;75010;2.348275;48.875511;0.976;housenumber;1;0
+barbes-food-paris-18;Barbès Food;5 Rue de Clignancourt;75018;;0;0;5 Rue de Clignancourt 75018 Paris;75018;2.346949;48.884017;0.982;housenumber;1;0
+basis-paris-10;Basis;85 Faubourg Saint-Denis;75010;;0;0;85 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.354837;48.873654;0.75;housenumber;1;0
+basis-paris-19;Basis;79 Rue de Belleville;75019;;0;0;79 Rue de Belleville 75019 Paris;75019;2.383921;48.87366;0.982;housenumber;1;0
+batikent-paris-20;Batikent;23 Rue de Bagnolet;75020;2.5;3;0;23 Rue de Bagnolet 75020 Paris;75020;2.396147;48.856835;0.983;housenumber;1;0
+bella-vita-paris-18;Bella Vita;3 Rue Eugène Sue;75018;;0;0;3 Rue Eugène Süe 75018 Paris;75018;2.345927;48.890943;0.975;housenumber;1;0
+berliner-das-original-paris-01;Berliner Das Original;10 Rue Gomboust;75001;;0;0;10 Rue Gomboust 75001 Paris;75001;2.332767;48.867409;0.959;housenumber;1;0
+berliner-das-original-paris-02;Berliner Das Original;17 Boulevard de Bonne Nouvelle;75002;;0;0;17 Boulevard de Bonne Nouvelle 75002 Paris;75002;2.350218;48.870036;0.963;housenumber;1;0
+berliner-das-original-paris-05;Berliner Das Original;92 Boulevard Saint-Germain;75005;;0;0;92 Boulevard Saint-Germain 75005 Paris;75005;2.344327;48.851262;0.974;housenumber;1;0
+berliner-das-original-paris-09;Berliner Das Original;16 Rue Joubert;75009;;0;0;16 Rue Joubert 75009 Paris;75009;2.331041;48.874688;0.971;housenumber;1;0
+berliner-das-original-paris-10;Berliner Das Original;25 Rue de Dunkerque;75010;;0;0;Rue de Dunkerque 75010 Paris;75010;2.354118;48.88016;0.8;street;0;0
+berliner-das-original-paris-14;Berliner Das Original;3 Avenue du Général Leclerc;75014;;0;0;3 Avenue du Général Leclerc 75014 Paris;75014;2.331863;48.833302;0.981;housenumber;1;0
+berliner-kebab-paris-11;Berliner Kebab;134 Boulevard Voltaire;75011;;0;0;134 Boulevard Voltaire 75011 Paris;75011;2.381119;48.857012;0.984;housenumber;1;0
+berthelot-kebab-paris-17;Berthelot Kebab;17 Rue Alexandre Charpentier;75017;;0;0;Rue Alexandre Charpentier 75017 Paris;75017;2.288138;48.884249;0.816;street;0;0
+besiktas-paris-10;Besiktas;25 Rue du Faubourg du Temple;75010;1.6;1;1;25 Rue du Faubourg du Temple 75010 Paris;75010;2.366546;48.868581;0.975;housenumber;1;0
+beyaz-paris-12;Beyaz;7 Rue Claude Tillier;75012;;0;0;7 Rue Claude Tillier 75012 Paris;75012;2.38749;48.847809;0.975;housenumber;1;0
+bfc-chicken-paris-20;BFC Chicken;316 Rue de Belleville;75020;;0;0;316 Rue de Belleville 75020 Paris;75020;2.405209;48.876681;0.982;housenumber;1;0
+bip-burger-paris-18;Bip Burger;74 Boulevard de Rochechouart;75018;3.1;4;0;74 Boulevard Marguerite de Rochechouart 75018 Paris;75018;2.34351;48.882957;0.707;housenumber;1;0
+biss-halal-paris-20;Biss halal;63 Rue Planchat;75020;;0;0;63 Rue Planchat 75020 Paris;75020;2.396048;48.856412;0.979;housenumber;1;0
+blue-marmara-paris-10;Blue marmara;40 Boulevard de Bonne Nouvelle;75010;;0;0;40 Boulevard de Bonne Nouvelle 75010 Paris;75010;2.348612;48.870758;0.97;housenumber;1;0
+bodrum-paris-10;Bodrum;190 Rue Faubourg Saint Martin;75010;;0;0;190 Rue du Faubourg Saint-Martin 75010 Paris;75010;2.362556;48.878783;0.833;housenumber;1;0
+bosphore-paris-11;Bosphore;20 Rue Oberkampf;75011;4.1;1;0;20 Rue Oberkampf 75011 Paris;75011;2.369522;48.863433;0.981;housenumber;1;0
+bosphore-paris-13;Bosphore;111 Avenue d'Italie;75013;3.8;12;0;111 Avenue d'Italie 75013 Paris;75013;2.358745;48.822366;0.984;housenumber;1;0
+broche-paris-02;Broche;49 Passage des Panoramas;75002;;0;0;49 Passage des Panoramas 75002 Paris;75002;2.341624;48.870959;0.966;housenumber;1;0
+brocheet-kebab-paris-18;Broche’et Kebab;60 Boulevard Ornano;75018;4.8;1;0;60 Boulevard Ornano 75018 Paris;75018;2.346547;48.895643;0.98;housenumber;1;0
+buddys-food-paris-20;Buddy's Food;343 Rue des Pyrénées;75020;;0;0;343 Rue des Pyrénées 75020 Paris;75020;2.391896;48.871806;0.986;housenumber;1;0
+buffet-dauteuil-paris-16;Buffet d'Auteuil;75 Rue d'Auteuil;75016;3.3;136;0;75 Rue d'Auteuil 75016 Paris;75016;2.260891;48.847868;0.979;housenumber;1;0
+buffet-dost-paris-20;Buffet Dost;92 Rue d'Avron;75020;4.2;34;0;92 Rue d'Avron 75020 Paris;75020;2.40585;48.852562;0.982;housenumber;1;0
+buffet-sayan-paris-10;Buffet Sayan;62 Rue du Château d'Eau;75010;;0;0;62 Rue du Château d'Eau 75010 Paris;75010;2.356256;48.872203;0.976;housenumber;1;0
+cafe-des-arts-paris-06;Café des Arts;31 Rue Saint André des Arts;75006;3.8;9;0;31 Rue Saint-André des Arts 75006 Paris;75006;2.342004;48.853297;0.97;housenumber;1;0
+cafe-restaurant-la-paix-paris-18;Café Restaurant La Paix;33 Rue de la Chapelle;75018;3.7;4;0;33 Rue de la Chapelle 75018 Paris;75018;2.359499;48.892807;0.982;housenumber;1;0
+cambronne-express-paris-15;Cambronne Express;4 Boulevard Garibaldi;75015;3.5;8;0;4 Boulevard Garibaldi 75015 Paris;75015;2.302415;48.847461;0.98;housenumber;1;0
+candirdagi-paris-10;Candirdagi;22 Rue Mazagran;75010;2.9;3;0;22 Rue de Mazagran 75010 Paris;75010;2.352267;48.871031;0.794;housenumber;1;0
+cartage-ii-paris-01;Cartage II;35 Rue Saint Denis;75001;3.6;5;0;35 Rue Saint-Denis 75001 Paris;75001;2.348119;48.859996;0.97;housenumber;1;0
+caspienne-food-paris-03;Caspienne Food;53 Rue des Gravilliers;75003;;0;0;53 Rue des Gravilliers 75003 Paris;75003;2.354963;48.864292;0.971;housenumber;1;0
+casse-croute-grec-paris-05;Casse Croute Grec - Chez Copain;4 Rue de l'Ecole Polytechnique;75005;4.4;106;0;4 Rue de l'École Polytechnique 75005 Paris;75005;2.348202;48.847518;0.968;housenumber;1;0
+cesme-restauration-rapide-paris-11;Cesme Restauration Rapide;34 Rue du Faubourg du Temple;75011;;0;0;34 Rue du Faubourg du Temple 75011 Paris;75011;2.368245;48.868988;0.977;housenumber;1;0
+chalet-du-nord-paris-10;Chalet du Nord;24 Rue de Dunkerque;75010;2.2;1;0;24 Rue de Dunkerque 75010 Paris;75010;2.352923;48.880509;0.973;housenumber;1;0
+chamyat-paris-18;Chamyat;Avenue de Saint Ouen;75018;;0;0;Avenue de Saint-Ouen 75018 Paris;75018;2.327461;48.892543;0.979;street;0;0
+cheaper-food-paris-13;Cheaper Food;5 Boulevard Saint Marcel;75013;3.6;1;0;5 Boulevard Saint-Marcel 75013 Paris;75013;2.360686;48.839391;0.976;housenumber;1;0
+chez-abouhassira-paris-09;Chez Abouhassira;4 Rue Geoffroy Marie;75009;;0;0;4 Rue Geoffroy-Marie 75009 Paris;75009;2.343698;48.873315;0.968;housenumber;1;0
+chez-afnan-paris-20;Chez Afnan;5 Avenue Gambetta;75020;;0;0;5 Avenue Gambetta 75020 Paris;75020;2.389176;48.863417;0.983;housenumber;1;0
+chez-alexandre-paris-01;Chez Alexandre;16 Rue du Louvre;75001;3.7;1;0;16 Rue du Louvre 75001 Paris;75001;2.341171;48.861297;0.964;housenumber;1;0
+chez-cleopatre-paris-09;Chez Cleopatre;46 Rue Condorcet;75009;;0;0;46 Rue Condorcet 75009 Paris;75009;2.343531;48.880259;0.974;housenumber;1;0
+chez-ebru-paris-18;Chez Ebru;54 Rue Ordener;75018;4.2;1;0;54 Rue Ordener 75018 Paris;75018;2.348142;48.89193;0.984;housenumber;1;0
+chez-ibo-paris-10;Chez Ibo;218 Rue Saint-Maur;75010;;0;0;218 Rue Saint-Maur 75010 Paris;75010;2.370527;48.873659;0.973;housenumber;1;0
+chez-igur-gul-paris-11;Chez Igur Gul;146 Rue du Chemin Vert;75011;5.0;1;0;146 Rue du Chemin Vert 75011 Paris;75011;2.386574;48.862595;0.981;housenumber;1;0
+chez-jonathan-paris-09;Chez Jonathan;24 Rue du Faubourg Montmartre;75009;;0;0;24 Rue du Faubourg Montmartre 75009 Paris;75009;2.343009;48.873472;0.973;housenumber;1;0
+chez-karim-resto-grec-plat-algerien-paris-18;Chez Karim - Resto grec plat algérien;94 Boulevard Barbès;75018;3.3;10;0;94 Boulevard Barbès 75018 Paris;75018;2.349831;48.891142;0.98;housenumber;1;0
+chez-kelal-paris-17;Chez Kelal;141 Avenue de Clichy;75017;;0;0;141 Avenue de Clichy 75017 Paris;75017;2.319379;48.890907;0.983;housenumber;1;0
+chez-le-libanais-paris-06;Chez le Libanais;35 Rue Saint André des Arts;75006;4.8;1;0;35 Rue Saint-André des Arts 75006 Paris;75006;2.341669;48.853309;0.97;housenumber;1;0
+chez-les-4-freres-bedri-paris-10;Chez Les 4 Frères Bedri;38 Rue Louis Blanc;75010;4.8;21;0;38 Rue Louis Blanc 75010 Paris;75010;2.364614;48.88153;0.976;housenumber;1;0
+chez-les-deux-amis-paris-11;Chez Les Deux Amis;104 Rue de la Roquette;75011;;0;0;104 Rue de la Roquette 75011 Paris;75011;2.377593;48.856606;0.982;housenumber;1;0
+chez-les-deux-amis-paris-20;Chez les deux amis;110 Rue de Ménilmontant;75020;4.2;18;0;110 Rue de Ménilmontant 75020 Paris;75020;2.393573;48.869591;0.983;housenumber;1;0
+chez-momo-63-paris-14;Chez Momo 63;4 Rue Wilfrid Laurier;75014;;0;0;4 Rue Wilfrid Laurier 75014 Paris;75014;2.306585;48.826948;0.968;housenumber;1;0
+chez-mouss-paris-20;Chez Mouss;118 Avenue Gambetta;75020;2.5;1;0;118 Avenue Gambetta 75020 Paris;75020;2.40473;48.872194;0.983;housenumber;1;0
+chez-pounde-paris-10;Chez Poundé;114 Rue du Faubourg Poissonière;75010;5.0;1;0;114 Rue du Faubourg Poissonnière 75010 Paris;75010;2.34948;48.879304;0.866;housenumber;1;0
+chez-rayan-paris-09;Chez Rayan;36 Rue Pierre Semard;75009;3.6;2;0;36 Rue Pierre Semard 75009 Paris;75009;2.348512;48.879103;0.97;housenumber;1;0
+chez-rosa-paris-13;Chez Rosa;101 Boulevard de l'Hôpital;75013;;0;0;101 Boulevard de l'Hôpital 75013 Paris;75013;2.360123;48.837231;0.981;housenumber;1;0
+chez-salem-boulangerie-sandwich-paris-18;Chez Salem - Boulangerie Sandwich;20 Boulevard de Clichy;75018;2.7;4;0;20 Boulevard de Clichy 75018 Paris;75018;2.337679;48.882546;0.979;housenumber;1;0
+chez-yanina-paris-09;Chez Yanina;17 Rue du Faubourg Montmartre;75009;3.8;6;0;17 Rue du Faubourg Montmartre 75009 Paris;75009;2.343028;48.872672;0.973;housenumber;1;0
+chich-paris-13;Chich';8 Rue du Père Guérin;75013;;0;0;8 Rue du Père Guérin 75013 Paris;75013;2.354298;48.830426;0.974;housenumber;1;0
+chicken-corner-paris-18;Chicken Corner;38 Rue du Ruisseau;75018;;0;0;38 Rue du Ruisseau 75018 Paris;75018;2.340415;48.893439;0.98;housenumber;1;0
+chicken-hot-paris-10;Chicken Hot;91 Boulevard Magenta;75010;;0;0;91 Boulevard de Magenta 75010 Paris;75010;2.354522;48.877719;0.816;housenumber;1;0
+chicken-points-paris-09;Chicken Point's;32 Boulevard de Clichy;75009;;0;0;Boulevard de Clichy 75009 Paris;75009;2.334233;48.883027;0.806;street;0;0
+chicken-salon-paris-15;Chicken Salon;401 Rue de Vaugirard;75015;2.6;4;0;401 Rue de Vaugirard 75015 Paris;75015;2.289369;48.833222;0.986;housenumber;1;0
+chickito-paris-18;Chickito;98 Rue de Clignancourt;75018;3.6;1;0;98 Rue de Clignancourt 75018 Paris;75018;2.348789;48.891455;0.982;housenumber;1;0
+chilane-paris-18;Chilane;179 Rue Ordener;75018;2.8;2;0;179 Rue Ordener 75018 Paris;75018;2.335899;48.893594;0.984;housenumber;1;0
+chouchou-paris-10;Chouchou;5 Boulevard de Strasbourg;75010;4.0;1;0;5 Boulevard de Strasbourg 75010 Paris;75010;2.354288;48.869793;0.976;housenumber;1;0
+christeve-paris-09;Christeve;4 Rue Faubourg Montmartre;75009;3.9;2;0;4 Rue du Faubourg Montmartre 75009 Paris;75009;2.343251;48.871738;0.82;housenumber;1;0
+cilgi-kebab-paris-19;Cilgi Kebab;71 Rue de Belleville;75019;5.0;3;0;71 Rue de Belleville 75019 Paris;75019;2.38318;48.873564;0.982;housenumber;1;0
+comme-chez-maman-paris-17;Comme chez maman;138 Rue Cardinet;75017;2.8;8;0;138 Rue Cardinet 75017 Paris;75017;2.313626;48.886911;0.983;housenumber;1;0
+constantinople-paris-14;Constantinople;141 bis Rue d'Alésia;75014;3.7;2;0;141B Rue d'Alésia 75014 Paris;75014;2.320957;48.829798;0.719;housenumber;1;0
+coriandre-paris-07;Coriandre;3 Rue Perronet;75007;;0;0;3 Rue Perronet 75007 Paris;75007;2.330467;48.855183;0.965;housenumber;1;0
+coups-de-coeur-paris-20;Coups de Coeur;1 Rue du Retrait;75020;2.1;1;0;1 Rue du Retrait 75020 Paris;75020;2.396116;48.867648;0.976;housenumber;1;0
+cristal-doner-paris-12;Cristal Doner;80 Boulevard Diderot;75012;3.9;18;0;80 Boulevard Diderot 75012 Paris;75012;2.382755;48.846732;0.982;housenumber;1;0
+croc-nivert-paris-15;Croc Nivert;8 Rue de la Croix-Nivert;75015;2.1;4;0;8 Rue de la Croix Nivert 75015 Paris;75015;2.300534;48.847309;0.985;housenumber;1;0
+croc-time-paris-19;Croc Time;73 Rue de Belleville;75019;;0;0;73 Rue de Belleville 75019 Paris;75019;2.383326;48.873584;0.982;housenumber;1;0
+croq-chateau-paris-14;Croq Chateau;139 Rue du Chateau;75014;3.0;3;0;139 Rue du Château 75014 Paris;75014;2.321485;48.834602;0.98;housenumber;1;0
+croq-de-la-glaciere-paris-13;Croq de la Glacière;123 Rue de la Glacière;75013;3.6;1;0;123 Rue de la Glacière 75013 Paris;75013;2.342163;48.826929;0.982;housenumber;1;0
+croq-etoile-paris-17;Croq Etoile;3 Rue des Acacias;75017;2.1;4;0;3 Rue des Acacias 75017 Paris;75017;2.29;48.876292;0.977;housenumber;1;0
+croq-time-paris-20;Croq' Time;220 Rue des Pyrennées;75020;1.7;1;0;220 Rue des Pyrénées 75020 Paris;75020;2.397522;48.86634;0.87;housenumber;1;0
+crous-express-paris-16;Crous Express;Place du Maréchal de Lattre de Tassigny;75016;1.8;2;0;Place du Maréchal de Lattre de Tassigny 75116 Paris;75116;2.274733;48.871747;0.812;street;0;0
+dailyfood-paris-16;Dailyfood;194 Avenue de Versailles;75016;3.6;7;0;194 Avenue de Versailles 75016 Paris;75016;2.260919;48.839216;0.983;housenumber;1;0
+delhadje-paris-19;Delhadje;95 Rue Compans;75019;;0;0;95 Rue Compans 75019 Paris;75019;2.389148;48.88091;0.98;housenumber;1;0
+delice-degustation-paris-10;Délice Dégustation;8 Rue du Faubourg Saint-Denis;75010;3.2;20;0;8 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.352977;48.870119;0.98;housenumber;1;0
+delice-du-val-paris-05;Délice Du Val;23 Rue Val de Grace;75005;;0;0;23 Rue du Val de Grâce 75005 Paris;75005;2.338114;48.841594;0.802;housenumber;1;0
+delice-jussieu-paris-05;Délice Jussieu;4 Rue Linné;75005;4.8;32;0;4 Rue Linné 75005 Paris;75005;2.35499;48.844209;0.97;housenumber;1;0
+delices-aux-mille-et-une-epices-paris-11;Délices aux mille et une epices;63 Rue Jean Pierre Timbaud;75011;4.2;12;0;63 Rue Jean-Pierre Timbaud 75011 Paris;75011;2.375355;48.867215;0.98;housenumber;1;0
+delices-dantalya-paris-19;Délices d'Antalya;190 Boulevard de la Villette;75019;3.5;4;0;190 Boulevard de la Villette 75019 Paris;75019;2.370539;48.881854;0.981;housenumber;1;0
+delices-de-la-goutte-paris-18;Délices de la Goutte;40 Rue de la Goutte d'Or;75018;;0;0;40 Rue de la Goutte d'Or 75018 Paris;75018;2.351433;48.885119;0.979;housenumber;1;0
+delices-de-reuilly-paris-12;Délices de Reuilly;89 Rue de Reuilly;75012;2.2;2;0;89 Rue de Reuilly 75012 Paris;75012;2.390047;48.844542;0.981;housenumber;1;0
+delices-dedessa-paris-10;Délices D'Edessa;109 Boulevard de Magenta;75010;;0;0;109 Boulevard de Magenta 75010 Paris;75010;2.35328;48.879104;0.979;housenumber;1;0
+delices-des-halles-paris-01;Délices des Halles;107 Rue Saint-Denis;75001;3.3;1;0;107 Rue Saint-Denis 75001 Paris;75001;2.349467;48.862597;0.97;housenumber;1;0
+delices-dorient-paris-20;Délices d'Orient;3 Rue d'Avron;75020;3.3;2;0;3 Rue d'Avron 75020 Paris;75020;2.398821;48.851487;0.982;housenumber;1;0
+delices-dorleans-paris-14;Délices d'Orléans;128 Boulevard Brune;75014;3.8;5;0;128 Boulevard Brune 75014 Paris;75014;2.323454;48.823488;0.981;housenumber;1;0
+delices-food-paris-10;Délices Food;"9 Rue Vicq D&#39;azir";75010;;0;0;9 Rue Vicq d'Azir 75010 Paris;75010;2.369602;48.876189;0.801;housenumber;1;0
+delices-harpe-paris-05;Délices Harpe;15 Rue de la Harpe;75005;;0;0;15 Rue de la Harpe 75005 Paris;75005;2.344738;48.852584;0.971;housenumber;1;0
+delices-maubeuge-paris-09;Délices Maubeuge;2 Rue Condorcet;75009;;0;0;2 Rue Condorcet 75009 Paris;75009;2.348869;48.879597;0.974;housenumber;1;0
+delicieux-istanbul-paris-10;Délicieux Istanbul;97 Rue la Fayette;75010;;0;0;97 Rue la Fayette 75010 Paris;75010;2.349811;48.87752;0.979;housenumber;1;0
+deniz-paris-12;Deniz;81 Rue Crozatier;75012;2.3;2;0;81 Rue Crozatier 75012 Paris;75012;2.378747;48.850276;0.978;housenumber;1;0
+derya-paris-10;Derya;16 Rue Faubourg Saint Denis;75010;;0;0;16 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.35319;48.87054;0.83;housenumber;1;0
+diyar-paris-18;Diyar;16 Place Jacques Froment;75018;;0;0;Place Jacques Froment 75018 Paris;75018;2.331176;48.890858;0.806;street;0;0
+doner-burger-paris-20;Doner Burger;52 Rue Ménilmontant;75020;2.9;5;0;52 Rue de Ménilmontant 75020 Paris;75020;2.387942;48.868173;0.818;housenumber;1;0
+doner-kebab-grill-paris-18;Doner Kebab Grill;15 bis Rue de la Chapelle;75018;;0;0;15B Rue de la Chapelle 75018 Paris;75018;2.359669;48.891411;0.74;housenumber;1;0
+doner-kebab-paris-05;Doner Kebab;17 Rue du Val de Grace;75005;;0;0;17 Rue du Val de Grâce 75005 Paris;75005;2.338755;48.841415;0.968;housenumber;1;0
+doner-king-paris-16;Doner king;54 Avenue Mozart;75016;3.3;15;0;54 Avenue Mozart 75016 Paris;75016;2.269519;48.855015;0.981;housenumber;1;0
+doner-king-paris-17;Doner King;141 Avenue de Villiers;75017;3.4;11;0;141 Avenue de Villiers 75017 Paris;75017;2.292624;48.88538;0.981;housenumber;1;0
+doners-paris-12;Doner's;240 Rue de Charenton;75012;4.1;3;0;240 Rue de Charenton 75012 Paris;75012;2.389624;48.838484;0.985;housenumber;1;0
+easy-food-paris-09;Easy Food;18 Rue Gérando;75009;;0;0;18 Rue Gérando 75009 Paris;75009;2.346445;48.882825;0.968;housenumber;1;0
+edessa-paris-10;Edessa;255 Rue du Faubourg Saint Martin;75010;3.8;4;0;255 Rue du Faubourg Saint-Martin 75010 Paris;75010;2.367479;48.883162;0.981;housenumber;1;0
+efendi-grill-house-paris-19;Efendi Grill House;175 Avenue de Flandre;75019;2.5;2;0;175 Avenue de Flandre 75019 Paris;75019;2.38165;48.894668;0.983;housenumber;1;0
+el-amal-paris-18;El Amal;1 Rue de la Charbonnière;75018;;0;0;1 Rue de la Charbonnière 75018 Paris;75018;2.355509;48.884877;0.976;housenumber;1;0
+el-jawhara-paris-18;El Jawhara;76 Boulevard de Rochechouart;75018;3.2;2;0;76 Boulevard Marguerite de Rochechouart 75018 Paris;75018;2.343371;48.882929;0.707;housenumber;1;0
+elenya-paris-14;Elenya;172 Rue d'Alésia;75014;3.3;1;0;172 Rue d'Alésia 75014 Paris;75014;2.313859;48.831988;0.983;housenumber;1;0
+ephes-paris-14;Ephès;110 Rue Raymond Losserand;75014;3.9;22;0;110 Rue Raymond Losserand 75014 Paris;75014;2.31511;48.832398;0.983;housenumber;1;0
+ephese-paris-13;Ephese;44 Rue de Tolbiac;75013;3.2;3;0;44 Rue de Tolbiac 75013 Paris;75013;2.371549;48.827891;0.985;housenumber;1;0
+ersar-paris-19;Ersar;197 Rue de Crimée;75019;;0;0;197 Rue de Crimée 75019 Paris;75019;2.375843;48.891305;0.984;housenumber;1;0
+etoile-de-damas-paris-17;Etoile de Damas;40 Rue des Dames;75017;;0;0;40 Rue des Dames 75017 Paris;75017;2.323156;48.884213;0.981;housenumber;1;0
+euro-kebab-paris-09;Euro Kebab;75 Rue de Rochechouart;75009;4.5;2;0;75 Rue Marguerite de Rochechouart 75009 Paris;75009;2.346427;48.8815;0.679;housenumber;1;0
+europe-pigalle-paris-09;Europe Pigalle;1 Rue Chaptal;75009;4.1;3;0;1 Rue Chaptal 75009 Paris;75009;2.334713;48.880446;0.97;housenumber;1;0
+extra-doner-paris-18;Extra Doner;69 Boulevard Barbes;75018;2.6;3;0;69 Boulevard Barbès 75018 Paris;75018;2.349389;48.89063;0.98;housenumber;1;0
+extra-grec-1987-paris-09;Extra Grec 1987;1 Place de Budapest;75009;3.3;14;0;1 Place de Budapest 75009 Paris;75009;2.327181;48.87704;0.963;housenumber;1;0
+fallafel-chatelet-paris-01;Fallafel Chatelet;93 Rue Saint-Denis;75001;;0;0;93 Rue Saint-Denis 75001 Paris;75001;2.349328;48.862263;0.97;housenumber;1;0
+fast-balard-paris-15;Fast Balard;147 Avenue Félix Faure;75015;4.5;2;0;147 Avenue Félix Faure 75015 Paris;75015;2.279211;48.837045;0.983;housenumber;1;0
+fast-food-istanbul-paris-12;Fast food Istanbul;39 Rue de Lyon;75012;1.6;2;0;39 Rue de Lyon 75012 Paris;75012;2.370892;48.848685;0.98;housenumber;1;0
+fata-morgana-paris-08;Fata Morgana;23 Rue Rocher;75008;4.2;1;0;23 Rue du Rocher 75008 Paris;75008;2.32197;48.876519;0.791;housenumber;1;0
+feyrouz-paris-15;Feyrouz;8 Rue de Lourmel;75015;3.8;1;0;8 Rue de Lourmel 75015 Paris;75015;2.291828;48.850166;0.984;housenumber;1;0
+filakia-paris-02;Filakia;9 Rue Mandar;75002;;0;0;9 Rue Mandar 75002 Paris;75002;2.345548;48.865657;0.962;housenumber;1;0
+firat-paris-11;Firat;175 Rue Saint Maur;75011;4.3;4;0;175 Rue Saint-Maur 75011 Paris;75011;2.372932;48.870368;0.982;housenumber;1;0
+flore-doner-paris-11;Flore Doner;2 Rue Folie Méricourt;75011;;0;0;2 Rue de la Folie-Méricourt 75011 Paris;75011;2.375002;48.861245;0.759;housenumber;1;0
+food-and-drinks-paris-04;Food and Drinks;Place Edmond Michelet;75004;;0;0;Place Edmond Michelet 75004 Paris;75004;2.350395;48.859926;0.958;street;0;0
+food-express-paris-14;Food Express;29 Rue Daguerre;75014;1.9;2;0;29 Rue Daguerre 75014 Paris;75014;2.328689;48.834237;0.979;housenumber;1;0
+food-house-paris-13;Food House;46 Avenue d'Italie;75013;2.4;3;0;46 Avenue d'Italie 75013 Paris;75013;2.356406;48.828035;0.984;housenumber;1;0
+fournil-st-jacques-paris-14;Fournil St Jacques;11 Rue de la Tombe Issoire;75014;3.8;5;0;11 Rue de la Tombe Issoire 75014 Paris;75014;2.335768;48.832517;0.981;housenumber;1;0
+france-gourmet-paris-13;France Gourmet;195 Rue de Tolbiac;75013;1.9;5;0;195 Rue de Tolbiac 75013 Paris;75013;2.34988;48.825687;0.985;housenumber;1;0
+freres-des-batignolles-paris-18;Frères Des Batignolles;8 Rue de Clignancourt;75018;;0;0;8 Rue de Clignancourt 75018 Paris;75018;2.347228;48.884264;0.982;housenumber;1;0
+friterie-des-abbesses-paris-18;Friterie des abbesses;63 Rue des Abbesses;75018;3.3;1;0;63 Rue des Abbesses 75018 Paris;75018;2.335074;48.885654;0.978;housenumber;1;0
+frites-dor-paris-11;Frites d'Or;154 Boulevard de Ménilmontant;75011;;0;0;Boulevard de Ménilmontant 75011 Paris;75011;2.386377;48.862914;0.805;street;0;0
+full-moon-paris-17;Full Moon;103 Boulevards des Maréchaux;75017;;0;1;103 Boulevard Bessières 75017 Paris;75017;2.317315;48.895533;0.524;housenumber;1;0
+galatasaray-paris-19;Galatasaray;Avenue Jean Jaures;75019;;0;0;Avenue Jean Jaurès 75019 Paris;75019;2.382839;48.886099;0.984;street;0;0
+galerie-kebab-paris-09;Galerie kebab;8 Rue Joubert;75009;3.7;4;0;8 Rue Joubert 75009 Paris;75009;2.331697;48.87467;0.971;housenumber;1;0
+gallika-paris-09;Gallika;7 Rue Godot de Mauroy;75009;;0;0;7 Rue Godot de Mauroy 75009 Paris;75009;2.326745;48.870687;0.971;housenumber;1;0
+gemse-berliner-kebap-paris-18;GemÜse - Berliner Kebap;61 Rue Ramey;75018;;0;0;61 Rue Ramey 75018 Paris;75018;2.345394;48.890536;0.979;housenumber;1;0
+genc-urfa-durum-paris-10;Genç Urfa Durum;11 Rue du Faubourg Saint-Denis;75010;3.8;5;0;11 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.352792;48.870251;0.98;housenumber;1;0
+gobelins-fast-paris-13;Gobelins Fast;20 Rue Coypel;75013;2.6;6;0;20 Rue Coypel 75013 Paris;75013;2.354655;48.83329;0.972;housenumber;1;0
+golden-food-paris-18;Golden Food;15 Rue de la Chapelle;75018;2.7;3;0;15 Rue de la Chapelle 75018 Paris;75018;2.359669;48.891323;0.982;housenumber;1;0
+golden-food-paris-19;Golden Food;132 Boulevard de la Villette;75019;;0;0;132 Boulevard de la Villette 75019 Paris;75019;2.370574;48.878655;0.981;housenumber;1;0
+good-kebab-paris-05;Good Kebab;12 Rue Mouffetard;75005;;0;0;12 Rue Mouffetard 75005 Paris;75005;2.349193;48.844471;0.976;housenumber;1;0
+good-time-paris-13-1;Good Time;32 Rue de Tolbiac;75013;3.2;7;0;32 Rue de Tolbiac 75013 Paris;75013;2.372999;48.828644;0.985;housenumber;1;0
+good-time-paris-13;Good Time;81 Rue Tolbiac;75013;3.0;4;0;81 Rue de Tolbiac 75013 Paris;75013;2.367766;48.82709;0.806;housenumber;1;0
+good-time-resto-paris-14;Good Time Resto;29 Rue de la Gaité;75014;3.5;3;0;29 Rue de la Gaîté 75014 Paris;75014;2.323566;48.839538;0.975;housenumber;1;0
+grec-doner-kebab-paris-19;Grec Doner Kebab;253 Rue de Belleville;75019;4.5;3;0;253 Rue de Belleville 75019 Paris;75019;2.398147;48.875555;0.982;housenumber;1;0
+grecs-pizzas-charenton-paris-12;Grecs-Pizzas Charenton;152 Rue de Charenton;75012;2.4;5;0;152 Rue de Charenton 75012 Paris;75012;2.381306;48.845148;0.985;housenumber;1;0
+grenelle-food-paris-15;Grenelle Food;105 Boulevard de Grenelle;75015;1.9;6;0;105 Boulevard de Grenelle 75015 Paris;75015;2.297199;48.849519;0.983;housenumber;1;0
+grenelle-sandwich-paris-15;Grenelle Sandwich;105 bis Boulevard de Grenelle;75015;1.9;8;0;105B Boulevard de Grenelle 75015 Paris;75015;2.297308;48.849485;0.756;housenumber;1;0
+grill-agora-paris-13;Grill agora;150 Boulevard Masséna;75013;3.5;1;0;150 Boulevard Masséna 75013 Paris;75013;2.361449;48.819419;0.982;housenumber;1;0
+grill-bosphore-paris-09;Grill Bosphore;1 Rue de Budapest;75009;;0;0;1 Rue de Budapest 75009 Paris;75009;2.327625;48.875958;0.968;housenumber;1;0
+grill-bosphore-paris-19-1;Grill bosphore;8 Avenue Jean Jaures;75019;4.2;1;0;8 Avenue Jean Jaurès 75019 Paris;75019;2.371017;48.882829;0.984;housenumber;1;0
+grill-burger-paris-01;Grill Burger;20 Rue Saint Denis;75001;;0;0;20 Rue Saint-Denis 75001 Paris;75001;2.348057;48.859579;0.97;housenumber;1;0
+grill-istanbul-paris-10;Grill Istanbul;219 Rue du Faubourg Saint-Martin;75010;4.3;3;0;219 Rue du Faubourg Saint-Martin 75010 Paris;75010;2.364895;48.881058;0.981;housenumber;1;0
+grill-menilmontant-paris-20;Grill Menilmontant;101 Rue de Ménilmontant;75020;5.0;2;0;101 Rue de Ménilmontant 75020 Paris;75020;2.391255;48.869141;0.983;housenumber;1;0
+grill-urfa-paris-17;Grill Urfa;104 Avenue de Clichy;75017;;0;0;104 Avenue de Clichy 75017 Paris;75017;2.322213;48.889571;0.983;housenumber;1;0
+grillade-lafayette-paris-10;Grillade Lafayette;171 Rue la Fayette;75010;;0;0;171 Rue la Fayette 75010 Paris;75010;2.359134;48.879964;0.979;housenumber;1;0
+grille-paris-02;Grillé;15 Rue Saint-Augustin;75002;3.8;5;0;15 Rue Saint-Augustin 75002 Paris;75002;2.336529;48.86883;0.966;housenumber;1;0
+gulshan-paris-18;Gulshan;30 Rue Ordener;75018;3.7;1;0;30 Rue Ordener 75018 Paris;75018;2.351225;48.891361;0.984;housenumber;1;0
+hak-yolu-restaurant-paris-03;Hak Yolu Restaurant;13 Boulevard Saint-Martin;75003;4.2;1;0;13 Boulevard Saint-Martin 75003 Paris;75003;2.36072;48.868035;0.967;housenumber;1;0
+hangar-turku-paris-10;Hangar Türkü;29 Rue D’enghien;75010;;0;0;29 Rue d'Enghien 75010 Paris;75010;2.35051;48.872005;0.974;housenumber;1;0
+happy-days-paris-15;Happy Days;163 Boulevard Lefébvre;75015;;0;0;163 Boulevard Lefebvre 75015 Paris;75015;2.300756;48.82898;0.983;housenumber;1;0
+happy-food-paris-20;Happy Food;9 Rue de Bagnolet;75020;;0;0;9 Rue de Bagnolet 75020 Paris;75020;2.395211;48.856751;0.983;housenumber;1;0
+happy-time-paris-05;Happy Time;15 Rue Guy de la Brosse;75005;;0;1;15 Rue Guy de la Brosse 75005 Paris;75005;2.35506;48.844843;0.967;housenumber;1;0
+hisar-paris-17;Hisar;18 Rue Cardinet;75017;3.4;4;0;18 Rue Cardinet 75017 Paris;75017;2.302627;48.881625;0.983;housenumber;1;0
+hot-snack-paris-13;Hot Snack;21 Avenue de la Porte de Vitry;75013;;0;0;Avenue de la Porte de Vitry 75013 Paris;75013;2.378169;48.822563;0.824;street;0;0
+house-burger-paris-09;House Burger;90 Rue de Rochechouart;75009;3.8;1;0;90 Rue Marguerite de Rochechouart 75009 Paris;75009;2.346933;48.882841;0.679;housenumber;1;0
+house-food-paris-13;House Food;86 Rue Albert;75013;;0;0;86 Rue Albert 75013 Paris;75013;2.370708;48.827252;0.98;housenumber;1;0
+house-food-paris-15;House Food;76 Rue de la Procession;75015;3.1;5;0;76 Rue de la Procession 75015 Paris;75015;2.310558;48.836025;0.981;housenumber;1;0
+ikinci-bahar-paris-10;Ikinci Bahar;36 Rue du Faubourg Saint-Denis;75010;;0;0;36 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.353542;48.871192;0.98;housenumber;1;0
+impact-berliner-kebap-paris-11;Impact Berliner Kebap;119 Rue du Chemin Vert;75011;4.7;1;0;119 Rue du Chemin Vert 75011 Paris;75011;2.382978;48.861783;0.981;housenumber;1;0
+istambul-grill-paris-05;Istambul grill;98 Rue Monge;75005;;0;0;98 Rue Monge 75005 Paris;75005;2.351466;48.840658;0.976;housenumber;1;0
+istambul-paris-01;Istambul;19 Rue Saint Denis;75001;;0;0;19 Rue Saint-Denis 75001 Paris;75001;2.347763;48.859458;0.97;housenumber;1;0
+istanbul-ayasofya-paris-12;Istanbul Ayasofya;9 bis Rue Michel Chasles;75012;4.0;7;0;9B Rue Michel Chasles 75012 Paris;75012;2.37371;48.847154;0.741;housenumber;1;0
+istanbul-gourmand-paris-19;Istanbul Gourmand;206 Avenue Jean Jaures;75019;2.9;7;0;206 Avenue Jean Jaurès 75019 Paris;75019;2.392634;48.888494;0.984;housenumber;1;0
+istanbul-grill-kebab-paris-05;Istanbul Grill Kebab;94 Boulevard de Port-Royal;75005;3.3;9;0;94 Boulevard de Port-Royal 75005 Paris;75005;2.337988;48.839516;0.972;housenumber;1;0
+istanbul-grill-paris-05;Istanbul grill;66 Rue Mouffetard;75005;3.3;1;0;66 Rue Mouffetard 75005 Paris;75005;2.349593;48.84284;0.976;housenumber;1;0
+istanbul-lyon-paris-12;Istanbul Lyon;4 Rue Michel Chasles;75012;3.3;5;0;4 Rue Michel Chasles 75012 Paris;75012;2.374033;48.846342;0.972;housenumber;1;0
+istanbul-paris-15-1;Istanbul;78 Rue de Javel;75015;4.1;6;0;78 Rue de Javel 75015 Paris;75015;2.284387;48.844474;0.984;housenumber;1;0
+istanbul-paris-15;Istanbul;159 Rue Saint Charles;75015;1.7;1;0;159 Rue Saint-Charles 75015 Paris;75015;2.281947;48.842324;0.985;housenumber;1;0
+izmir-paris-15;Izmir;10 Rue Miollis;75015;;0;0;10 Rue Miollis 75015 Paris;75015;2.305227;48.846255;0.977;housenumber;1;0
+jubakebab-paris-15;Jubakebab;125 Rue Vaugirard;75015;;0;0;125 Rue de Vaugirard 75015 Paris;75015;2.318509;48.844554;0.816;housenumber;1;0
+karanfil-paris-12;Sefa Antalya;74 Boulevard Diderot;75012;3.6;28;0;74 Boulevard Diderot 75012 Paris;75012;2.382154;48.846664;0.982;housenumber;1;0
+kaza-maza-paris-05;Kaza Maza;1 Rue de l'École Polytechnique;75005;4.0;5;0;1 Rue de l'École Polytechnique 75005 Paris;75005;2.348173;48.84739;0.968;housenumber;1;0
+kebab-alesia-paris-14;Kebab Alésia;37 Rue Alésia;75014;;0;0;37 Rue d'Alésia 75014 Paris;75014;2.332711;48.827687;0.829;housenumber;1;0
+kebab-city-paris-19;Kebab City;2 Rue Doct Potain;75019;;0;0;2 Rue du Docteur Potain 75019 Paris;75019;2.398031;48.875622;0.697;housenumber;1;0
+kebab-dary-food-paris-15;Kebab Dary Food;54 Rue Fondary;75015;3.6;2;0;54 Rue Fondary 75015 Paris;75015;2.296298;48.846835;0.981;housenumber;1;0
+kebab-gare-du-nord-paris-10;Kebab gare du nord;12 Boulevard de Denain;75010;3.8;1;0;12 Boulevard de Denain 75010 Paris;75010;2.354925;48.879649;0.967;housenumber;1;0
+kebab-gourmets-paris-12;Kebab Gourmets;85 Rue de Reuilly;75012;2.8;1;0;85 Rue de Reuilly 75012 Paris;75012;2.389875;48.844686;0.981;housenumber;1;0
+kebab-house-paris-11;Kebab House;122 Rue Oberkampf;75011;;0;0;122 Rue Oberkampf 75011 Paris;75011;2.379767;48.866147;0.981;housenumber;1;0
+kebab-libanais-pigalle-paris-09;Kebab Libanais Pigalle;54 Boulevard de Clichy;75009;;0;0;Boulevard de Clichy 75009 Paris;75009;2.334233;48.883027;0.806;street;0;0
+kebab-paradise-paris-01;Kebab paradise;81 Rue Rambuteau;75001;;0;0;81 Rue Rambuteau 75001 Paris;75001;2.349018;48.862176;0.965;housenumber;1;0
+kebab-paris-paris-13;Kebab Paris;108 Avenue d'Italie;75013;4.2;1;0;108 Avenue d'Italie 75013 Paris;75013;2.357467;48.824601;0.984;housenumber;1;0
+kebab-raye-paris-13;Kebab Rayé;3 Quai Penhard et Levassor;75013;;0;0;3 Quai Panhard et Levassor 75013 Paris;75013;2.385253;48.827392;0.803;housenumber;1;0
+kebab-reuilly-paris-12;Kebab reuilly;47 Boulevard Reuilly;75012;3.3;7;0;47 Boulevard de Reuilly 75012 Paris;75012;2.394064;48.839591;0.815;housenumber;1;0
+kebab-trinite-paris-09;Kebab trinité;5 Place d'Estienne d'Orves;75009;;0;0;5 Place d'Estienne d'Orves 75009 Paris;75009;2.330713;48.876839;0.965;housenumber;1;0
+kehribar-istanbul-paris-05;Kehribar Istanbul;1 Rue des Fossés Saint-Jacques;75005;;0;0;1 Rue des Fossés Saint-Jacques 75005 Paris;75005;2.343263;48.846075;0.969;housenumber;1;0
+kemer-paris-09;Kemer;53 Rue des Martyrs;75009;;0;0;53 Rue des Martyrs 75009 Paris;75009;2.340241;48.880301;0.974;housenumber;1;0
+kifak-paris-18;Kifak;87 Rue Ordener;75018;;0;0;87 Rue Ordener 75018 Paris;75018;2.347744;48.891798;0.984;housenumber;1;0
+kil-bill-paris-20;Kil Bill;Boulevard Davout;75020;4.1;3;0;Boulevard Davout 75020 Paris;75020;2.410207;48.855545;0.984;street;0;0
+king-falafel-palace-paris-04;King Falafel Palace;24 Rue des Rosiers;75004;;0;0;24 Rue des Rosiers 75004 Paris;75004;2.359597;48.857146;0.969;housenumber;1;0
+king-food-paris-13;King Food;6 Rue Charles Moureu;75013;2.3;1;0;6 Rue Charles Moureu 75013 Paris;75013;2.363343;48.826956;0.976;housenumber;1;0
+king-sandwich-paris-03;King Sandwich;13 Place de la République;75003;1.4;1;0;13 Place de la République 75003 Paris;75003;2.363494;48.866971;0.963;housenumber;1;0
+kingfood-paris-19;Kingfood;107 Rue Manin;75019;;0;0;107 Rue Manin 75019 Paris;75019;2.388079;48.883338;0.981;housenumber;1;0
+kiziroglu-le-grand-pacha-paris-14;Kiziroglu Le Grand Pacha;201 bis Rue Raymond Losserand;75014;3.6;2;0;201B Rue Raymond Losserand 75014 Paris;75014;2.308109;48.828903;0.756;housenumber;1;0
+koch-paris-11;Koch!;54 Rue Basfroi;75011;;0;0;54 Rue Basfroi 75011 Paris;75011;2.378088;48.856616;0.977;housenumber;1;0
+kool-too-paris-20;Kool Too;135 Rue des Pyrénées;75020;2.8;3;0;135 Rue des Pyrénées 75020 Paris;75020;2.403351;48.857966;0.986;housenumber;1;0
+koul-kebab-paris-18;Köul Kebab;46 Rue Véron;75018;;0;0;46 Rue Véron 75018 Paris;75018;2.334524;48.885372;0.976;housenumber;1;0
+l-39atelier-du-kebab-paris-20;"L&#39;atelier Du Kebab";119 Rue Pelleport;75020;;0;0;119 Rue Pelleport 75020 Paris;75020;2.398414;48.871612;0.983;housenumber;1;0
+l-ile-de-crete-paris-05;"L&#39; île De Crête";10 Rue Mouffetard;75005;3.9;16;0;10 Rue Mouffetard 75005 Paris;75005;2.349151;48.844591;0.976;housenumber;1;0
+la-baraka-paris-12;La Baraka;176 Rue du Faubourg Saint-Antoine;75012;2.3;1;0;176 Rue du Faubourg Saint-Antoine 75012 Paris;75012;2.382403;48.85021;0.981;housenumber;1;0
+la-boule-paris-02;La Boule;118 Rue Saint-Denis;75002;;0;0;118 Rue Saint-Denis 75002 Paris;75002;2.350282;48.864512;0.972;housenumber;1;0
+la-capadocce-paris-08;La Capadocce;29 Rue du Rocher;75008;;0;0;29 Rue du Rocher 75008 Paris;75008;2.321395;48.876981;0.972;housenumber;1;0
+la-capitale-paris-19;La capitale;32 Avenue de Flandre;75019;4.5;2;0;32 Avenue de Flandre 75019 Paris;75019;2.371809;48.886295;0.983;housenumber;1;0
+la-cappadoce-paris-11;La cappadoce;75 Rue de la Roquette;75011;;0;0;75 Rue de la Roquette 75011 Paris;75011;2.377333;48.856663;0.982;housenumber;1;0
+la-centrale-bastille-paris-11;La Centrale Bastille;16 Rue de la Roquette;75011;;0;0;16 Rue de la Roquette 75011 Paris;75011;2.370883;48.853745;0.982;housenumber;1;0
+la-croisette-paris-19;La Croisette;68 Avenue de Flandre;75019;;0;0;68 Avenue de Flandre 75019 Paris;75019;2.37475;48.888726;0.983;housenumber;1;0
+la-fin-de-la-faim-paris-14;La fin de la faim;14 Boulevard Jourdan;75014;;0;0;14 Boulevard Jourdan 75014 Paris;75014;2.34259;48.819826;0.979;housenumber;1;0
+la-focaccina-paris-14;La Focaccina;119 Rue Didot;75014;3.8;1;0;119 Rue Didot 75014 Paris;75014;2.314974;48.827563;0.98;housenumber;1;0
+la-grece-paris-13;La Grèce;3 Place Vénétie;75013;2.8;6;0;3 Place de Vénétie 75013 Paris;75013;2.364171;48.821735;0.796;housenumber;1;0
+la-machoi-paris-18;La Machoi;98 Boulevard de Rochechouart;75018;;0;0;98 Boulevard Marguerite de Rochechouart 75018 Paris;75018;2.341712;48.882605;0.707;housenumber;1;0
+la-medina-paris-19;La Médina;199 Rue de Crimée;75019;;0;0;199 Rue de Crimée 75019 Paris;75019;2.375727;48.89141;0.984;housenumber;1;0
+la-paix-paris-14;La paix;14 Rue d'Odessa;75014;3.4;26;0;14 Rue d'Odessa 75014 Paris;75014;2.324454;48.842297;0.973;housenumber;1;0
+la-palmeraie-paris-14;La Palmeraie;11 Rue de la Gaité;75014;3.1;6;0;11 Rue de la Gaîté 75014 Paris;75014;2.324242;48.840365;0.975;housenumber;1;0
+la-parisienne-paris-10;La Parisienne;10 Rue des Petites Écuries;75010;;0;0;10 Rue des Petites Écuries 75010 Paris;75010;2.353322;48.873223;0.975;housenumber;1;0
+la-parisienne-paris-12;La Parisienne;24 Boulevard Diderot;75012;2.0;3;0;24 Boulevard Diderot 75012 Paris;75012;2.374846;48.845833;0.982;housenumber;1;0
+la-porte-st-denis-paris-10;La porte St Denis;9 Rue du Faubourg Saint-Denis;75010;3.4;11;0;9 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.352757;48.870186;0.98;housenumber;1;0
+la-turquoise-paris-15;La Turquoise;99 Rue Falguière;75015;;0;0;99 Rue Falguière 75015 Paris;75015;2.311328;48.83801;0.983;housenumber;1;0
+la-voie-lactee-paris-05;La Voie Lactée;3 Rue des Ecoles;75005;3.8;50;0;3 Rue des Écoles 75005 Paris;75005;2.35227;48.847501;0.973;housenumber;1;0
+la-zorba-paris-10;La Zorba;Rue du Faubourg du Temple;75010;;0;0;Rue du Faubourg du Temple 75010 Paris;75010;2.370774;48.870012;0.975;street;0;0
+ladess-paris-17-1;Ladess;1 Boulevard Bertier;75017;4.2;1;0;1 Boulevard Berthier 75017 Paris;75017;2.313621;48.894127;0.814;housenumber;1;0
+ladess-paris-17;Ladess;15 Avenue de Clichy;75017;4.0;25;0;15 Avenue de Clichy 75017 Paris;75017;2.326576;48.884976;0.983;housenumber;1;0
+lafghanistan-paris-11;L'Afghanistan;48 Rue Saint Maur;75011;;0;0;48 Rue Saint-Maur 75011 Paris;75011;2.380114;48.862297;0.982;housenumber;1;0
+lanatolie-paris-18;L'Anatolie;57 Rue Caulaincourt;75018;;0;0;57 Rue Caulaincourt 75018 Paris;75018;2.334979;48.889513;0.981;housenumber;1;0
+larche-aux-saveurs-paris-08;L'arche aux saveurs;3 Rue d'Argenson;75008;;0;0;3 Rue d'Argenson 75008 Paris;75008;2.317036;48.874489;0.964;housenumber;1;0
+las-du-fallafel-paris-04;L'as du fallafel;34 Rue des Rosiers;75004;3.3;20;0;34 Rue des Rosiers 75004 Paris;75004;2.359064;48.857413;0.969;housenumber;1;0
+latelier-durum-paris-18;"L&#039;atelier Dürüm";41 Rue de Clignancourt;75018;;0;0;41 Rue de Clignancourt 75018 Paris;75018;2.34743;48.886335;0.982;housenumber;1;0
+lauthentique-panini-paris-15;L'Authentique Panini;399 Rue de Vaugirard;75015;;0;0;399 Rue de Vaugirard 75015 Paris;75015;2.289725;48.833454;0.986;housenumber;1;0
+le-140-paris-13;Le 140;140 Avenue d'Italie;75013;;0;0;140 Avenue d'Italie 75013 Paris;75013;2.357936;48.823095;0.984;housenumber;1;0
+le-32-paris-16;Le 32;32 Rue des Belles Feuilles;75016;4.8;20;0;32 Rue des Vignes 75016 Paris;75016;2.276375;48.855609;0.515;housenumber;1;0
+le-54-restaurant-paris-20;Le 54 Restaurant;54 Rue Alexandre Dumas;75020;5.0;1;0;Rue Alexandre Dumas 75020 Paris;75020;2.398529;48.855057;0.811;street;0;0
+le-60-paris-18;Le 60;60 Rue du Ruisseau;75018;;0;0;60 Rue du Ruisseau 75018 Paris;75018;2.340745;48.894513;0.98;housenumber;1;0
+le-baal-paris-01;Le Baal;14 Rue Sauval;75001;;0;0;14 Rue Sauval 75001 Paris;75001;2.34259;48.862011;0.96;housenumber;1;0
+le-babylone-paris-11;Le Babylone;21 Rue Daval;75011;;0;0;21 Rue Daval 75011 Paris;75011;2.371133;48.854656;0.97;housenumber;1;0
+le-baron-paris-08;Le Baron;3 Rue de Washington;75008;1.6;3;0;3 Rue Washington 75008 Paris;75008;2.301683;48.872358;0.797;housenumber;1;0
+le-berlinois-paris-18;Le Berlinois;64 bis Rue du Ruisseau;75018;;0;0;64B Rue du Ruisseau 75018 Paris;75018;2.340926;48.894941;0.726;housenumber;1;0
+le-best-one-paris-19;Le Best One;20 Rue Barbanegre;75019;;0;0;20 Rue Barbanègre 75019 Paris;75019;2.384822;48.893525;0.974;housenumber;1;0
+le-bosphore-paris-01;Le Bosphore;82 Rue Saint-Denis;75001;3.5;2;0;82 Rue Saint-Denis 75001 Paris;75001;2.34949;48.862227;0.97;housenumber;1;0
+le-bosphore-paris-09;Le Bosphore;57 Rue du Faubourg Montmartre;75009;;0;0;57 Rue du Faubourg Montmartre 75009 Paris;75009;2.34048;48.87558;0.973;housenumber;1;0
+le-bosphore-paris-10;Le Bosphore;8 Rue du 8 Mai 1945;75010;2.5;6;0;8 Rue du 8 Mai 1945 75010 Paris;75010;2.357152;48.876422;0.968;housenumber;1;0
+le-bosphore-paris-20;Le Bosphore;35 Rue d'Avron;75020;3.6;4;0;35 Rue d'Avron 75020 Paris;75020;2.401111;48.851899;0.982;housenumber;1;0
+le-buffet-cristal-paris-10;Le buffet cristal;Rue de Mazagran;75010;1.4;8;0;Rue de Mazagran 75010 Paris;75010;2.351677;48.870658;0.97;street;0;0
+le-cap-de-bercy-paris-12;Le cap de Bercy;38 Boulevard de Bercy;75012;3.4;4;0;38 Boulevard de Bercy 75012 Paris;75012;2.380609;48.840106;0.975;housenumber;1;0
+le-caravanserail-paris-11;Le Caravanserail;2 bis Rue Neuve Popincourt;75011;;0;0;2B Rue Neuve Popincourt 75011 Paris;75011;2.373792;48.864691;0.748;housenumber;1;0
+le-carthage-paris-10;Le Carthage;22 Rue Juliette Dodu;75010;;0;0;22 Rue Juliette Dodu 75010 Paris;75010;2.36878;48.875974;0.971;housenumber;1;0
+le-cedre-paris-05;Le Cedre;6 Rue Mouffetard;75005;4.3;6;0;6 Rue Mouffetard 75005 Paris;75005;2.349129;48.844729;0.976;housenumber;1;0
+le-chicken-paris-20;Le Chicken;74 Rue d'Avron;75020;;0;0;74 Rue d'Avron 75020 Paris;75020;2.404476;48.852317;0.982;housenumber;1;0
+le-chikanos-paris-20;Le Chikanos;6 Rue Henri Dubouillon;75020;;0;0;6 Rue Henri Dubouillon 75020 Paris;75020;2.404527;48.872882;0.969;housenumber;1;0
+le-comptoir-du-kebab-paris-11;Le Comptoir Du Kebab;267 Boulevard Voltaire;75011;;0;0;267 Boulevard Voltaire 75011 Paris;75011;2.393844;48.849875;0.984;housenumber;1;0
+le-constantinois-paris-14;Le Constantinois;54 Rue de la Santé;75014;3.8;3;0;54 Rue de la Santé 75014 Paris;75014;2.341131;48.831261;0.976;housenumber;1;0
+le-daily-syrien-paris-10;Le Daily Syrien;55 Rue du Faubourg-Saint-Denis;75010;;0;0;55 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.353715;48.871899;0.98;housenumber;1;0
+le-delice-distanbul-paris-10;Le délice d'Istanbul;11 Rue du 8 Mai 1945;75010;;0;0;11 Rue du 8 Mai 1945 75010 Paris;75010;2.357311;48.876191;0.968;housenumber;1;0
+le-delice-distanbul-paris-13;Le délice d'Istanbul;7 bis Avenue D Italie;75013;2.2;8;0;7B Avenue d'Italie 75013 Paris;75013;2.356408;48.829864;0.739;housenumber;1;0
+le-fleurus-paris-14;Le Fleurus;10 Boulevard Jourdan;75014;;0;0;10 Boulevard Jourdan 75014 Paris;75014;2.343031;48.819772;0.979;housenumber;1;0
+le-giros-paris-18;Le Giros;57 Rue Lamarck;75018;2.9;3;0;Rue Lamarck 75018 Paris;75018;2.337166;48.88984;0.794;street;0;0
+le-gyros-paris-05;Le Gyros;3 Rue de la Harpe;75005;2.8;2;0;3 Rue de la Harpe 75005 Paris;75005;2.34471;48.852973;0.971;housenumber;1;0
+le-kebs-paris-17;Le Kebs;35 Rue Davy;75017;;0;0;35 Rue Davy 75017 Paris;75017;2.32342;48.891544;0.977;housenumber;1;0
+le-kervan-paris-19;Le Kervan;64 Boulevard de la Villette;75019;3.1;4;0;64 Boulevard de la Villette 75019 Paris;75019;2.373916;48.87514;0.981;housenumber;1;0
+le-maghreb-paris-18;Le Maghreb;124 Boulevard de la Chapelle;75018;;0;0;124 Boulevard de la Chapelle 75018 Paris;75018;2.350097;48.883979;0.978;housenumber;1;0
+le-manolya-paris-13;Le Manolya;136 Boulevard Vincent Auriol;75013;3.2;3;0;136 Boulevard Vincent Auriol 75013 Paris;75013;2.361025;48.832823;0.983;housenumber;1;0
+le-med-paris-17;Le Med;145 Avenue de Clichy;75017;;0;0;145 Avenue de Clichy 75017 Paris;75017;2.318881;48.891194;0.983;housenumber;1;0
+le-mediterranee-paris-18;Le Méditérranée;80 Boulevard Ornano;75018;;0;0;80 Boulevard Ornano 75018 Paris;75018;2.345283;48.897151;0.98;housenumber;1;0
+le-mimosa-paris-15;Le Mimosa;79 Rue Croix Nivert;75015;2.2;7;0;79 Rue de la Croix Nivert 75015 Paris;75015;2.296137;48.84385;0.758;housenumber;1;0
+le-nilus-paris-12;Le Nilu's;192 Rue Faubourg Saint Antoine;75012;2.9;8;0;192 Rue du Faubourg Saint-Antoine 75012 Paris;75012;2.383757;48.850086;0.834;housenumber;1;0
+le-pacha-grill-paris-12;Le Pacha Grill;120 Cours de Vincennes;75012;2.4;2;0;120 Cours de Vincennes 75012 Paris;75012;2.41062;48.846701;0.977;housenumber;1;0
+le-palace-paris-18;Le Palace;42 Boulevard Ornano;75018;1.6;3;0;42 Boulevard Ornano 75018 Paris;75018;2.347611;48.894371;0.98;housenumber;1;0
+le-palais-du-sandwich-paris-14;Le palais du sandwich;137 Rue d'Alèsia;75014;;0;0;137 Rue d'Alésia 75014 Paris;75014;2.321614;48.829562;0.983;housenumber;1;0
+le-paname-paris-18;Le Paname;23 Rue de la Chapelle;75018;3.0;2;0;23 Rue de la Chapelle 75018 Paris;75018;2.359678;48.891976;0.982;housenumber;1;0
+le-penalty-paris-14;Le Penalty;132 Rue de la Tombe Issoire;75014;;0;0;132 Rue de la Tombe Issoire 75014 Paris;75014;2.331064;48.82452;0.981;housenumber;1;0
+le-petit-sultan-paris-09;Le Petit Sultan;1 bis Rue Bleue;75009;;0;0;1B Rue Bleue 75009 Paris;75009;2.347762;48.875753;0.69;housenumber;1;0
+le-plaisir-indien-paris-10;Le Plaisir indien;19 Rue du Faubourg du Temple;75010;3.7;13;0;19 Rue du Faubourg du Temple 75010 Paris;75010;2.36614;48.868464;0.975;housenumber;1;0
+le-prelud-paris-08;Le Prélud;34 Rue de Ponthieu;75008;3.8;2;0;34 Rue de Ponthieu 75008 Paris;75008;2.308342;48.871145;0.971;housenumber;1;0
+le-rapid-de-lyon-paris-12;Le Rapid de Lyon;11 Rue Emile Gilbert;75012;0.8;1;0;11 Rue Émile Gilbert 75012 Paris;75012;2.373048;48.846635;0.969;housenumber;1;0
+le-rapide-montmartre-paris-09;Le Rapide Montmartre;8 Rue du Faubourg Montmartre;75009;4.6;3;0;8 Rue du Faubourg Montmartre 75009 Paris;75009;2.343306;48.872149;0.973;housenumber;1;0
+le-relais-de-la-bastille-paris-11;Le Relais de la Bastille;11 Rue de la Roquette;75011;2.2;3;0;11 Rue de la Roquette 75011 Paris;75011;2.371009;48.854133;0.982;housenumber;1;0
+le-riyad-parisien-paris-18;Le Riyad Parisien;59 Rue Ordener;75018;;0;0;59 Rue Ordener 75018 Paris;75018;2.351134;48.891173;0.984;housenumber;1;0
+le-royal-13-paris-13;Le Royal 13;87 Rue de Tolbiac;75013;;0;0;87 Rue de Tolbiac 75013 Paris;75013;2.36721;48.827016;0.985;housenumber;1;0
+le-royal-palace-paris-15;Le Royal Palace;337 Rue de Vaugirard;75015;2.0;9;0;337 Rue de Vaugirard 75015 Paris;75015;2.296982;48.837409;0.986;housenumber;1;0
+le-royal-paris-05;Le Royal;6 Boulevard de l'Hôpital;75005;3.1;1;0;6 Boulevard de l'Hôpital 75005 Paris;75005;2.363532;48.842744;0.968;housenumber;1;0
+le-royal-pasteur-paris-15;Le Royal Pasteur;22 Boulevard Pasteur;75015;2.0;4;0;22 Boulevard Pasteur 75015 Paris;75015;2.312414;48.842587;0.981;housenumber;1;0
+le-saint-cyrille-paris-15;Le Saint Cyrille;1 Rue Desnouettes;75015;2.3;3;0;1 Rue Desnouettes 75015 Paris;75015;2.292979;48.836043;0.981;housenumber;1;0
+le-saint-paul-paris-04;Le Saint Paul;61 Rue Saint Antoine;75004;2.1;8;0;61 Rue Saint-Antoine 75004 Paris;75004;2.363797;48.854132;0.972;housenumber;1;0
+le-savoureux-chaptal-paris-17;Le Savoureux Chaptal;74 Boulevard des Batignolles;75017;2.8;2;0;74 Boulevard des Batignolles 75017 Paris;75017;2.319784;48.882176;0.976;housenumber;1;0
+le-shems-paris-09;Le Shem's;9 Rue Pierre Fontaine;75009;3.8;5;0;9 Rue Pierre Fontaine 75009 Paris;75009;2.334446;48.881105;0.972;housenumber;1;0
+le-soleil-danatolie-paris-11;Le Soleil d'Anatolie;141 Avenue Parmentier;75010;4.3;3;0;141 Avenue Parmentier 75010 Paris;75010;2.370521;48.870456;0.97;housenumber;1;0
+le-soleil-de-bodrum-paris-19;Le soleil de Bodrum;77 Avenue Jean Jaures;75019;2.1;8;0;77 Avenue Jean Jaurès 75019 Paris;75019;2.378246;48.885049;0.984;housenumber;1;0
+le-soleil-de-marrakech-paris-09;Le soleil de Marrakech;48 Boulevard de Clichy;75009;;0;0;Boulevard de Clichy 75009 Paris;75009;2.334233;48.883027;0.806;street;0;0
+le-soleil-paris-19;Le Soleil;146 Avenue de Flandre;75019;;0;0;146 Avenue de Flandre 75019 Paris;75019;2.381137;48.893737;0.983;housenumber;1;0
+le-souvlaki-paris-05;Le Souvlaki;23 Rue de la Huchette;75005;3.3;5;0;23 Rue de la Huchette 75005 Paris;75005;2.345354;48.853025;0.97;housenumber;1;0
+le-titanic-ii-paris-05;Le Titanic II;6 Boulevard St Marcel;75005;;0;0;6 Boulevard Saint-Marcel 75005 Paris;75005;2.361104;48.839944;0.767;housenumber;1;0
+le-topoly-kiki-mimi-paris-06;Le Topoly (Kiki Mimi);23 Rue St André des Arts;75006;4.5;1;0;23 Rue Saint-André des Arts 75006 Paris;75006;2.342594;48.853259;0.774;housenumber;1;0
+le-vrai-gout-du-liban-paris-06;Le vrai gout du Liban;36 Rue St André des Arts;75006;;0;0;36 Rue Saint-André des Arts 75006 Paris;75006;2.341726;48.853396;0.774;housenumber;1;0
+le-wagon-du-nord-paris-10;Le Wagon Du Nord;1 Rue Compiegne;75010;;0;0;1 Rue de Compiègne 75010 Paris;75010;2.353366;48.879841;0.787;housenumber;1;0
+lentracte-paris-12;L'Entracte;92 Avenue du Docteur Arnold Netter;75012;2.8;4;0;92 Avenue du Docteur Arnold Netter 75012 Paris;75012;2.406367;48.847022;0.979;housenumber;1;0
+les-delices-damour-paris-19;Les délices d'amour;10 Avenue Jean Jaurès;75019;3.8;24;0;10 Avenue Jean Jaurès 75019 Paris;75019;2.371239;48.882887;0.984;housenumber;1;0
+les-delices-de-broca-paris-13;Les Délices de Broca;69 Rue Broca;75013;4.3;7;0;69 Rue Broca 75013 Paris;75013;2.347006;48.836928;0.975;housenumber;1;0
+les-delices-dorient-paris-10;Les délices d'Orient;100 Boulevard Magenta;75010;3.2;2;0;100 Boulevard de Magenta 75010 Paris;75010;2.354926;48.877835;0.818;housenumber;1;0
+les-delices-du-16-paris-16;Les Délices Du 16;41 Rue des Belles Feuilles;75116;;0;0;41 Rue des Belles Feuilles 75116 Paris;75116;2.281388;48.867421;0.979;housenumber;1;0
+les-delices-saint-marcel-paris-05;Les Délices Saint-marcel;55 Boulevard Saint Marcel;75005;;0;0;Boulevard Saint-Marcel 75005 Paris;75005;2.356958;48.838624;0.813;street;0;0
+les-diamantaires-paris-09;Les Diamantaires;60 Rue la Fayette;75009;;0;0;60 Rue la Fayette 75009 Paris;75009;2.342687;48.875446;0.974;housenumber;1;0
+les-festins-du-maghreb-paris-17;Les festins du maghreb;14 Rue Guy Moquet;75017;4.0;2;0;14 Rue Guy Môquet 75017 Paris;75017;2.320562;48.891501;0.978;housenumber;1;0
+les-frangins-paris-17;Les Frangins;27 Boulevard Bessieres;75017;;0;0;27 Boulevard Bessières 75017 Paris;75017;2.325891;48.89737;0.981;housenumber;1;0
+les-freres-des-batignolles-paris-17;Les Frères Des Batignolles;43 Rue des Batignolles;75017;;0;1;43 Rue des Batignolles 75017 Paris;75017;2.31992;48.885465;0.977;housenumber;1;0
+les-grillades-du-desert-paris-02;Les grillades du désert;189 Rue Saint-Denis;75002;;0;0;189 Rue Saint-Denis 75002 Paris;75002;2.35075;48.866118;0.972;housenumber;1;0
+les-jardins-distanbul-paris-20;Les Jardins d'Istanbul;294 Rue des Pyrénées;75020;;0;0;294 Rue des Pyrénées 75020 Paris;75020;2.392509;48.871637;0.986;housenumber;1;0
+les-sandwichs-turcs-paris-09;Les Sandwichs Turcs;88 Rue de Rochechouart;75009;4.8;1;0;88 Rue Marguerite de Rochechouart 75009 Paris;75009;2.346904;48.882728;0.679;housenumber;1;0
+les-saveurs-de-versailles-paris-16;Les Saveurs de Versailles;43 Avenue de Versailles;75016;4.9;3;0;43 Avenue de Versailles 75016 Paris;75016;2.275413;48.848825;0.983;housenumber;1;0
+lescale-de-bercy-paris-12;L'escale de Bercy;8 Rue de Dijon;75012;2.8;12;0;8 Rue de Dijon 75012 Paris;75012;2.385945;48.835489;0.968;housenumber;1;0
+lescale-de-lauberges-paris-20;L'escale de l'auberges;176 Rue de Bagnolet;75020;1.9;1;0;176 Rue de Bagnolet 75020 Paris;75020;2.408145;48.864007;0.983;housenumber;1;0
+lescale-de-plaisance-paris-14;L'Escale De Plaisance;180 Rue d'Alésia;75014;2.9;14;0;180 Rue d'Alésia 75014 Paris;75014;2.313111;48.832247;0.983;housenumber;1;0
+lescapade-paris-13;L'escapade;44 Rue Baudricourt;75013;;0;0;44 Rue Baudricourt 75013 Paris;75013;2.363786;48.826907;0.979;housenumber;1;0
+letage-paris-20;L'étage;9 Rue des Amandiers;75020;;0;0;Rue des Amandiers 75020 Paris;75020;2.389286;48.865731;0.835;street;0;0
+letoile-de-tunis-paris-18;L'Etoile de Tunis;42 Boulevard Barbès;75018;2.0;1;0;42 Boulevard Barbès 75018 Paris;75018;2.349786;48.886918;0.98;housenumber;1;0
+letoile-du-bonheur-paris-13;L'etoile Du Bonheur;15 Rue Guy de la Brosse;75013;3.5;1;1;15 Rue Guy de la Brosse 75005 Paris;75005;2.35506;48.844843;0.744;housenumber;1;1
+letoile-paris-15;L'étoile;220 Rue de la Convention;75015;2.8;4;0;220 Rue de la Convention 75015 Paris;75015;2.298838;48.836424;0.985;housenumber;1;0
+lexpress-paris-17;L'Express;13 Boulevard des Batignolles;75017;;0;0;Boulevard des Batignolles 75017 Paris;75017;2.321609;48.882549;0.822;street;0;0
+linne-express-paris-05;Linné Express;13 Rue Linné;75005;3.9;4;0;13 Rue Linné 75005 Paris;75005;2.354599;48.844532;0.97;housenumber;1;0
+lks-kebab-paris-10;LÜks Kebab;24 Rue de la Grange aux Belles;75010;;0;0;24 Rue de la Grange aux Belles 75010 Paris;75010;2.369001;48.876521;0.975;housenumber;1;0
+lks-kebab-paris-13;LÜks Kebab;6 Rue du Père Guérin;75013;;0;0;6 Rue du Père Guérin 75013 Paris;75013;2.354428;48.830467;0.974;housenumber;1;0
+loasis-du-nord-paris-10;L'Oasis Du Nord;11 Rue de Dunkerque;75010;2.8;3;0;11 Rue de Dunkerque 75010 Paris;75010;2.356631;48.879507;0.973;housenumber;1;0
+loasis-jussieu-paris-05;L'Oasis Jussieu;9 Rue des Boulangers;75005;;0;0;9 Rue des Boulangers 75005 Paris;75005;2.353954;48.845829;0.971;housenumber;1;0
+loasis-paris-10;L'Oasis;14 Rue du 8 Mai 1945;75010;;0;0;14 Rue du 8 Mai 1945 75010 Paris;75010;2.356483;48.876533;0.968;housenumber;1;0
+lorchidee-paris-17;L'Orchidée;56 Rue des Dames;75017;3.8;1;0;56 Rue des Dames 75017 Paris;75017;2.320973;48.883766;0.981;housenumber;1;0
+lorient-express-paris-11;L'Orient Express;32 Rue du Faubourg du Temple;75011;3.7;2;0;32 Rue du Faubourg du Temple 75011 Paris;75011;2.3681;48.868909;0.977;housenumber;1;0
+loriental-paris-19;L'Oriental;58 Rue de l'Ourcq;75019;;0;0;58 Rue de l'Ourcq 75019 Paris;75019;2.379389;48.89226;0.982;housenumber;1;0
+loriginal-paris-18;L'original;69 Rue Ordener;75018;4.1;25;0;69 Rue Ordener 75018 Paris;75018;2.350225;48.891341;0.984;housenumber;1;0
+lyon-fast-paris-12;Lyon Fast;9 Rue Hector Malot;75012;3.6;3;0;9 Rue Hector Malot 75012 Paris;75012;2.375619;48.845806;0.974;housenumber;1;0
+m-k-fast-food-paris-14;M K Fast Food;58 Rue de la Santé;75014;4.0;3;0;58 Rue de la Santé 75014 Paris;75014;2.341138;48.831042;0.976;housenumber;1;0
+mac-beni-paris-18;Mac Beni;16 Place de la Chapelle;75018;2.5;7;0;16 Place de la Chapelle 75018 Paris;75018;2.360027;48.884976;0.974;housenumber;1;0
+mac-doner-paris-06;Mac Doner;112 bis Rue de Rennes;75006;1.8;2;0;112B Rue de Rennes 75006 Paris;75006;2.327371;48.847696;0.715;housenumber;1;0
+mac-doner-paris-11;Mac Doner;49 Boulevard Voltaire;75011;3.3;4;0;49 Boulevard Voltaire 75011 Paris;75011;2.372673;48.862431;0.984;housenumber;1;0
+mac-doner-paris-16;Mac Doner;64 Rue de la Pompe;75016;1.6;7;0;64 Rue de Passy 75016 Paris;75016;2.277844;48.857998;0.576;housenumber;1;0
+mac-doner-paris-18;Mac doner;14 Avenue de Clichy;75018;3.5;5;0;14 Avenue de Clichy 75018 Paris;75018;2.327083;48.884637;0.976;housenumber;1;0
+mac-food-paris-11;Mac Food;60 Rue du Chemin Vert;75011;4.9;1;0;60 Rue du Chemin Vert 75011 Paris;75011;2.376156;48.859473;0.981;housenumber;1;0
+madrevo-paris-02;Madrevo;44 Rue Poissonière;75002;3.4;7;0;44 Rue Poissonnière 75002 Paris;75002;2.347978;48.870314;0.848;housenumber;1;0
+maison-du-gyros-paris-05-1;Maison du Gyros;26 Rue Saint-Séverin;75005;3.1;3;0;26 Rue Saint-Séverin 75005 Paris;75005;2.34508;48.852503;0.969;housenumber;1;0
+maison-du-gyros-paris-05;Maison du Gyros;28 Rue de la Huchette;75005;2.3;3;0;28 Rue de la Huchette 75005 Paris;75005;2.345035;48.853198;0.97;housenumber;1;0
+mangez-moi-paris-13;Mangez Moi;80 Rue de Patay;75013;3.3;5;0;Rue de Patay 75013 Paris;75013;2.373662;48.826178;0.795;street;0;0
+marmar-paris-17;Marmar;99 Rue des Dames;75017;;0;0;99 Rue des Dames 75017 Paris;75017;2.318337;48.883003;0.981;housenumber;1;0
+marmara-house-paris-08;Marmara House;3 Rue de Constantinople;75008;;0;0;3 Rue de Constantinople 75008 Paris;75008;2.321386;48.879576;0.969;housenumber;1;0
+marmara-kebab-paris-09;Marmara kebab;4 Rue Budapest;75009;3.9;2;0;4 Rue de Budapest 75009 Paris;75009;2.327726;48.876077;0.789;housenumber;1;0
+marmara-restaurant-paris-10;Marmara Restaurant;3 Rue des Petites Ecuries;75010;3.5;4;0;3 Rue des Petites Écuries 75010 Paris;75010;2.353961;48.872875;0.975;housenumber;1;0
+marmaris-paris-01;Marmaris;17 Rue Saint Denis;75001;3.0;5;0;17 Rue Saint-Denis 75001 Paris;75001;2.34774;48.859409;0.97;housenumber;1;0
+matisse-paris-14;Matisse;60 Avenue du Général Leclerc;75014;4.4;5;0;60 Avenue du Général Leclerc 75014 Paris;75014;2.328413;48.829942;0.981;housenumber;1;0
+maxi-grill-paris-20;Maxi Grill;42 Rue de Ménilmontant;75020;4.3;2;0;42 Rue de Ménilmontant 75020 Paris;75020;2.386914;48.867921;0.983;housenumber;1;0
+mega-kebap-paris-20;Mega Kebap;94 Rue de Belleville;75020;4.2;1;0;Rue de Belleville 75020 Paris;75020;2.391208;48.874663;0.812;street;0;0
+mehmet-paris-18;Mehmet;43 Rue Ramey;75018;;0;0;43 Rue Ramey 75018 Paris;75018;2.345991;48.889603;0.979;housenumber;1;0
+melodie-paris-09;Mélodie;22 Rue d'Amsterdam;75009;1.5;3;0;22 Rue d'Amsterdam 75009 Paris;75009;2.326994;48.876794;0.971;housenumber;1;0
+memos-resto-paris-13;Memo's Resto;52 Rue du Chevaleret;75013;4.4;6;0;52 Rue du Chevaleret 75013 Paris;75013;2.376187;48.829239;0.983;housenumber;1;0
+merina-paris-10;Merina;58 Rue du Chateau Landon;75010;4.8;1;0;58 Rue du Château Landon 75010 Paris;75010;2.364597;48.88403;0.974;housenumber;1;0
+mevlana-paris-18;Mevlana;72 Rue Marx Dormoy;75018;4.4;4;0;72 Rue Marx Dormoy 75018 Paris;75018;2.360101;48.889368;0.98;housenumber;1;0
+mezzo-mezze-paris-09;Mezzo Mezze;85 Rue Lafayette;75009;4.3;4;0;85 Rue la Fayette 75009 Paris;75009;2.348057;48.877064;0.799;housenumber;1;0
+mg-maison-de-gyros-paris-05;MG Maison de Gyros;8 Rue Xavier Privas;75005;3.0;18;0;8 Rue Xavier Privas 75005 Paris;75005;2.345563;48.852944;0.968;housenumber;1;0
+mi-va-mi-paris-04;Mi va mi;27 Rue des Ecouffes;75004;4.1;5;0;27 Rue des Écouffes 75004 Paris;75004;2.358956;48.857309;0.966;housenumber;1;0
+miami-paris-20;Miami;14 Rue de Ménilmontant;75020;;0;0;14 Rue de Ménilmontant 75020 Paris;75020;2.384438;48.867313;0.983;housenumber;1;0
+mickys-deli-paris-04;Micky's Deli;23 bis Rue des Rosiers;75004;;0;0;23B Rue des Rosiers 75004 Paris;75004;2.358724;48.857508;0.715;housenumber;1;0
+midi-express-paris-13;Midi express;225 Rue de Tolbiac;75013;3.4;2;0;225 Rue de Tolbiac 75013 Paris;75013;2.345597;48.825776;0.985;housenumber;1;0
+mimosa-paris-02;Mimosa;159 Rue Montmartre;75002;3.5;8;0;159 Rue Montmartre 75002 Paris;75002;2.342715;48.870835;0.971;housenumber;1;0
+mini-bouffe-paris-12;Mini Bouffe;46 Boulevard Diderot;75012;2.5;4;0;46 Boulevard Diderot 75012 Paris;75012;2.378612;48.84626;0.982;housenumber;1;0
+mistral-du-nord-paris-10;Mistral du nord;1 Boulevard de Denain;75010;;0;0;1 Boulevard de Denain 75010 Paris;75010;2.354031;48.879025;0.967;housenumber;1;0
+mondial-kebab-paris-17;Mondial Kebab;190 Avenue de Clichy;75017;4.7;19;0;190 Avenue de Clichy 75017 Paris;75017;2.315358;48.893522;0.983;housenumber;1;0
+montathal-mohamed-paris-14;Montathal Mohamed;57 Rue Beaunier;75014;4.8;2;0;57 Rue Beaunier 75014 Paris;75014;2.326305;48.824593;0.977;housenumber;1;0
+moulin-de-marmaris-paris-17;Moulin de Marmaris;182 Avenue de Clichy;75017;4.0;10;0;182 Avenue de Clichy 75017 Paris;75017;2.316394;48.892922;0.983;housenumber;1;0
+munich-kebab-paris-paris-10;Munich Kebab Paris;71 Rue Fbg St Denis;75010;;0;0;71 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.354203;48.872728;0.573;housenumber;1;0
+my-french-kebab-paris-19;My French Kebab;136 Rue Crimée;75019;;0;0;136 Rue de Crimée 75019 Paris;75019;2.381384;48.886747;0.806;housenumber;1;0
+naan-kebab-paris-18;Naan Kebab;71 Rue Poissonnière;75018;;0;0;71 Rue des Poissonniers 75018 Paris;75018;2.351579;48.891394;0.711;housenumber;1;0
+naan-stop-paris-12;Naan Stop;260 Rue de Charenton;75012;4.2;4;0;260 Rue de Charenton 75012 Paris;75012;2.390915;48.837419;0.985;housenumber;1;0
+nabab-kebab-paris-01;Nabab Kebab;72 Rue de Rambuteau;75001;3.9;21;0;72 Rue Rambuteau 75001 Paris;75001;2.349831;48.862135;0.792;housenumber;1;0
+nabab-kebab-paris-09;Nabab Kebab;17 Boulevard Montmartre;75009;4.1;17;0;Boulevard Montmartre 75009 Paris;75009;2.341746;48.871876;0.802;street;0;0
+nazar-paris-17;Nazar;161 Rue de Rome;75017;4.0;4;0;161 Rue de Rome 75017 Paris;75017;2.314688;48.887;0.978;housenumber;1;0
+nemrut-paris-18;Nemrut;57 Boulevard Ornano;75018;;0;0;57 Boulevard Ornano 75018 Paris;75018;2.345616;48.896158;0.98;housenumber;1;0
+new-delices-paris-16;New Delice's;116 Rue Michel Ange;75016;2.4;6;0;116 Rue Michel-Ange 75016 Paris;75016;2.257387;48.838915;0.981;housenumber;1;0
+niekebab-paris-02;Niekebab;1 Rue Vapillon;75002;;0;0;1 Rue Gaillon 75002 Paris;75002;2.333804;48.868003;0.667;housenumber;1;0
+nour-paris-13;Nour;5 Rue Françoise Dolto;75013;4.5;2;0;5 Rue Françoise Dolto 75013 Paris;75013;2.382581;48.829225;0.976;housenumber;1;0
+o-delice-paris-17;Ô-délice;48 Boulevard Gouvion Saint Cyr;75017;;0;0;48 Boulevard Gouvion-Saint-Cyr 75017 Paris;75017;2.285409;48.88133;0.979;housenumber;1;0
+o-lami-paris-15;O l'ami;30 Boulevard de Vaugirard;75015;2.8;1;0;30 Boulevard de Vaugirard 75015 Paris;75015;2.317805;48.841508;0.979;housenumber;1;0
+oasis-geode-paris-19;Oasis Géode;23 Avenue Corentin Cariou;75019;2.8;2;0;23 Avenue Corentin Cariou 75019 Paris;75019;2.384401;48.896903;0.977;housenumber;1;0
+odelice-paris-13;O'Delice;32 Rue Regnault;75013;2.5;4;0;32 Rue Regnault 75013 Paris;75013;2.376571;48.82458;0.981;housenumber;1;0
+odelice-paris-17;O'Délice;171 Avenue de Clichy;75017;4.2;4;0;171 Avenue de Clichy 75017 Paris;75017;2.316661;48.892474;0.983;housenumber;1;0
+omer-kebab-paris-03;Omer Kebab;22 Rue des Francs Bourgeois;75003;;0;0;22 Rue des Francs Bourgeois 75003 Paris;75003;2.361164;48.857551;0.968;housenumber;1;0
+omoon-paris-17;O'Moon;103 Boulevard Bessières;75017;;0;1;103 Boulevard Bessières 75017 Paris;75017;2.317315;48.895533;0.981;housenumber;1;0
+one-way-paris-20;One Way;53 Rue Saint Fargeau;75020;;0;0;53 Rue Saint-Fargeau 75020 Paris;75020;2.405074;48.871967;0.98;housenumber;1;0
+opera-food-paris-02;Opéra Food;1 Rue Daunou;75002;2.3;3;0;1 Rue Daunou 75002 Paris;75002;2.332441;48.869106;0.964;housenumber;1;0
+oprestige-paris-14;O'Prestige;73 Rue Pernety;75014;2.8;3;0;73 Rue Pernety 75014 Paris;75014;2.31665;48.834798;0.978;housenumber;1;0
+orient-durum-paris-19;Orient Dürüm;4 Rue Mathis;75019;;0;0;4 Rue Mathis 75019 Paris;75019;2.376265;48.890727;0.976;housenumber;1;0
+orient-express-2-paris-02;Orient Express 2;Rue des Petits Carreaux;75002;2.5;1;0;Rue des Petits Carreaux 75002 Paris;75002;2.347327;48.867313;0.966;street;0;0
+orient-express-paris-12;Orient express;39 Rue de Reuilly;75012;;0;0;39 Rue de Reuilly 75012 Paris;75012;2.387625;48.846609;0.981;housenumber;1;0
+oroyal-restaurant-kebab-pizza-tacos-paris-19;O’royal Restaurant /kebab Pizza Tacos;7 bis Rue Riquet;75019;;0;0;7B Rue Riquet 75019 Paris;75019;2.376112;48.888193;0.706;housenumber;1;0
+ozlem-snack-paris-10;Ozlem Snack;57 Rue Petites Ecuries;75010;3.9;4;0;57 Rue des Petites Écuries 75010 Paris;75010;2.34857;48.87392;0.795;housenumber;1;0
+pacha-kebab-paris-08;Pacha Kebab;21 Rue Amsterdam;75008;;0;0;21 Rue d'Amsterdam 75008 Paris;75008;2.326837;48.877637;0.822;housenumber;1;0
+pacha-kebab-paris-09;Pacha Kebab;19 Rue d'Amsterdam;75009;2.8;10;0;Rue d'Amsterdam 75009 Paris;75009;2.327106;48.879532;0.796;street;0;0
+pacha-kebab-paris-11;Pacha Kebab;94 Rue du Faubourg du Temple;75011;4.1;3;0;94 Rue du Faubourg du Temple 75011 Paris;75011;2.374277;48.871037;0.977;housenumber;1;0
+pam-pam-istanbul-paris-18;Pam Pam Istanbul;42 Rue Ordener;75018;;0;0;42 Rue Ordener 75018 Paris;75018;2.350094;48.89157;0.984;housenumber;1;0
+pamukkale-kebab-paris-11;Pamukkale Kebab;141 Rue de Charonne;75011;;0;0;141 Rue de Charonne 75011 Paris;75011;2.387777;48.855283;0.982;housenumber;1;0
+panini-jourdain-paris-20;Panini Jourdain;6 Rue Levert;75020;4.8;2;0;6 Rue Levert 75020 Paris;75020;2.390291;48.873468;0.977;housenumber;1;0
+papy-youda-paris-19;Papy Youda;1 bis Rue Goubet;75019;4.4;1;0;1B Rue Goubet 75019 Paris;75019;2.390052;48.884288;0.702;housenumber;1;0
+paris-fried-chicken-pfc-paris-10;Paris Fried Chicken Pfc;149 Boulevard de la Villette;75010;2.3;1;0;149 Boulevard de la Villette 75010 Paris;75010;2.367955;48.883959;0.975;housenumber;1;0
+paris-istambul-paris-14;Paris istambul;16 Rue Brézin;75014;4.0;6;0;16 Rue Brézin 75014 Paris;75014;2.328062;48.831221;0.974;housenumber;1;0
+paris-istambul-paris-19;Paris Istambul;343 Rue de Belleville;75019;;0;0;343 Rue de Belleville 75019 Paris;75019;2.405423;48.876987;0.982;housenumber;1;0
+paris-istanbul-paris-18;Paris Istanbul;47 Rue de Clignancourt;75018;4.8;1;0;47 Rue de Clignancourt 75018 Paris;75018;2.347497;48.886652;0.982;housenumber;1;0
+paris-sud-paris-13;Paris Sud;68 Avenue d'Italie;75013;3.2;5;0;68 Avenue d'Italie 75013 Paris;75013;2.356745;48.826914;0.984;housenumber;1;0
+paris-victor-paris-15;Paris Victor;17 Boulevard Victor;75015;3.8;3;0;17 Boulevard Victor 75015 Paris;75015;2.283153;48.834909;0.98;housenumber;1;0
+paristanbul-gare-de-l-39est-paris-10;"Paristanbul Gare De L&#39;est";116 Rue du Faubourg Saint-Martin;75010;;0;0;116 Rue du Faubourg Saint-Martin 75010 Paris;75010;2.358561;48.87395;0.981;housenumber;1;0
+paristanbul-paris-02;Paristanbul;37 Rue Petits Carreaux;75002;2.8;1;0;37 Rue des Petits Carreaux 75002 Paris;75002;2.347273;48.867695;0.786;housenumber;1;0
+paristanbul-paris-09;Paristanbul;16 Rue Saint-Lazare;75009;4.3;6;0;16 Rue Saint-Lazare 75009 Paris;75009;2.33786;48.876881;0.975;housenumber;1;0
+paristanbul-paris-11;Paristanbul;152 Rue du Chemin Vert;75011;2.9;1;0;152 Rue du Chemin Vert 75011 Paris;75011;2.386914;48.86269;0.981;housenumber;1;0
+pita-kabab-paris-01;Pita Kabab;72 Rue Saint-Denis;75001;4.3;2;0;72 Rue Saint-Denis 75001 Paris;75001;2.349249;48.861735;0.97;housenumber;1;0
+pitzman-paris-04;Pitzman;8 Rue Pavée;75004;5.0;1;0;8 Rue Pavée 75004 Paris;75004;2.360413;48.855916;0.966;housenumber;1;0
+pizza-house-paris-13;Pizza House;152 Boulevard Vincent Auriol;75013;;0;0;152 Boulevard Vincent Auriol 75013 Paris;75013;2.359854;48.832432;0.983;housenumber;1;0
+pizza-istambul-paris-20;Pizza Istambul;116 Rue d'Avron;75020;;0;0;116 Rue d'Avron 75020 Paris;75020;2.407382;48.852835;0.982;housenumber;1;0
+pizza-plus-paris-17;Pizza Plus;118 Avenue Clichy;75017;4.4;1;1;118 Avenue de Clichy 75017 Paris;75017;2.321452;48.89001;0.813;housenumber;1;0
+pizza-zizou-paris-14;Pizza Zizou;1 Rue Francis de Préssencé;75014;;0;0;1 Rue Francis de Pressensé 75014 Paris;75014;2.316182;48.834171;0.797;housenumber;1;0
+planet-food-paris-14-1;Planet Food;7 Rue du Départ;75014;2.3;7;0;7 Rue du Départ 75014 Paris;75014;2.32402;48.842894;0.972;housenumber;1;0
+planet-food-paris-14;Planet Food;138 Avenue Général Leclerc;75014;3.0;5;0;138 Avenue du Général Leclerc 75014 Paris;75014;2.325409;48.82366;0.828;housenumber;1;0
+planet-food-paris-15;Planet Food;108 Rue de la Convention;75015;2.5;1;0;108 Rue de la Convention 75015 Paris;75015;2.287521;48.841156;0.985;housenumber;1;0
+planet-istambul-paris-10;Planet Istambul;Rue du Faubourg du Temple;75010;3.2;1;0;Rue du Faubourg du Temple 75010 Paris;75010;2.370774;48.870012;0.975;street;0;0
+planet-istanbul-paris-11;Planet Istanbul;24 Rue du Faubourg du Temple;75011;3.2;3;0;24 Rue du Faubourg du Temple 75011 Paris;75011;2.366565;48.868465;0.977;housenumber;1;0
+planete-sandwichs-paris-14;Planete Sandwichs;14 Boulevard Brune;75014;2.9;4;0;14 Boulevard Brune 75014 Paris;75014;2.30621;48.827313;0.981;housenumber;1;0
+pyrenees-kebab-paris-19;Pyrénées Kebab;109 Rue de Belleville;75019;;0;0;109 Rue de Belleville 75019 Paris;75019;2.386891;48.874699;0.982;housenumber;1;0
+quart-diner-paris-17;Quart Diner;77 Rue Cardinet;75017;2.8;2;0;77 Rue Cardinet 75017 Paris;75017;2.309084;48.884274;0.983;housenumber;1;0
+rapido-legendre-paris-17;Rapido Legendre;58 Rue Legendre;75017;3.5;6;0;58 Rue Legendre 75017 Paris;75017;2.316174;48.885207;0.982;housenumber;1;0
+relais-vaugirard-paris-15;Relais Vaugirard;254 Rue de Vaugirard;75015;3.4;3;0;254 Rue de Vaugirard 75015 Paris;75015;2.301711;48.839831;0.986;housenumber;1;0
+repas-express-paris-17;Repas Express;17 Rue Lemercier;75017;;0;0;17 Rue Lemercier 75017 Paris;75017;2.324263;48.886044;0.98;housenumber;1;0
+repere-gourmand-paris-16;Repère Gourmand;31 Boulevard Murat;75016;4.4;23;0;31 Boulevard Murat 75016 Paris;75016;2.257597;48.844964;0.982;housenumber;1;0
+restaurant-adana-paris-19;Restaurant Adana;190 Rue de Crimée;75019;4.4;13;0;190 Rue de Crimée 75019 Paris;75019;2.376221;48.891299;0.984;housenumber;1;0
+restaurant-akdeniz-paris-19;Restaurant Akdeniz;64 Avenue de Flandre;75019;2.6;3;0;64 Avenue de Flandre 75019 Paris;75019;2.374452;48.888473;0.983;housenumber;1;0
+restaurant-alim-paris-11;Restaurant Alim;49 Rue Oberkampf;75011;3.9;4;0;49 Rue Oberkampf 75011 Paris;75011;2.372031;48.864615;0.981;housenumber;1;0
+restaurant-anatolie-paris-19;Restaurant Anatolie;52 Avenue de Flandre;75019;;0;0;52 Avenue de Flandre 75019 Paris;75019;2.37328;48.887499;0.983;housenumber;1;0
+restaurant-antalya-paris-12;Restaurant Antalya;284 Rue de Charenton;75012;2.9;4;0;284 Rue de Charenton 75012 Paris;75012;2.391906;48.836242;0.985;housenumber;1;0
+restaurant-antalya-paris-14;Restaurant Antalya;19 Rue Pernety;75014;4.5;31;0;19 Rue Pernety 75014 Paris;75014;2.319694;48.832911;0.978;housenumber;1;0
+restaurant-antalya-paris-20;Restaurant Antalya;4 Place Martin Nadaud;75020;;0;0;4 Place Martin Nadaud 75020 Paris;75020;2.394764;48.865145;0.967;housenumber;1;0
+restaurant-antioche-paris-20;Restaurant Antioche;82 Rue des Rigoles;75020;;0;0;82 Rue des Rigoles 75020 Paris;75020;2.390159;48.873728;0.98;housenumber;1;0
+restaurant-as-paris-09;Restaurant As;55 Rue du Faubourg Poissonnière;75009;;0;0;55 Rue du Faubourg Poissonnière 75009 Paris;75009;2.347945;48.874757;0.974;housenumber;1;0
+restaurant-bircan-paris-10;Restaurant Bircan;160 Rue du Faubourg Saint-Denis;75010;3.6;1;0;160 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.357054;48.878974;0.98;housenumber;1;0
+restaurant-bodrum-paris-12;Restaurant Bodrum;1 Rue Abel;75012;4.0;1;0;1 Rue Abel 75012 Paris;75012;2.37437;48.846178;0.973;housenumber;1;0
+restaurant-bodrum-paris-17;Kebab Des Batignolles - L'original;43 Rue des Batignolles;75017;3.7;103;1;43 Rue des Batignolles 75017 Paris;75017;2.31992;48.885465;0.977;housenumber;1;0
+restaurant-bosphore-paris-13;Restaurant Bosphore;168 Boulevard Vincent Auriol;75013;3.3;3;0;168 Boulevard Vincent Auriol 75013 Paris;75013;2.358085;48.831842;0.983;housenumber;1;0
+restaurant-burak-paris-11;Restaurant Burak;81 Avenue Parmentier;75011;;0;0;81 Avenue Parmentier 75011 Paris;75011;2.374635;48.864893;0.981;housenumber;1;0
+restaurant-burkay-paris-11;Restaurant Burkay;41 Rue Timbaud;75011;;0;0;41 Rue Jean-Pierre Timbaud 75011 Paris;75011;2.373039;48.866614;0.623;housenumber;1;0
+restaurant-cinar-paris-12;Restaurant Cinar;218 Rue du Faubourg Saint Antoine;75012;4.7;1;0;218 Rue du Faubourg Saint-Antoine 75012 Paris;75012;2.387156;48.849591;0.981;housenumber;1;0
+restaurant-delicious-paris-20;Restaurant Delicious;62 Rue d'Avron;75020;;0;0;62 Rue d'Avron 75020 Paris;75020;2.403634;48.852166;0.982;housenumber;1;0
+restaurant-delphe-paris-10;Restaurant Delphe;130 Rue du Faubourg Saint-Denis;75010;;0;0;130 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.356343;48.876932;0.98;housenumber;1;0
+restaurant-deluxe-paris-10;Restaurant Deluxe;50 Rue du Faubourg Saint-Denis;75010;;0;0;50 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.35397;48.871946;0.98;housenumber;1;0
+restaurant-des-princes-paris-19;Restaurant des Princes;10 Avenue de Flandre;75019;3.9;2;0;10 Avenue de Flandre 75019 Paris;75019;2.369992;48.884824;0.983;housenumber;1;0
+restaurant-dilan-paris-02;Restaurant Dilan;11 Rue Mandar;75002;3.2;1;0;11 Rue Mandar 75002 Paris;75002;2.345252;48.865693;0.962;housenumber;1;0
+restaurant-diren-paris-17;Restaurant Diren;117 Av de Clichy;75017;3.1;2;0;117 Avenue de Clichy 75017 Paris;75017;2.321249;48.889828;0.738;housenumber;1;0
+restaurant-dore-paris-12;Restaurant d'Oré;8-12 Rue des Meuniers;75012;;0;0;12 Rue des Meuniers 75012 Paris;75012;2.398641;48.833607;0.835;housenumber;1;0
+restaurant-dost-paris-17;Restaurant Dost;12 Avenue de Clichy;75017;;0;0;Avenue de Clichy 75017 Paris;75017;2.319866;48.890105;0.81;street;0;0
+restaurant-doy-paris-19;Restaurant Doy;102 Boulevard de la Villette;75019;3.8;1;0;102 Boulevard de la Villette 75019 Paris;75019;2.371858;48.876941;0.981;housenumber;1;0
+restaurant-du-parc-paris-15;Restaurant du Parc;3 Avenue de la Porte de la Plaine;75015;1.4;2;0;3 Avenue de la Porte de la Plaine 75015 Paris;75015;2.292521;48.83032;0.976;housenumber;1;0
+restaurant-du-parc-paris-19;Restaurant Du Parc;1 Rue Adolphe Mille;75019;3.5;2;0;1 Rue Adolphe Mille 75019 Paris;75019;2.389061;48.887954;0.974;housenumber;1;0
+restaurant-durum-paris-03;Anatolien;5 Rue aux Ours;75003;3.9;4;0;5 Rue aux Ours 75003 Paris;75003;2.35201;48.863002;0.965;housenumber;1;0
+restaurant-efes-paris-10;Restaurant Efes;25 Rue du Faubourg du Temple;75010;3.3;2;1;25 Rue du Faubourg du Temple 75010 Paris;75010;2.366546;48.868581;0.975;housenumber;1;0
+restaurant-efes-paris-11;Restaurant Efes;25 Rue du Faubourg du Temple;75011;3.1;1;0;Rue du Faubourg du Temple 75011 Paris;75011;2.371359;48.870004;0.823;street;0;0
+restaurant-elite-paris-14;Restaurant Elite;4 Boulevard Brune;75014;2.7;2;0;4 Boulevard Brune 75014 Paris;75014;2.304644;48.82766;0.981;housenumber;1;0
+restaurant-enginar-paris-19;Restaurant Enginar;153 Rue de Crimée;75019;3.9;1;0;153 Rue de Crimée 75019 Paris;75019;2.380055;48.887701;0.984;housenumber;1;0
+restaurant-ephese-paris-18;Restaurant Ephese;58 Rue Doudeauville;75018;;0;0;58 Rue Doudeauville 75018 Paris;75018;2.353168;48.888519;0.98;housenumber;1;0
+restaurant-evan-paris-02;Restaurant Evan;183 Rue Saint-Denis;75002;;0;0;183 Rue Saint-Denis 75002 Paris;75002;2.350594;48.865861;0.972;housenumber;1;0
+restaurant-gap-paris-05;Restaurant Gap;39 Rue Pascal;75005;4.0;6;0;Rue Pascal 75005 Paris;75005;2.349459;48.83811;0.776;street;0;0
+restaurant-gap-paris-17;Restaurant Gap;169 Avenue de Clichy;75017;3.9;1;0;169 Avenue de Clichy 75017 Paris;75017;2.316801;48.892393;0.983;housenumber;1;0
+restaurant-gap-paris-18;Restaurant GAP;Rue de Clignancourt;75018;;0;0;Rue de Clignancourt 75018 Paris;75018;2.348213;48.889362;0.982;street;0;0
+restaurant-gul-paris-11;Restaurant Gül;228 Boulevard Voltaire;75011;4.4;5;0;228 Boulevard Voltaire 75011 Paris;75011;2.388759;48.852459;0.984;housenumber;1;0
+restaurant-gulum-paris-19;Restaurant Gulum;82 Avenue de Flandre;75019;5.0;1;0;82 Avenue de Flandre 75019 Paris;75019;2.375804;48.889557;0.983;housenumber;1;0
+restaurant-hunkar-paris-20;Restaurant Hunkar;16 Rue de Ménilmontant;75020;;0;0;16 Rue de Ménilmontant 75020 Paris;75020;2.384571;48.867346;0.983;housenumber;1;0
+restaurant-istanbul-paris-10;Restaurant Istanbul;56 Boulevard de Magenta;75010;;0;0;56 Boulevard de Magenta 75010 Paris;75010;2.358858;48.873446;0.979;housenumber;1;0
+restaurant-istanbul-paris-11;Restaurant Istanbul;42 Rue de l'Orillon;75011;3.9;1;0;42 Rue de l'Orillon 75011 Paris;75011;2.378049;48.87065;0.975;housenumber;1;0
+restaurant-istanbul-paris-13;Restaurant Istanbul;46 Avenue des Gobelins;75013;;0;0;46 Avenue des Gobelins 75013 Paris;75013;2.353231;48.83436;0.978;housenumber;1;0
+restaurant-istanbul-paris-17;Restaurant Istanbul;69 Avenue Clichy;75017;;0;0;69 Avenue de Clichy 75017 Paris;75017;2.324882;48.887734;0.81;housenumber;1;0
+restaurant-istanbul-paris-18;Restaurant Istanbul;10 Rue Marx Dormoy;75018;3.2;5;0;10 Rue Marx Dormoy 75018 Paris;75018;2.359565;48.885414;0.98;housenumber;1;0
+restaurant-izmir-paris-09;Restaurant Izmir;62 Rue Rue Jean-Baptiste Pigalle;75009;3.4;4;0;62 Rue Jean-Baptiste Pigalle 75009 Paris;75009;2.336763;48.881576;0.806;housenumber;1;0
+restaurant-kalim-paris-12;Restaurant Kalim;268 Rue du Faubourg Saint-Antoine;75012;2.4;3;0;268 Rue du Faubourg Saint-Antoine 75012 Paris;75012;2.392752;48.848565;0.981;housenumber;1;0
+restaurant-kemer-paris-09;Restaurant Kemer;64 Rue Faubourg Montmartre;75009;3.4;2;0;64 Rue du Faubourg Montmartre 75009 Paris;75009;2.340042;48.876259;0.821;housenumber;1;0
+restaurant-kemer-paris-10;Restaurant Kemer;42 Rue du Faubourg Saint-Denis;75010;;0;0;42 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.353676;48.871438;0.98;housenumber;1;0
+restaurant-kiraz-paris-12;Restaurant Kiraz;24 Rue de Wattignies;75012;4.1;18;0;24 Rue de Wattignies 75012 Paris;75012;2.394384;48.83623;0.978;housenumber;1;0
+restaurant-la-paix-paris-11;Restaurant La Paix;52 Rue Godefroy Cavaignac;75011;;0;0;52 Rue Godefroy Cavaignac 75011 Paris;75011;2.380053;48.857046;0.977;housenumber;1;0
+restaurant-layal-paris-08;Restaurant Layal;98 Rue de la Boétie;75008;3.6;3;0;98 Rue La Boëtie 75008 Paris;75008;2.308816;48.872115;0.801;housenumber;1;0
+restaurant-le-y-paris-09;Restaurant le Y;24 Rue Godot de Mauroy;75009;;0;0;24 Rue Godot de Mauroy 75009 Paris;75009;2.327244;48.871592;0.971;housenumber;1;0
+restaurant-lider-paris-02;Restaurant Lider;3 Rue de Clery;75002;;0;0;3 Rue de Cléry 75002 Paris;75002;2.344248;48.867466;0.97;housenumber;1;0
+restaurant-marmara-paris-17;Restaurant Marmara;137 Avenue de Saint-Ouen;75017;4.5;2;0;137 Avenue de Saint-Ouen 75017 Paris;75017;2.328435;48.896508;0.979;housenumber;1;0
+restaurant-maxim-paris-20;Restaurant Maxim;13 Rue de Bagnolet;75020;;0;0;13 Rue de Bagnolet 75020 Paris;75020;2.395525;48.856782;0.983;housenumber;1;0
+restaurant-mediterranee-paris-05;Restaurant Méditerranée;2 Place de l'Odéon;75006;3.3;3;0;2 Place de l'Odéon 75006 Paris;75006;2.338522;48.850089;0.963;housenumber;1;0
+restaurant-mula-paris-11;Restaurant Mula;17 Boulevard de Belleville;75011;2.7;2;0;17 Boulevard de Belleville 75011 Paris;75011;2.381441;48.868095;0.975;housenumber;1;0
+restaurant-naline-paris-14;Restaurant Naline;77 bis Rue de la Tombe Issoire;75014;4.4;6;0;77B Rue de la Tombe Issoire 75014 Paris;75014;2.332588;48.82766;0.757;housenumber;1;0
+restaurant-nassim-paris-10;Restaurant Nassim;76 Rue du Faubourg Poissonnière;75010;;0;0;76 Rue du Faubourg Poissonnière 75010 Paris;75010;2.348609;48.876377;0.976;housenumber;1;0
+restaurant-newroz-paris-05;Restaurant Newroz;24 Rue Saint-Séverin;75005;3.9;1;0;24 Rue Saint-Séverin 75005 Paris;75005;2.345207;48.852463;0.969;housenumber;1;0
+restaurant-pacha-paris-05;Restaurant Pacha;4bis Rue des Ecoles;75005;3.8;7;0;4B Rue des Écoles 75005 Paris;75005;2.351957;48.847859;0.777;housenumber;1;0
+restaurant-pachamanca-paris-03;Restaurant Pachamanca;2 Impasse Berthaud;75003;;0;0;2 Impasse Berthaud 75003 Paris;75003;2.353826;48.861343;0.962;housenumber;1;0
+restaurant-paris-istanbul-paris-18;Restaurant Paris Istanbul;6 Rue Caulaincourt;75018;;0;0;6 Rue Caulaincourt 75018 Paris;75018;2.330368;48.885024;0.981;housenumber;1;0
+restaurant-paristanbul-paris-18;Restaurant Paristanbul;113 Avenue de Saint Ouen;75018;4.0;6;0;Avenue de Saint-Ouen 75018 Paris;75018;2.327461;48.892543;0.795;street;0;0
+restaurant-pera-paris-08;Restaurant Pera;15 Rue Castellane;75008;3.0;6;0;15 Rue de Castellane 75008 Paris;75008;2.324559;48.872384;0.795;housenumber;1;0
+restaurant-petit-istanbul-paris-11;Restaurant Petit Istanbul;71 Rue Léon Frot;75011;;0;0;71 Rue Léon Frot 75011 Paris;75011;2.384972;48.857126;0.979;housenumber;1;0
+restaurant-pixexpress-paris-20;Restaurant Pixexpress;86 Rue Pixerecourt;75020;1.7;2;0;86 Rue Pixérécourt 75020 Paris;75020;2.3956;48.874929;0.98;housenumber;1;0
+restaurant-rayan-paris-12;Restaurant Rayan;11 Rue Chaligny;75012;;0;0;11 Rue Chaligny 75012 Paris;75012;2.383407;48.845887;0.976;housenumber;1;0
+restaurant-redo-paris-18;Restaurant Redo;48 Avenue de Saint Ouen;75018;;0;0;48 Avenue de Saint-Ouen 75018 Paris;75018;2.326753;48.890453;0.979;housenumber;1;0
+restaurant-rime-paris-18;Restaurant Rime;50 Rue Marx Dormoy;75018;3.3;3;0;50 Rue Marx Dormoy 75018 Paris;75018;2.360017;48.887742;0.98;housenumber;1;0
+restaurant-ronay-paris-11;Restaurant Ronay;115 Rue du Chemin Vert;75011;;0;0;115 Rue du Chemin Vert 75011 Paris;75011;2.382336;48.861566;0.981;housenumber;1;0
+restaurant-roni-paris-20;Restaurant Roni;110 Boulevard Davout;75020;;0;0;110 Boulevard Davout 75020 Paris;75020;2.410036;48.858501;0.984;housenumber;1;0
+restaurant-rosa-paris-12;Restaurant Rosa;10 Place du Colonel Bourgoin;75012;2.4;1;0;10 Place du Colonel Bourgoin 75012 Paris;75012;2.383474;48.844585;0.969;housenumber;1;0
+restaurant-rosa-paris-14;Restaurant Rosa;58 Avenue du Général Leclerc;75014;0.8;1;0;58 Avenue du Général Leclerc 75014 Paris;75014;2.328509;48.830053;0.981;housenumber;1;0
+restaurant-royal-kebab-paris-20;Restaurant Royal Kebab;144 Rue d'Avron;75020;;0;0;144 Rue d'Avron 75020 Paris;75020;2.409776;48.853263;0.982;housenumber;1;0
+restaurant-sancak-paris-10;Restaurant Sancak;39 Rue du Faubourg Saint-Denis;75010;3.0;4;0;39 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.353316;48.871233;0.98;housenumber;1;0
+restaurant-sancak-paris-18;Restaurant Sancak;93 Rue Ordener;75018;;0;0;93 Rue Ordener 75018 Paris;75018;2.347188;48.891901;0.984;housenumber;1;0
+restaurant-saray-paris-11;Restaurant Saray;112 Rue du Chemin Vert;75011;;0;0;112 Rue du Chemin Vert 75011 Paris;75011;2.383143;48.861689;0.981;housenumber;1;0
+restaurant-sec-paris-18;Restaurant Seç;42 Rue des Cloys;75018;;0;0;42 Rue des Cloÿs 75018 Paris;75018;2.337673;48.893214;0.978;housenumber;1;0
+restaurant-sibel-paris-14;Restaurant Sibel;61 Rue Raymond Losserand;75014;3.4;11;0;61 Rue Raymond Losserand 75014 Paris;75014;2.319212;48.834447;0.983;housenumber;1;0
+restaurant-taksim-paris-18;Restaurant Taksim;1 Rue Forest;75018;;0;0;1 Rue Forest 75018 Paris;75018;2.329341;48.884872;0.972;housenumber;1;0
+restaurant-titanic-paris-14;Restaurant Titanic;111 Rue Raymond Losserand;75014;2.6;2;0;111 Rue Raymond Losserand 75014 Paris;75014;2.316096;48.832795;0.983;housenumber;1;0
+restaurant-titanic-paris-18;Restaurant Titanic;42 Rue Marx Dormoy;75018;;0;0;42 Rue Marx Dormoy 75018 Paris;75018;2.359984;48.887209;0.98;housenumber;1;0
+restaurant-tuna-paris-10;Restaurant Tuna;171 Boulevard de la Villette;75010;;0;0;171 Boulevard de la Villette 75010 Paris;75010;2.365019;48.884146;0.975;housenumber;1;0
+restaurant-zam-zam-paris-01;Restaurant Zam Zam;70 Rue Rambuteau;75001;2.7;3;0;Rue Rambuteau 75001 Paris;75001;2.34783;48.862518;0.783;street;0;0
+restauration-delices-paris-10;Restauration Delices;10 Rue du Faubourg Saint-Denis;75010;3.6;4;0;10 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.353021;48.870209;0.98;housenumber;1;0
+restauration-rapide-paris-20;Restauration Rapide;190 Rue de Belleville;75020;5.0;3;0;190 Rue de Belleville 75020 Paris;75020;2.393842;48.875241;0.982;housenumber;1;0
+resto-delice-paris-13;Resto Delice;Place de l'Abbé Georges Hénocque;75013;4.8;1;0;Place de l'Abbé Georges Hénocque 75013 Paris;75013;2.353433;48.823871;0.971;street;0;0
+resto-en-cas-paris-09;Resto En Cas;62 Boulevard de Clichy;75009;;0;0;Boulevard de Clichy 75009 Paris;75009;2.334233;48.883027;0.806;street;0;0
+resto-lespoir-paris-15;Resto L'Espoir;41 Rue des Entrepreneurs;75015;3.3;7;0;41 Rue des Entrepreneurs 75015 Paris;75015;2.286869;48.846179;0.981;housenumber;1;0
+rihab-paris-19;Rihab;50 Boulevard Serurier;75019;;0;0;50 Boulevard Sérurier 75019 Paris;75019;2.399991;48.879566;0.982;housenumber;1;0
+rococo-paris-10;Rococo;4 Rue du Faubourg Saint Martin;75010;;0;0;4 Rue du Faubourg Saint-Martin 75010 Paris;75010;2.355902;48.869345;0.981;housenumber;1;0
+royal-carthage-paris-19;Royal Carthage;118 Avenue de Flandre;75019;;0;0;118 Avenue de Flandre 75019 Paris;75019;2.379123;48.892171;0.983;housenumber;1;0
+royal-delices-paris-14;Royal Délices;3 Rue du Faubourg Saint-Jacques;75014;2.0;1;0;3 Rue du Faubourg Saint-Jacques 75014 Paris;75014;2.339586;48.838547;0.975;housenumber;1;0
+royal-express-paris-05;Royal Express;21 Rue Berthollet;75005;2.1;3;0;21 Rue Berthollet 75005 Paris;75005;2.345793;48.83866;0.97;housenumber;1;0
+royal-paris-14;Royal;30 Rue du Faubourg Saint Jacques;75014;2.7;6;0;30 Rue du Faubourg Saint-Jacques 75014 Paris;75014;2.338343;48.836983;0.975;housenumber;1;0
+sabrina-paris-20;Sabrina;1 Rue Pierre Bayle;75020;;0;0;1 Rue Pierre Bayle 75020 Paris;75020;2.390183;48.85857;0.971;housenumber;1;0
+saint-amat-paris-18;Saint Amat;56 Boulevard de Clichy;75018;;0;0;56 Boulevard de Clichy 75018 Paris;75018;2.334973;48.883307;0.979;housenumber;1;0
+sandwich-doner-paris-14;Sandwich Doner;6 Rue Odessa;75014;3.2;2;0;6 Rue d'Odessa 75014 Paris;75014;2.324326;48.842756;0.816;housenumber;1;0
+sandwich-pizza-paris-14;Sandwich Pizza;117 Avenue du Général Leclerc;75014;3.4;2;0;117 Avenue du Général Leclerc 75014 Paris;75014;2.326041;48.824342;0.981;housenumber;1;0
+sandwicherie-du-parc-paris-13;Sandwicherie du Parc;Rue de l'Amiral Mouchez;75013;4.1;2;0;Rue de l'Amiral Mouchez 75013 Paris;75013;2.342575;48.822737;0.977;street;0;0
+sandwicherie-grec-paris-15;Sandwicherie Grec;67 Rue Brancion;75015;4.0;7;0;67 Rue Brancion 75015 Paris;75015;2.303361;48.832442;0.982;housenumber;1;0
+sandwicherie-grec-paris-19;Sandwicherie Grec;Place des Fêtes;75019;;0;0;Place des Fêtes 75019 Paris;75019;2.393049;48.877435;0.969;street;0;0
+sandwicherie-rapide-alesia-paris-14;Sandwicherie rapide Alésia;155 Rue d'Alésia;75014;;0;0;155 Rue d'Alésia 75014 Paris;75014;2.319441;48.830343;0.983;housenumber;1;0
+sanli-urfa-paris-20;Sanli Urfa;7 Boulevard Davout;75020;2.1;2;0;7 Boulevard Davout 75020 Paris;75020;2.410966;48.84796;0.984;housenumber;1;0
+saray-paris-10;Saray;75 Rue du Faubourg Saint Denis;75010;4.7;1;0;75 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.354336;48.872943;0.98;housenumber;1;0
+saray-paris-11;Restaurant Cizbiz;3 Avenue Philippe Auguste;75011;3.2;2;0;3 Avenue Philippe-Auguste 75011 Paris;75011;2.394915;48.849616;0.98;housenumber;1;0
+savour-paris-15;Savour;46 Rue Dutot;75015;4.5;2;0;46 Rue Dutot 75015 Paris;75015;2.309327;48.839363;0.979;housenumber;1;0
+saz-paris-02;Saz;24 Rue du Quatre Septembre;75002;;0;0;24 Rue du Quatre Septembre 75002 Paris;75002;2.335153;48.869947;0.966;housenumber;1;0
+scarfood-paris-09;Scarfood;28 Rue Pierre Fontaine;75009;3.5;6;0;28 Rue Pierre Fontaine 75009 Paris;75009;2.3337;48.882316;0.972;housenumber;1;0
+semra-paris-18;Semra;27 Rue de Clignancourt;75018;1.0;2;0;27 Rue de Clignancourt 75018 Paris;75018;2.347255;48.885504;0.982;housenumber;1;0
+shawarma-lovers-paris-04;Shawarma Lovers;79 Rue Saint-Martin;75004;;0;0;79 Rue Saint-Martin 75004 Paris;75004;2.350488;48.859534;0.971;housenumber;1;0
+sidi-boussaid-paris-10;Sidi Boussaïd;38 Rue du Faubourg Saint-Denis;75010;;0;0;38 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.353576;48.871255;0.98;housenumber;1;0
+snack-beyrouth-paris-15;Snack Beyrouth;59 Rue de Vouillé;75015;4.2;1;0;59 Rue de Vouillé 75015 Paris;75015;2.309635;48.833549;0.98;housenumber;1;0
+snack-bonne-bouffe-paris-10;Snack Bonne Bouffe;7 Rue de Chabrol;75010;;0;0;7 Rue de Chabrol 75010 Paris;75010;2.355302;48.876501;0.975;housenumber;1;0
+snack-kiziroglu-ali-baba-paris-12;Snack Kiziroglu Ali Baba;235 Rue de Bercy;75012;;0;0;235 Rue de Bercy 75012 Paris;75012;2.369199;48.846889;0.983;housenumber;1;0
+snack-la-goulette-paris-04;Snack La Goulette;Rue de la Verrerie;75004;2.8;6;0;Rue de la Verrerie 75004 Paris;75004;2.353061;48.857935;0.97;street;0;0
+snack-libanais-elysees-chtoura-paris-08;Snack Libanais Elysees Chtoura;66 Avenue des Champs Elysées;75008;4.1;3;0;66 Avenue des Champs Élysées 75008 Paris;75008;2.305367;48.870856;0.973;housenumber;1;0
+snack-time-paris-18;Snack Time;96 Boulevard de Rochechouart;75018;;0;0;96 Boulevard Marguerite de Rochechouart 75018 Paris;75018;2.342041;48.88267;0.707;housenumber;1;0
+snack-ugarite-paris-19;Snack Ugarite;57 Rue de Belleville;75019;3.8;2;0;57 Rue de Belleville 75019 Paris;75019;2.381703;48.873307;0.982;housenumber;1;0
+so-fresh-paris-02;So Fresh;27 Rue Saint Marc;75002;;0;0;27 Rue Saint-Marc 75002 Paris;75002;2.339546;48.870472;0.966;housenumber;1;0
+soleil-d-39or-paris-17;"Soleil D&#39;or";"18 Rue Jouffroy D&#39;abbans";75017;;0;0;18 Rue Jouffroy d'Abbans 75017 Paris;75017;2.311033;48.886544;0.825;housenumber;1;0
+soleil-danatolie-paris-20;Soleil d'Anatolie;5 Rue Etienne Dollet;75020;1.3;1;0;5 Rue Étienne Dolet 75020 Paris;75020;2.383526;48.867681;0.859;housenumber;1;0
+st-eustache-chawarma-paris-02;St Eustache Chawarma;20 Rue de Montmartre;75002;;0;0;Rue Montmartre 75002 Paris;75002;2.343801;48.867891;0.721;street;0;0
+station-jaures-paris-19;Station Jaurès;74 Boulevard Jean Jaurès;75019;;0;0;74 Avenue Jean Jaurès 75019 Paris;75019;2.377714;48.88459;0.562;housenumber;1;0
+stella-pizza-paris-15;Stella Pizza;90 Rue des Entrepreneurs;75015;2.8;2;0;90 Rue des Entrepreneurs 75015 Paris;75015;2.291753;48.8441;0.981;housenumber;1;0
+streaters-paris-20;Streaters;39 Rue des Pyrénées;75020;4.7;269;0;39 Rue des Pyrénées 75020 Paris;75020;2.406234;48.850668;0.986;housenumber;1;0
+sud-food-paris-13;Sud Food;69 Avenue des Gobelins;75013;3.4;4;0;69 Avenue des Gobelins 75013 Paris;75013;2.354341;48.833665;0.978;housenumber;1;0
+suite-au-kebab-paris-03;Suite Au Kebab;7 Rue des Arquebusiers;75003;;0;0;7 Rue des Arquebusiers 75003 Paris;75003;2.366751;48.859175;0.964;housenumber;1;0
+sultan-paris-01;Sultan;13 Rue Saint Denis;75001;;0;0;13 Rue Saint-Denis 75001 Paris;75001;2.347677;48.859318;0.97;housenumber;1;0
+sultan-paris-11;Sultan;36 Rue du Faubourg du Temple;75011;3.9;1;0;36 Rue du Faubourg du Temple 75011 Paris;75011;2.368382;48.86902;0.977;housenumber;1;0
+sun-fast-food-paris-10;Sun Fast Food;148 Rue de la Fayette;75010;;0;0;148 Rue la Fayette 75010 Paris;75010;2.355493;48.878802;0.811;housenumber;1;0
+surpriz-paris-11;Sürpriz;110 Rue Oberkampf;75011;;0;0;110 Rue Oberkampf 75011 Paris;75011;2.37899;48.865961;0.981;housenumber;1;0
+taksim-paris-19;Taksim;170 Avenue Jean Jaures;75019;5.0;3;0;170 Avenue Jean Jaurès 75019 Paris;75019;2.388806;48.887494;0.984;housenumber;1;0
+tayba-paris-20;Tayba;145 bis Rue de Ménilmontant;75020;;0;0;145B Rue de Ménilmontant 75020 Paris;75020;2.397004;48.870263;0.749;housenumber;1;0
+time-food-paris-17;Time Food;85 Rue des Martyrs;75017;;0;0;85 Rue des Moines 75017 Paris;75017;2.321878;48.89172;0.625;housenumber;1;0
+toqueville-paris-16;Toqueville;128 Avenue de Malakoff;75016;0.5;1;0;128 Avenue de Malakoff 75116 Paris;75116;2.284369;48.874164;0.792;housenumber;1;0
+tour-food-paris-07;Tour Food;24 Avenue de Tourville;75007;2.1;5;0;24 Avenue de Tourville 75007 Paris;75007;2.306961;48.854259;0.969;housenumber;1;0
+tout-delice-paris-18;Tout Delice;31 Boulevard Barbes;75018;;0;0;31 Boulevard Barbès 75018 Paris;75018;2.349339;48.886886;0.98;housenumber;1;0
+traiteur-grec-paris-15;Traiteur Grec;93 Rue Lecourbe;75015;3.3;1;0;93 Rue Lecourbe 75015 Paris;75015;2.303966;48.842882;0.987;housenumber;1;0
+tubigo-sandwich-paris-02;Tubigo Sandwich;27 Rue de Turbigo;75002;3.2;2;0;27 Rue de Turbigo 75002 Paris;75002;2.350634;48.864329;0.962;housenumber;1;0
+turkish-grill-chicken-paris-20;Turkish Grill & Chicken;11 Rue de Bagnolet;75020;;0;0;11 Rue de Bagnolet 75020 Paris;75020;2.395372;48.85677;0.983;housenumber;1;0
+turkish-snack-paris-11;Turkish snack;26 Rue du Faubourg du Temple;75011;4.5;1;0;26 Rue du Faubourg du Temple 75011 Paris;75011;2.366703;48.868508;0.977;housenumber;1;0
+tuz-golu-paris-20;Tuz Gölü;83 Rue Pixérécourt;75020;;0;0;83 Rue Pixérécourt 75020 Paris;75020;2.395545;48.874803;0.98;housenumber;1;0
+urfa-durum-paris-10;Urfa Durum;58 Rue du Faubourg Saint-Denis;75010;3.9;8;0;58 Rue du Faubourg Saint-Denis 75010 Paris;75010;2.354264;48.872402;0.98;housenumber;1;0
+urfa-kebab-paris-13;Urfa kebab;31 Boulevard Auguste Blanqui;75013;3.1;5;0;31 Boulevard Auguste Blanqui 75013 Paris;75013;2.35194;48.82992;0.982;housenumber;1;0
+urfa-kebab-paris-18;Urfa Kebab;11 Boulevard Ornano;75018;4.5;2;0;11 Boulevard Ornano 75018 Paris;75018;2.348676;48.892504;0.98;housenumber;1;0
+vitamin-paris-20;Vitamin;8 Rue d'Avron;75020;4.0;7;0;8 Rue d'Avron 75020 Paris;75020;2.399455;48.851427;0.982;housenumber;1;0
+welcome-to-istanbul-paris-05;Welcome to istanbul;4 Rue du Petit Pont;75005;4.0;3;0;4 Rue du Petit Pont 75005 Paris;75005;2.34638;48.85258;0.966;housenumber;1;0
+zamane-paris-05;Zamane;118 Rue Mouffetard;75005;;0;0;118 Rue Mouffetard 75005 Paris;75005;2.349701;48.840315;0.976;housenumber;1;0
+zarma-paris-09;Zarma;64 Rue Jean-Baptiste Pigalle;75009;;0;0;64 Rue Jean-Baptiste Pigalle 75009 Paris;75009;2.336922;48.881691;0.973;housenumber;1;0
+zelal-paris-17;Zelal;152 Avenue de Clichy;75017;4.4;46;0;152 Avenue de Clichy 75017 Paris;75017;2.319408;48.891188;0.983;housenumber;1;0

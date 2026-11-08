@@ -1,0 +1,7 @@
+Jeu de donnees   : Gares de voyageurs (gares-de-voyageurs)
+Producteur       : Gares & Connexions
+Licence          : Open Data Commons Open Database License (ODbL)
+Mis a jour le    : 2026-11-07T15:46:18+00:00
+URL              : https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/gares-de-voyageurs/exports/csv?delimiter=%3B
+Telecharge le    : 2026-11-08 12:47 UTC
+Nombre de gares  : 2792

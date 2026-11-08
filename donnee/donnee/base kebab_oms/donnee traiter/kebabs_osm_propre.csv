@@ -1,0 +1,339 @@
+﻿id_osm;nom;sans_nom;cuisine;type_lieu;numero;rue;cp;lon;lat;date_verif_osm;siret;doublon_possible
+node428158410;Enzo Dürüm;0;kebab;fast_food;;;;2.3786911;48.8462522;;;0
+node493729412;Le Bosphore;0;kebab;fast_food;;;;2.4009838;48.8518812;;;0
+node508588082;Sefa Antalya;0;kebab;fast_food;;;;2.3823365;48.8466733;;80344165800017;0
+node508588136;Deniz;0;kebab;fast_food;81;Rue Crozatier;75012;2.3787235;48.8502892;2026-05-02;;0
+node534901245;Ayasofya;0;kebab;fast_food;;;;2.3736501;48.8471159;2026-06-19;88092413900012;0
+node534911688;Bodrum;0;kebab;fast_food;;;;2.3743734;48.8462192;;80200176800018;0
+node535800369;La Cappadoce;0;kebab;fast_food;;;;2.3715454;48.8471577;2024-11-18;;0
+node535936810;Lyonen;0;kebab;fast_food;;;;2.3701195;48.8456137;2026-11-01;93190832100017;0
+node629382818;Le Royal Palace;0;kebab;fast_food;;;;2.2970328;48.8374265;2026-07-09;;0
+node667304739;AZ Döner;0;kebab;fast_food;228;Boulevard Voltaire;;2.3887428;48.8524348;;;0
+node691721089;La Boule Maître Kebabier;0;kebab;fast_food;118;Rue Saint-Denis;75002;2.3502995;48.8644934;2026-08-31;98411620200016;0
+node702538455;Turbigo Sandwich;0;kebab;fast_food;18;Rue de Turbigo;75002;2.3503389;48.8640358;2025-08-13;;0
+node731136329;Golden Food;0;kebab;fast_food;;;;2.3705923;48.8786152;2026-09-01;48286955900013;0
+node735462818;Les 4 frères Bédri;0;kebab;fast_food;38;Rue Louis Blanc;75010;2.3646666;48.8815139;2026-03-27;42872346400015;0
+node819176199;Pita Kebab;0;kebab;fast_food;;;;2.3270121;48.8766444;2025-06-07;;0
+node863509181;Istanbul Gourmand;0;kebab;fast_food;;;;2.3927038;48.888498;;;0
+node931570181;Grill Instanbul;0;burger / kebab / pizza;fast_food;;;;2.3429927;48.8197894;;;0
+node992951501;Grillades Istanbul;0;kebab;fast_food;106;Boulevard Jourdan;75014;2.3263561;48.823257;2026-03-11;;0
+node1023168193;Pacha Kebab;0;kebab;fast_food;;;;2.3742702;48.8710156;;;0
+node1035711050;La Coupole;0;kebab / burger / tacos / pizza / sandwich;restaurant;;;;2.3612559;48.8860205;2026-09-04;;0
+node1197653504;Chez Sevin;0;kebab;fast_food;;;;2.3809808;48.8465108;2026-01-02;94384444900018;0
+node1272453653;Urfa Durum;0;kebab / mediterranean / kurde;restaurant;10;Rue du Faubourg Saint-Denis;75010;2.35304;48.870202;2026-06-30;49908513200029;0
+node1297119480;Lunch Express;0;kebab;fast_food;;;;2.3255616;48.8244109;;;0
+node1389822677;Issot;0;kebab;fast_food;;;;2.3159398;48.8284106;;;0
+node1447944150;Mac Doner;0;kebab;fast_food;;;;2.2762743;48.8625589;2025-08-12;;0
+node1468378337;Le Nilu's;0;kebab;fast_food;192;Rue du Faubourg Saint-Antoine;75011;2.3837411;48.8500824;;41244119800014;0
+node1483017739;Paristanbul;0;kebab;fast_food;;;;2.3380397;48.8769081;2026-10-03;;0
+node1488772101;Orient Express;0;middle_eastern / kebab;fast_food;158;Rue La Fayette;75010;2.3573016;48.8792586;2024-02-12;34264738500018;0
+node1528618340;Berliner;0;kebab;fast_food;;;;2.3540887;48.879891;;;0
+node1579679658;Les Délices d'Orléans;0;kebab;fast_food;;;;2.3234614;48.8234685;;;0
+node1619521181;Orient Dürüm;0;sandwich / kebab;fast_food;4;Rue Mathis;75019;2.37624;48.8907391;2026-01-27;90029033900010;0
+node1670553088;Fétapita;0;kebab;restaurant;86;Rue Didot;75014;2.3161215;48.8285316;;;0
+node1676994736;Papillon;0;kebab / turkish;fast_food;;;;2.3491214;48.8446965;;;0
+node1684818334;Friends Burger;0;burger / kebab / pizza;fast_food;;;;2.3393918;48.8442174;;;0
+node1696042961;Le Cèdre;0;kebab / lebanese;restaurant;;;;2.3491164;48.8447332;2026-03-22;;0
+node1802179924;Munich Kebab;0;kebab;fast_food;71;Rue du Faubourg Saint-Denis;75010;2.3542137;48.8727754;2026-10-27;81385386800020;0
+node1822082637;Wokantine;0;asian / kebab;fast_food;3;Boulevard de Bonne Nouvelle;;2.3521021;48.869624;2026-09-18;;0
+node1824509151;Döner;0;kebab / turkish;fast_food;72;Rue de Provence;;2.332237;48.8743316;2026-08-24;;0
+node1827138906;Restaurant Kemer;0;kebab;fast_food;;;;2.3396912;48.8763841;;;0
+node1829425276;Cap de Bercy;0;kebab / sandwich;restaurant;;;;2.3806431;48.8400881;2026-11-01;49910307500010;0
+node1910433734;Snap Food;0;kebab;fast_food;;;;2.3610753;48.8328561;2024-09-02;;0
+node1930542197;Délice Gourmand Sandwich;0;kebab / crepe / coffee;fast_food;;;;2.3458479;48.8505641;;;0
+node1986773305;Restaurant Kiraz;0;kebab;fast_food;;;;2.3943307;48.8362353;2025-10-28;91441579900016;0
+node1988322093;Soleil d’Istambul;0;kebab;fast_food;;;;2.3829258;48.8666223;2023-06-01;;0
+node2001258717;Pacha Kebab;0;kebab;fast_food;21;Rue d'Amsterdam;75008;2.3267921;48.8776378;2025-06-07;;0
+node2145074450;Aux Délices de Reuilly;0;kebab;fast_food;89;Rue de Reuilly;75012;2.3900227;48.8445761;2026-06-30;98439058300016;0
+node2145835690;Burger Shop;0;sandwich / kebab / burger;fast_food;;;;2.3888818;48.8455223;;;0
+node2177701425;Le Charlety;0;burger / pizza / kebab / sandwich;fast_food;;;;2.3499518;48.8205256;;;0
+node2193385665;DownTown;0;kebab / pizza / sandwich / turkish;fast_food;225;Rue de Tolbiac;75013;2.3455104;48.8257731;;;0
+node2194658853;Kebab Alésia;0;kebab;fast_food;;;;2.3326075;48.827652;2026-08-27;;0
+node2199500561;Kusadasi;0;kebab;fast_food;;;;2.3542973;48.8463247;;;0
+node2206746897;La Camilina;0;kebab;fast_food;;;;2.4047249;48.8721515;;;0
+node2207100500;Sandwicherie du Parc;0;kebab;fast_food;;;;2.3415131;48.8256029;2026-09-15;;0
+node2256110879;Le Pacha Grill;0;kebab;fast_food;;;;2.4104905;48.8467079;;;0
+node2258795707;Snack du Parc;0;kebab;fast_food;3;Avenue de la Porte de la Plaine;75015;2.292538;48.8305373;;;0
+node2258859715;KB Grill;0;kebab;fast_food;163;Boulevard Lefebvre;75015;2.3007345;48.829006;;;0
+node2267552775;Expo Food;0;kebab;;374;Rue de Vaugirard;75015;2.2895175;48.833603;2024-01-21;;0
+node2267552778;Baran;0;kebab;fast_food;399;Rue de Vaugirard;75015;2.2893469;48.8332039;;;0
+node2273154245;Street Point;0;burger / chicken / kebab / sandwich;restaurant;57;Rue Beaunier;75014;2.3263627;48.8245871;;;0
+node2301459166;Paris Sud;0;kebab;fast_food;;;;2.3573476;48.8269835;2025-07-27;;0
+node2301505887;King Food;0;kebab;fast_food;;;;2.3633896;48.8269435;2023-10-01;50747215700019;0
+node2378416373;Istanbul grill;0;kebab;fast_food;10;Rue de Tolbiac;75013;2.375227;48.829878;;;0
+node2445522886;Maison de Gyros;0;kebab;restaurant;;Rue de la Harpe;;2.3446766;48.8522996;2023-12-07;;0
+node2454244715;Au Régal;0;kebab;fast_food;;;;2.335793;48.832515;2026-08-23;;0
+node2575207491;Paris Antalya;0;kebab;restaurant;;;;2.3451902;48.8524803;;;0
+node2575207516;Maison de Gyros;0;kebab;restaurant;;Rue Xavier Privas;;2.345102;48.8525232;2023-04-29;;1
+node2610676657;Bosphore grill;0;kebab;fast_food;;;;2.3495784;48.8490017;;92486469700017;0
+node2650968883;Nawab;0;kebab;fast_food;;;;2.3603013;48.8384271;;;0
+node2670774956;Planet Food;0;kebab;fast_food;;;;2.3253938;48.8236699;;;0
+node2689705043;Le Bellan;0;kebab;fast_food;10;Rue Léopold-Bellan;;2.3465227;48.8665236;2026-05-25;90942484800010;0
+node2705375934;Lüks;0;kebab / sandwich;fast_food;6;Rue du Père Guérin;75013;2.3544604;48.8304902;;92886743100019;0
+node2730494399;Berliner;0;kebab;fast_food;3;Avenue du Général Leclerc;75014;2.3318599;48.8332646;;;0
+node2790325122;Mastro’s;0;kebab;fast_food;;;;2.3896666;48.8384106;;;0
+node2826101901;Mélodie;0;kebab;restaurant;;;;2.327014;48.876818;2025-06-07;;0
+node2826108701;Éphèse;0;kebab;fast_food;;;;2.327136;48.877034;2025-06-07;;0
+node2838978001;Restaurant Istanbul;0;kebab / turkish;fast_food;;;;2.3544188;48.8458615;2026-07-24;;0
+node2853832966;Maître Kebabier;0;kebab;fast_food;104;Rue Saint-Lazare;75009;2.327251;48.8757429;2026-07-03;;0
+node2874225505;Brez;0;kebab;fast_food;48;Boulevard Gouvion-Saint-Cyr;75017;2.28527;48.88115;2026-09-29;;0
+node2876169595;Restaurant Lara;0;kebab / turkish;restaurant;88;Boulevard Diderot;75012;2.3840282;48.8468502;;;0
+node2876183632;Grill House;0;kebab;fast_food;;;;2.3827301;48.8467182;;92192427000025;0
+node2882557432;Restaurant Saray;0;kebab;fast_food;;;;2.3739223;48.8751589;2024-08-10;98092458300019;0
+node2888196841;Restaurant Bolivar;0;kebab;restaurant;;;;2.3738003;48.8806706;2024-08-19;;0
+node2889949605;Dôni;0;kebab;fast_food;;;;2.3718119;48.881989;2025-10-27;89991780100016;0
+node2915124017;Cigli Kebab;0;kebab;restaurant;;;;2.383096;48.8735716;;;0
+node2917495126;Baba Bey;0;kebab / tunisian;fast_food;;;;2.3227126;48.8445064;;;0
+node2917992933;L'atelier du burger;0;kebab;fast_food;;;;2.3739722;48.881984;2026-09-14;87996435100016;0
+node2951568406;Les délices d'amour;0;kebab;fast_food;;;;2.3710887;48.8832913;2025-05-14;83265035200012;0
+node2957804827;Les Délices d'Antalya;0;kebab;fast_food;;;;2.3705641;48.8818738;2023-05-17;;0
+node2957834435;Chicken King;0;kebab;fast_food;;;;2.3718926;48.8769451;;;0
+node2963154580;Grill Mesopotamia;0;kebab;fast_food;;;;2.386917;48.8747184;;83040812600019;0
+node2965964975;Mimosa;0;kebab;fast_food;;;;2.3426831;48.8708013;2026-05-29;32898882900011;0
+node2973661238;Star Kebab;0;kebab;fast_food;;;;2.3980738;48.8755651;;98302122100012;0
+node3023086887;Marmaris;0;kebab;fast_food;190;Rue de Belleville;;2.3938156;48.8752284;;;0
+node3073078056;Les Deux Frères;0;kebab;fast_food;49;Boulevard Voltaire;;2.3726601;48.8624715;2024-01-28;50794868500015;0
+node3116695150;Ôzgül;0;kebab;fast_food;117;Rue de la Roquette;;2.3816625;48.8581355;2026-07-09;;0
+node3147464299;Restaurant Excellent;0;kebab;fast_food;;;;2.3750237;48.8612571;2026-10-14;;0
+node3181192662;Grill Adana;0;kebab;fast_food;83;Rue de la Roquette;75011;2.3781718;48.8569959;2026-07-30;;0
+node3181206024;La Cappadoce;0;kebab;fast_food;;;;2.3774238;48.8565055;;;0
+node3201576010;ladid;0;kebab;fast_food;;;;2.3718073;48.8617572;2021-12-01;;0
+node3214509214;Delena;0;kebab;fast_food;56;Boulevard de Magenta;75010;2.3588818;48.8734549;2025-10-18;;0
+node3249379678;Zelal Kebab;0;kebab / sandwich / turkish;fast_food;110;Rue du Chemin Vert;75011;2.3829249;48.8615993;;;0
+node3255852829;Grill Serina;0;burger / kebab;restaurant;2;Rue David d'Angers;;2.3882101;48.8829623;;;0
+node3308073462;Pasteur Express;0;kebab;fast_food;;;;2.3123537;48.8426287;2025-10-10;;0
+node3319974680;Juba Kebab;0;kebab;fast_food;;;;2.3185442;48.8445586;2026-01-31;;0
+node3358721702;Reina Dürüm;0;kebab;fast_food;;;;2.3845429;48.867325;2025-04-22;;0
+node3361545332;Orient Express;0;kebab;fast_food;29;Rue du Faubourg du Temple;75010;2.3678193;48.8689911;2026-09-19;47823057600017;0
+node3361545336;Turkish Snack;0;kebab;fast_food;;;;2.3667377;48.8685016;2026-07-12;;0
+node3361545337;Planet Istanbul;0;kebab;fast_food;;;;2.3665974;48.86847;2026-07-12;;0
+node3361819612;Couronne Food;0;kebab;fast_food;99;Rue Jean-Pierre Timbaud;75011;2.3800769;48.8688144;2025-08-09;;0
+node3366437092;Kifolie;0;kebab;fast_food;;;;2.3784717;48.8710472;;;0
+node3398657934;Maji;0;kebab;fast_food;5;Rue Françoise Dolto;75013;2.3824781;48.8291738;;99203637600018;0
+node3407045478;Hak Yolu;0;kebab;fast_food;13;Boulevard Saint-Martin;;2.3605887;48.8680341;2026-07-24;;0
+node3407049227;Sürpriz Berliner Kebab;0;kebab;fast_food;28;Boulevard Saint-Denis;;2.3530342;48.869876;2026-03-16;;0
+node3408837600;O'nan Kebab;0;kebab;fast_food;;;;2.325782;48.886412;;;0
+node3414484830;Döni Berliner;0;kebab;restaurant;14;Avenue de Clichy;75018;2.327092;48.8846255;;;0
+node3421390875;Samy's Barbecue;0;kebab / pancake;fast_food;;;;2.3420679;48.8826829;2024-05-12;;0
+node3429929585;Saz;0;kebab;fast_food;;;;2.33494;48.8700082;2025-08-08;;0
+node3519439132;Lüks kebab;0;kebab;fast_food;;;;2.3487324;48.8765916;2026-09-18;;0
+node3561245293;Istanbul Grill;0;kebab;fast_food;;;;2.3209936;48.8297718;;;0
+node3588249493;Baobab;0;kebab;fast_food;;;;2.3492934;48.8617926;2026-07-10;51911151200017;0
+node3596314875;Grill Istanbul Kebab;0;kebab;fast_food;4;Rue Michel Chasles;75012;2.3740485;48.8463385;2026-06-17;80369247400015;0
+node3621407636;Paristanbul;0;kebab;fast_food;154;Rue du Chemin Vert;;2.3870028;48.8627127;2024-12-11;;0
+node3621427795;Lüks;0;kebab;fast_food;38;Rue de la Grange aux Belles;75010;2.3697281;48.8772155;2025-10-11;93120981100013;0
+node3650935229;Libanessence;0;kebab;fast_food;129;Rue Saint-Honoré;75001;2.3414377;48.8615831;;;0
+node3711131236;Anatolie;0;kebab;fast_food;;Boulevard Vincent Auriol;75013;2.3677252;48.8346009;2024-09-14;;0
+node3873384060;Restaurant Diyar;0;kebab;restaurant;;;75018;2.3310974;48.8910894;2024-10-25;;0
+node3974817297;Restaurant Anatolie;0;kebab;fast_food;;;;2.3251545;48.8878728;;;0
+node4132454389;Alesia Food;0;kebab;fast_food;233;Rue d'Alésia;;2.3128968;48.8320888;2025-05-06;;0
+node4132454589;Five Chicken;0;indian / kebab;restaurant;;;;2.309788;48.8335199;;;0
+node4136600990;Le Berlinois;0;kebab;fast_food;;;;2.2959519;48.8373119;;98487697900019;0
+node4332511492;Adana Kebab;0;kebab / turkish;fast_food;197;Rue de Crimée;75019;2.375884;48.8912833;2026-06-01;93361471100010;0
+node4352508093;O'32;0;kebab;fast_food;32;Rue de Tolbiac;75013;2.373017;48.8286639;2026-05-31;88439431300024;0
+node4356548569;Good Time;0;kebab;fast_food;81;Rue de Tolbiac;75013;2.3677812;48.8270857;;;0
+node4366473578;Restaurant grill du Campus;0;kebab;fast_food;;;;2.3671634;48.8270044;2026-03-21;;0
+node4399430995;Antalya;0;kebab;fast_food;160;Rue du Faubourg Saint-Denis;75010;2.3570699;48.8789428;2023-09-30;81000004200012;0
+node4415288798;Restaurant Hevi;0;kebab;fast_food;168;Boulevard Vincent Auriol;75013;2.3579857;48.8318185;;81087977500015;0
+node4416368604;Restaurant Royal;0;burger / kebab;fast_food;;;;2.3383495;48.8370405;2026-08-23;;0
+node4424877758;Barak;0;kebab;restaurant;62;Rue du Faubourg Poissonnière;75010;2.3483102;48.8754774;2026-10-27;90813363000024;0
+node4434217890;Buffet Dost;0;kebab;fast_food;92;Rue d'Avron;;2.405805;48.8525414;2026-04-20;;0
+node4448519367;Urfa Dürüm;0;kebab / mediterranean;restaurant;58;Rue du Faubourg Saint-Denis;75010;2.3542665;48.8723831;2025-11-05;49908513200011;0
+node4546826160;Ze poulet grillé 2;0;kebab / pizza / sandwich;fast_food;;;;2.3753708;48.8249651;;94392499300018;0
+node4612973389;Impact;0;kebab;fast_food;42;Rue du Faubourg du Temple;;2.3690106;48.8692577;2025-08-30;;0
+node4794082010;Dosteli;0;kebab / pizza / turkish;restaurant;;;;2.3975253;48.8529637;;;0
+node4820458122;Istanbul;0;kebab;fast_food;;;;2.3379568;48.8395436;;;0
+node4874157926;Chez Cléopâtre;0;kebab;fast_food;;;;2.3436035;48.8802568;;;0
+node4892374721;Turquoise Istanbul;0;kebab / turkish;fast_food;;;;2.3546402;48.8782149;2025-10-01;;0
+node4923502121;Ephes 2;0;kebab;fast_food;;;;2.3698972;48.8847427;;83815631300010;0
+node4984367643;Zarma;0;kebab;fast_food;;;;2.3692464;48.8836074;;;0
+node4988198446;Sandwich Kebab;0;kebab;fast_food;;;;2.353997;48.879035;2026-03-13;;0
+node5014365223;Le Durumier;0;kebab / seafood / turkish;fast_food;8;Rue d'Avron;75020;2.3993213;48.8513963;2026-10-21;49242741400015;0
+node5024052327;;1;kebab;fast_food;7;Avenue de la Porte Brunet;75019;2.3960591;48.8836323;2023-10-29;;0
+node5026913254;Didim Kebab;0;kebab;fast_food;215;Rue de Crimée;75019;2.3746464;48.8923791;;;0
+node5035357848;Anamour;0;kebab;fast_food;;;75013;2.3723884;48.837081;;;0
+node5120484770;Turkuaz;0;kebab;fast_food;161;Rue de Rome;;2.3147133;48.8869916;;;0
+node5124957959;Le Spécial Burger;0;kebab;fast_food;138;Rue Cardinet;75017;2.3136095;48.8868822;;;0
+node5136104649;Boom Burgers;0;burger / kebab / pizza;fast_food;;;;2.3681362;48.834738;;;0
+node5170014964;Istanbul Grill;0;kebab;fast_food;219;Rue du Faubourg Saint-Martin;75010;2.3649024;48.8810871;2025-04-11;52352662200015;0
+node5183690221;Döner House;0;kebab;fast_food;148;Avenue Félix Faure;75015;2.2790662;48.8372442;;;0
+node5231458393;Bodrum;0;kebab;fast_food;190;Rue du Faubourg Saint-Martin;75010;2.3625888;48.8787709;2026-08-18;81793622200014;0
+node5238364562;Restaurant Ami;0;kebab;fast_food;18;Rue Saint-Laurent;75010;2.3572955;48.8755814;2026-02-10;92921676000017;0
+node5270612921;Restaurant Sancak;0;sandwich / lebanese / grill / chicken / kebab / turkish;fast_food;39;Rue du Faubourg Saint-Denis;75010;2.3533066;48.8712741;2026-01-30;84097161800029;0
+node5331096234;Le 32;0;kebab;fast_food;;;;2.2816898;48.8673326;;;0
+node5401710621;New Delices;0;kebab;fast_food;;;;2.2813782;48.8673937;2018-10-09;;0
+node5431944021;Grill & Kebab;0;kebab;fast_food;101;Rue de Ménilmontant;;2.3912099;48.8691445;;;0
+node5467232622;Daily Food;0;kebab;fast_food;;;;2.2609681;48.8392369;;;0
+node5548147045;Fast Balard;0;kebab;fast_food;147;Avenue Félix Faure;75015;2.2792648;48.8370562;2025-03-06;;0
+node5648426071;Naan Stop;0;kebab;fast_food;;;;2.3244937;48.8882568;;;0
+node5679779621;Les Orangères;0;kebab;fast_food;53;Rue Saint-Fargeau;75020;2.4050776;48.8719898;;;0
+node5709358022;Efendi Grill House;0;kebab / chicken;restaurant;;;;2.3818015;48.8947595;2026-10-31;84335517300017;0
+node5767486754;La baguette du boucher;0;kebab;fast_food;;;;2.3803798;48.8730416;;92957846600013;0
+node5774500953;L'Escale de la Place;0;kebab;fast_food;;;;2.3949519;48.8770594;;;0
+node5846552175;Grill Bosphore;0;kebab / turkish / sandwich;fast_food;;;;2.3877644;48.8872189;2026-06-10;;0
+node5887993615;Le Roi du Délice;0;kebab;fast_food;;;;2.3536819;48.8468934;;;0
+node5935026259;Kebab Fresh Tacos;0;kebab;fast_food;28;Boulevard de Clichy;75018;2.3370162;48.8827045;2023-11-27;;0
+node5941386588;Falafel Salle au 1er Étage;0;kebab;fast_food;62;Boulevard de Clichy;75018;2.3346629;48.8834152;2026-08-27;;0
+node5955016514;Shön Dürüm Berliner Kebab;0;kebab;fast_food;21;Rue Montorgueil;75001;2.3464341;48.8640393;2026-03-26;91177864500026;0
+node5955646302;Impact;0;kebab;fast_food;185;Rue Saint-Denis;;2.3506923;48.866037;2026-10-02;;0
+node6007337330;Le Djamel;0;kebab / shawarma / tacos;fast_food;9;Rue Léon;75018;2.3533716;48.8873092;;;0
+node6010103741;Sole - Mio;0;pizza / kebab / shawarma / burger / fried_chicken / chicken;fast_food;39;Rue Stephenson;75018;2.3561008;48.8878716;;;0
+node6010571952;King Coq;0;burger / kebab / fried_chicken / chicken;fast_food;;;;2.3513261;48.8868858;;;0
+node6097031663;La Maison du Kebab;0;kebab;fast_food;;;;2.3426093;48.8532516;2023-09-16;;0
+node6098939535;Berliner;0;kebab;fast_food;13;rue Linné;;2.3545611;48.8444972;;;0
+node6100664688;Borum;0;kebab;fast_food;80;Avenue de Flandre;75019;2.3757673;48.8894885;2026-05-22;82920330600016;0
+node6100665119;Grill Akdeniz;0;kebab;fast_food;68;Avenue de Flandre;75019;2.374742;48.888696;2026-05-22;80114622600015;0
+node6112040861;Özlem;0;kebab / turkish;restaurant;57;Rue des Petites Écuries;75010;2.3485691;48.8738986;2026-10-27;34289395500019;0
+node6117267571;Kebab Élysée L'Étoile;0;kebab;restaurant;2;Rue des Acacias;75017;2.2896736;48.8760337;;;0
+node6117267577;All Time;0;kebab / taco / crepe / pizza;fast_food;12;Rue des Acacias;75017;2.290303;48.8762745;2026-07-08;;0
+node6287698549;Famous Slice;0;kebab / pizza;fast_food;6;Rue d'Odessa;75014;2.3242941;48.8427721;;;0
+node6388060052;Mac Beni;0;pizza / kebab / burger;fast_food;16;Place de la Chapelle;75018;2.3599909;48.8850047;2023-11-10;91739414000029;0
+node6438386286;Ô' Cheez;0;kebab;fast_food;;;;2.2944639;48.8333525;;;0
+node6542754028;Délice Jussieu;0;kebab / grec;fast_food;;;;2.3550251;48.8441146;2025-06-22;;0
+node6544798452;O Berthier;0;kebab;fast_food;;;;2.3134193;48.8940366;;;0
+node6563579387;Le Savoureux Kebab;0;kebab;fast_food;74;Boulevard des Batignolles;75017;2.3197223;48.8821719;2024-03-24;79277885400010;0
+node6577033200;Sürpriz - Berliner Kebab;0;kebab;fast_food;110;Rue Oberkampf;75011;2.3790391;48.8659664;2026-08-19;;0
+node6698785664;Anatolien;0;kebab;fast_food;5;Rue aux Ours;;2.3520105;48.8629959;2025-09-09;;0
+node6699385043;Antalya;0;kebab;restaurant;;;;2.3196996;48.8328934;2024-09-30;;0
+node6775655995;Gemüse – Berliner Kebap;0;kebab;fast_food;61;Rue Ramey;75018;2.345322;48.8906034;;83939897100011;0
+node6870500894;O'BK;0;kebab;fast_food;19;Rue Popincourt;75011;2.3770155;48.8577575;2026-06-18;;0
+node7008915397;Paris-Berlin;0;kebab;fast_food;1;Rue de Budapest;;2.32761;48.8759853;2025-06-07;;0
+node7023197993;Zelal;0;kebab;fast_food;;;;2.3193594;48.8912325;2026-06-05;97912843600024;0
+node7023204887;Adana;0;kebab / turkish;restaurant;;;;2.318079;48.891958;;80148929500023;0
+node7046855034;Sibel;0;kebab;fast_food;;;;2.3191918;48.8344212;;;0
+node7074407592;Galatasaray;0;kebab;fast_food;;;;2.3455025;48.8969226;2026-10-21;87907982000012;0
+node7193057520;Jean-Pierre Kebab;0;kebab;restaurant;48;Rue Jean-Pierre Timbaud;75011;2.3726292;48.8663662;2026-03-28;;0
+node7200192658;Sürpriz;0;kebab;fast_food;5;Rue de la Roquette;75011;2.3707317;48.8538738;2026-05-12;;0
+node7212442336;Chez Ibo;0;kebab;fast_food;218;Rue Saint-Maur;75010;2.3705668;48.8736452;"2024-04-04;2025-08-11";92170128000023;0
+node7218142085;OH Kebab Et Crousti;0;kebab;fast_food;14;Boulevard de l'Hôpital;75005;2.3631638;48.8423034;2026-05-17;;0
+node7223149503;Catacombes Fast Food;0;kebab;restaurant;;;;2.3344039;48.8295855;2026-08-31;;0
+node7288815485;Eat and Go;0;kebab;fast_food;;;;2.3421488;48.8269028;2025-10-05;85333554500010;0
+node7370579288;Paristanbul;0;turkish / kebab;restaurant;113;Avenue de Saint-Ouen;75017;2.3278675;48.8948571;;51269318500013;0
+node7374672488;O'Mega Food;0;kebab;fast_food;;;;2.3160997;48.8327826;;;0
+node7462141285;Gap;0;kebab;fast_food;;;;2.3487027;48.8362204;2020-04-29;83335060600012;0
+node7515771363;La Voie Lactée;0;kebab / turkish;fast_food;;;;2.3523124;48.8474797;2024-08-24;;0
+node7615324185;Berliner - Voltaire;0;kebab;fast_food;134;Boulevard Voltaire;75011;2.3811285;48.857003;2025-11-21;;0
+node7615324186;DamDam;0;kebab;fast_food;24;Rue de la Grange aux Belles;75010;2.3690372;48.876522;;;0
+node7725333205;Kebab Istanbul;0;kebab;fast_food;;;;2.3173229;48.8805768;;;0
+node7865917311;Tarboush;0;kebab;restaurant;14;Rue de la Cossonnerie;;2.3483583;48.8616509;2026-08-31;;0
+node7899778432;La Bonne Nouvelle;0;kebab;fast_food;44;Rue Poissonnière;;2.3480119;48.8703668;2026-05-21;85015438600013;0
+node7948782803;Délices Saint-Marcel;0;kebab;fast_food;;;;2.3555116;48.8377277;2025-04-27;;0
+node7995899114;Les frères des Batignolles;0;kebab;fast_food;;;;2.319849;48.8855011;2024-02-13;;0
+node8068619034;Hot snack;0;kebab / pizza;fast_food;;;;2.3774442;48.8231345;;90427265500013;0
+node8281369731;Extra Doner;0;kebab;fast_food;69;Boulevard Barbès;75018;2.3493609;48.8906486;;;0
+node8304573873;Chez l'Ami;0;kebab / tacos / grill / fried_chicken;fast_food;88;Boulevard Barbès;75018;2.3498652;48.8906138;2024-12-28;83265200200011;0
+node8304765018;Le soleil d'Anatolie;0;kebab;;;;;2.3705357;48.870415;2025-08-03;;0
+node8348527828;Grec Algérien;0;kebab / chicken / burger / tacos / sandwich;fast_food;94;Boulevard Barbès;75018;2.3498638;48.8911786;;;0
+node8372085350;Rapido Legendre;0;kebab;fast_food;58;Rue Legendre;75017;2.3160928;48.8851577;;;0
+node8380364317;Kemer;0;kebab / sandwich;fast_food;42;Rue du Faubourg Saint-Denis;75010;2.3536658;48.8713754;2026-05-20;48799994800010;0
+node8380375018;Nefis;0;kebab / turkish;fast_food;9;Rue du Faubourg Saint-Denis;75010;2.352759;48.87022;2026-05-20;;0
+node8380382817;Alaçati;0;kebab / turkish;fast_food;7;Rue du Faubourg Saint-Denis;75010;2.3527105;48.8701351;2026-01-30;98774621100026;0
+node8438473044;Le Soleil;0;kebab;fast_food;146;Avenue de Flandre;75019;2.3811832;48.8937685;2026-05-13;41237800200015;0
+node8488865318;Planet food;0;kebab;fast_food;;;;2.3771166;48.8707741;2025-09-19;;0
+node8595703997;Kamer;0;kebab;fast_food;54;Boulevard Barbès;75018;2.3498019;48.8878633;;;0
+node8623309370;Restaurant Soleil d'Anatolie;0;kebab;fast_food;;;;2.3832647;48.8676305;;;0
+node8637753872;Diren;0;kebab / turkish;fast_food;;;;2.3213869;48.8897398;2026-08-31;53961397600015;0
+node8665464693;Basis;0;kebab;fast_food;79;Rue de Belleville;75019;2.383882;48.8736604;2025-09-26;88476135400015;0
+node8691838896;;1;kebab;fast_food;;;;2.3833325;48.8698341;;;0
+node8763382362;Le Club;0;kebab;fast_food;;;;2.3858509;48.835411;2026-02-01;52126677500019;0
+node8855964840;Le rencard;0;kebab;restaurant;;;;2.313655;48.8314409;;;0
+node8857609298;Paris 13;0;kebab;fast_food;;;;2.3644444;48.8196076;;;0
+node8929350226;Nawab;0;kebab;fast_food;;;;2.406367;48.8526603;;;0
+node9138338108;Chez les deux amis;0;mediterranean / kebab;restaurant;52;Rue de Ménilmontant;75020;2.3879617;48.8681644;2023-04-24;83362444800019;0
+node9211033956;Kpital;0;burger / kebab / pizza;fast_food;317;Rue des Pyrénées;75020;2.3930448;48.8709059;2024-08-10;;0
+node9300360182;Elite;0;kebab;fast_food;;;;2.3400044;48.8814419;;;0
+node9377049417;Kebab Mina;0;kebab;fast_food;;;;2.3396106;48.8834904;2024-07-06;53886731800015;0
+node9383736461;Resto Beaubourg;0;bubble_tea / burger / crepe / kebab / pasta / pizza;restaurant;;;;2.3503044;48.8599373;2026-05-12;;0
+node9385617682;U';0;kebab / pizza;fast_food;66;Avenue d'Ivry;75013;2.3643646;48.8244963;;88963966200028;0
+node9403756338;Burak;0;kebab;fast_food;;;;2.3746093;48.8648996;2026-03-07;;0
+node9426802205;Doner King;0;kebab / pizza;fast_food;52;Avenue Mozart;75016;2.2695227;48.855023;;;0
+node9428533045;Antalya;0;kebab;restaurant;;;;2.3918668;48.8362642;2025-11-02;50071140300013;0
+node9433205930;La Fringale;0;kebab;fast_food;;;;2.3286503;48.8971476;;92774937400017;0
+node9434732113;Full Moon;0;kebab;restaurant;;;;2.3173601;48.8955482;;;0
+node9481401462;Pizza Yolo;0;pizza / burger / kebab / sandwich;fast_food;;;;2.3249031;48.8877211;;;0
+node9503337717;Berliner - Saint Honoré;0;kebab;fast_food;10;Rue Gomboust;75001;2.3328036;48.8674015;2026-10-15;98390368300024;0
+node9530731491;Grill Plaisance;0;kebab;fast_food;;;;2.3138466;48.8320028;;;0
+node9558811817;Restaurant MBH Iris;0;grill / kebab;fast_food;;;;2.3421175;48.8768467;;49094522700018;0
+node9579610789;Arham's Food;0;kebab;fast_food;;;;2.3381317;48.8415798;;92792919000027;0
+node9587552538;Gems;0;kebab / frite / burger;fast_food;102;Rue du Faubourg Saint-Antoine;75012;2.3765909;48.8510625;2026-10-18;98189128600016;0
+node9587552539;Urban Grill;0;kebab;fast_food;104;Rue du Faubourg Saint-Antoine;75012;2.3768062;48.8510201;2026-05-04;53130673600020;0
+node9695226073;2Z Resto;0;kebab;fast_food;36;Avenue Jean Jaurès;75019;2.3731757;48.883388;2025-09-22;;0
+node9788520435;Fresh Kebab;0;pancake / crepe / kebab;fast_food;;;;2.3386079;48.8537176;;;0
+node9801587923;O'Djerba;0;kebab / pizza;fast_food;399;Rue de Vaugirard;75015;2.2896014;48.8333557;;;0
+node9807521818;Istanbul Grill;0;kebab;fast_food;;;;2.3457644;48.8583909;;84784936100013;0
+node9831796326;Berliner - Joubert;0;kebab;fast_food;16;Rue Joubert;75008;2.3308929;48.8756787;;;0
+node9831796329;Berliner - Pasteur;0;kebab;fast_food;20;Boulevard Pasteur;;2.3123317;48.8426833;2025-10-10;;0
+node9843859459;Jannat;0;kebab / burger;fast_food;;;;2.3448145;48.8406359;;99972922100021;0
+node9920097650;Meister;0;kebab;fast_food;;;;2.3211895;48.8449953;;;0
+node9924537227;Sandwicherie Grec;0;kebab;fast_food;;;;2.3033528;48.832415;;;0
+node9968289617;Mac Food;0;kebab;fast_food;;;;2.3761628;48.8594622;2023-08-27;93470754800012;0
+node9974619763;Opera Food;0;kebab;fast_food;;;;2.3323918;48.8690983;;44042515500015;0
+node10074050320;Pacha Grill;0;kebab;fast_food;;;;2.3150293;48.8275848;;;0
+node10089952627;Paristanbul;0;kebab;fast_food;37;Rue des Petits Carreaux;;2.347257;48.8677193;2026-10-26;75117438400014;0
+node10125185441;Chez Copain;0;kebab / greek;fast_food;4;Rue de l'École Polytechnique;75005;2.3482226;48.8475155;;;0
+node10174735537;L'Escale de Plaisance;0;kebab;restaurant;149;Rue de l'Ouest;75014;2.3130703;48.8322814;2025-05-06;90067738600014;0
+node10206905589;Owit;0;kebab / burger;fast_food;;;;2.3168282;48.8287921;;80400006500016;0
+node10222519337;Kuisinistan;0;kebab;fast_food;37;Rue de Palestro;;2.3521686;48.8668625;2026-01-30;;0
+node10313185118;Mac Doner;0;kebab;fast_food;;;;2.3274035;48.847739;2025-12-05;;0
+node10580941367;so good;0;kebab / burger / tacos / pizza;fast_food;32;Rue Frémicourt;75015;2.2996953;48.8475193;2026-10-22;;0
+node10609138981;Restaurant Krystal;0;kebab;fast_food;;;;2.3940164;48.8396055;;;0
+node10676987728;Berliner les Halles;0;kebab;fast_food;101;Porte Berger;75001;2.3435354;48.8622815;2026-09-05;91103192000018;0
+node10755488786;Süper Döner;0;kebab;fast_food;;;;2.3600953;48.8371826;;83109335600028;0
+node10858087414;Dunya;0;kebab;fast_food;;;75019;2.3822826;48.8861279;2026-03-18;91123754300010;0
+node10858098262;Taksim;0;kebab;fast_food;;;;2.3889568;48.8875115;;;0
+node10858112401;Music lunch;0;kebab / pizza;fast_food;;;;2.3917496;48.8882551;;;0
+node10912955186;House of Food;0;kebab;fast_food;;;;2.3707248;48.8272522;;;0
+node10940357141;Sürpriz;0;kebab;fast_food;;;;2.3337625;48.8822896;2024-12-28;;0
+node11049728015;Restaurant Pixexpress;0;kebab;fast_food;;;;2.3956391;48.8749044;;;0
+node11080865562;Bâb;0;kebab;fast_food;;;;2.3130858;48.8750049;2026-07-03;;0
+node11160270204;Impact Berliner Kebap;0;german / kebab;restaurant;119;Rue du Chemin Vert;75011;2.3829859;48.8618058;;;0
+node11232454312;Oasis Géode;0;kebab;fast_food;;;;2.3843577;48.896886;;38076079300014;0
+node11232454320;Saray Istanbul;0;kebab;fast_food;;;;2.3849691;48.8974747;;94931950300015;0
+node11283106831;Nawab;0;kebab;fast_food;252;Rue du Faubourg Saint-Martin;75010;2.367089;48.8824581;;;0
+node11298159019;3 frères;0;kebab;fast_food;;;;2.3956053;48.8832214;2023-10-29;82303896300018;0
+node11301716769;Best chicken house;0;burger / chicken / grill / kebab / pizza;fast_food;105;Rue des Pyrénées;75020;2.4050636;48.8555776;;;0
+node11340443730;Beykoz;0;kebab;fast_food;;;;2.3256614;48.875289;2025-10-15;;0
+node11434890033;Galerie Kebab;0;kebab;fast_food;;;;2.3317405;48.874673;2025-10-13;;0
+node11503924570;Los Brothers;0;kebab / burger / sandwich;fast_food;73;Rue Saint-Denis;;2.3489889;48.8616376;2025-12-01;;0
+node11647032990;Kebab House;0;kebab;fast_food;89;Rue de Charonne;;2.3823062;48.8540794;2024-12-20;;0
+node11665570042;Bab-Up Paris;0;burger / kebab / donut;restaurant;;;;2.3626744;48.8953818;;;0
+node11726690770;Das Happy;0;kebab;fast_food;;;;2.3419255;48.8929648;;93455449400013;0
+node11730073845;Biyo Dürüm;0;kebab / turkish;fast_food;144;Rue du Faubourg Saint-Antoine;;2.3798244;48.8503895;;90971684700019;0
+node11862577168;Meister;0;kebab;fast_food;;;;2.3799817;48.8877645;;;0
+node11946028339;Le Berlinois;0;kebab;fast_food;;;;2.3409165;48.8949463;;89257594500019;0
+node12042448669;Istanbul;0;kebab;fast_food;;;;2.3833599;48.8501392;;79221143500013;0
+node12100372911;Goa Kebab Fusion;0;kebab;fast_food;2;Rue des Maraîchers;75020;2.4066656;48.8529207;;;0
+node12327600971;Restaurant Elite;0;kebab;restaurant;;;;2.396144;48.8568543;2025-04-27;;0
+node12327600975;Kascroute;0;kebab;fast_food;;;;2.395163;48.8567617;2025-04-27;;0
+node12344793580;Restaurant KB9;0;kebab;fast_food;;;;2.3736452;48.8939458;;;0
+node12401957101;L'atelier du Kebab;0;kebab;restaurant;119;Rue Pelleport;75020;2.3984017;48.8716086;;;0
+node12643565735;The King;0;kebab;fast_food;;;;2.3474793;48.8886592;;89235321000016;0
+node12647813081;Nassim;0;kebab;fast_food;;;;2.348618;48.87635;2026-09-18;42084395500014;0
+node12801035766;Paristanbul;0;kebab;fast_food;;;;2.3474385;48.8865762;2025-04-30;;0
+node12847338882;Dorum Istanbul;0;kebab;fast_food;3;Avenue Philippe Auguste;;2.3948765;48.8496482;2026-03-20;;0
+node12918742092;L’Amour du Kebab;0;kebab;fast_food;6;Rue du Faubourg Saint-Denis;75010;2.352974;48.8700543;2026-05-20;81061814000018;0
+node12918909580;Cappadoce;0;kebab;fast_food;;;;2.3288446;48.8985251;2025-06-16;49800323500013;0
+node12951461876;Graiky;0;kebab / african;;12;Rue de Madagascar;75012;2.3976952;48.8352361;2026-09-06;92010692900010;0
+node12980412908;Chicken Rapido;0;pizza / tacos / burger / kebab / chicken;fast_food;;;;2.4072945;48.8766896;;51204865300012;0
+node12991840941;Grill Marmara;0;kebab;fast_food;;;;2.3790849;48.8921319;2026-07-26;;0
+node13002259702;Naan Nation;0;kebab;fast_food;275;Boulevard Voltaire;75011;2.3942865;48.8496217;;;0
+node13016156601;Apollon Restaurant;0;kebab;fast_food;87 bis;Rue du Faubourg Saint-Denis;75010;2.3549004;48.8738455;2025-10-06;52944301200016;0
+node13283050130;Pizza Grill Istanbul;0;kebab / mediterranean;fast_food;66;Rue du Faubourg Saint-Denis;75010;2.3544192;48.8726297;2026-06-30;84100623200018;0
+node13322326307;Robin Food;0;kebab;fast_food;;;;2.382094;48.8502208;;;0
+node13413547680;Ankara;0;kebab;fast_food;;;;2.3874095;48.8477594;2025-12-30;94012903400010;0
+node13462994418;Frères des Batignoles;0;kebab;fast_food;8;Rue de Clignancourt;75018;2.3472334;48.8842615;;;0
+node13484741291;Roots of Berlin;0;kebab;fast_food;;;;2.4075926;48.8367882;2026-01-25;93882246700016;0
+node13523913001;Streaters;0;kebab;fast_food;39;Rue des Pyrénées;75020;2.4062394;48.8506041;;;0
+node13592453301;Mehmet;0;kebab;fast_food;;;;2.345986;48.8895817;;;0
+node13786877401;Monsieur Kebab;0;kebab;fast_food;32;Rue Cavé;75018;2.3538959;48.88681;;;0
+node13805428728;Urfa kebab;0;kebab;fast_food;;;;2.3517772;48.829868;;45249672200011;0
+node13807106702;TURKITCH;0;kebab / turkish;fast_food;93;Rue Ordener;75018;2.3471882;48.8918914;2026-05-07;;0
+node13850157602;Naan Stop Charenton;0;indian / kebab / steak_house;fast_food;;;;2.3908876;48.837422;;49109551900014;0
+node13946164066;Sorbonne Eats;0;kebab;fast_food;;;;2.4024673;48.8445077;2026-09-02;91146560700024;0
+node14099804901;Le Cristal 1981;0;kebab;fast_food;2;Rue de Mazagran;75010;2.351261;48.8701989;2026-08-16;;0
+node14133021453;;1;kebab / burger;fast_food;;;;2.304779;48.8573821;2026-08-29;;0
+node14136708814;S-Y Resto;0;kebab;fast_food;;;;2.3546066;48.8845921;2026-08-31;;0
+node14159774532;Space lunch;0;kebab;fast_food;;;;2.3019072;48.8467067;;;0
+node14231319812;El Magrous;0;kebab;fast_food;48;Boulevard Gouvion-Saint-Cyr;75017;2.2854004;48.8813386;2026-09-29;;0
+node14305866299;La Cascade Istanbul;0;kebab;fast_food;;;;2.3476251;48.8943854;2026-10-21;;0
+way259655407;Le Rencard;0;kebab / pizza;fast_food;;;;2.3599624;48.8380567;;;0

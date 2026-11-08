@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Pages HTML brutes de kebab-frites.com : redistribution interdite par les conditions du site
+page html/
