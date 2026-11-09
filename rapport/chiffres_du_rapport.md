@@ -18,6 +18,11 @@
 | Arrondissements à moins de 7 % de la population légale | 14 sur 20 ; plus gros écarts : 6e −22,5 %, 5e −20,3 %, 18e −13,5 %, 14e −13,0 %, 4e −12,4 % | limites_nettoyage_arrondissements.md |
 | Carreaux de bord (règle du centre) | 139 non rangés, 82 154 habitants | limites_nettoyage_arrondissements.md |
 | Densité la plus forte / la plus faible | 11e 36 397 hab./km² / 12e 8 316 hab./km² (bois inclus) | arrondissements_paris_propre.csv |
+| Kebabs hors des carreaux habités | 2 sur 776 (2 sur 866) | Etape 2/carte densite 200m (script_densite.py) |
+| Carreaux sans kebab / concentration | 78,3 % des 2 170 carreaux sans kebab ; 10 % des carreaux = 67,2 % des kebabs (70,6 % sur 866) ; maximum 8 (11 sur 866) | Etape 2/constats descriptifs/constats_etape2.md |
+| Rive droite / rive gauche | 573 / 203 kebabs ; 7,6 / 6,8 par km² ; 4,2 / 3,3 pour 10 000 hab. | constats_etape2.md |
+| Arrondissements extrêmes | nombre : 18e (82), 10e (79), 19e (66) ; par km² : 10e, 2e, 9e ; pour 10 000 hab. : 1er, 2e, 5e ; 7e parmi les 3 derniers partout | kebabs_par_arrondissement.csv |
+| Axes de concentration | rue du Faubourg Saint-Denis 16 ; avenue de Clichy, rue du Faubourg du Temple, rue Saint-Denis 13 (sur 692 kebabs avec adresse) | constats_etape2.md |
 | Contrôle des 90 fusions incertaines | EN COURS | donnee/controle_fusions |
 
 *Valeurs à recontrôler dans les fichiers avant tout rendu.*

@@ -2,7 +2,7 @@
 
 Projet de statistique appliquée (SAE, BUT Science des données, IUT de Perpignan) : comment expliquer la répartition spatiale des kebabs à Paris, et la proximité d'une grande gare joue-t-elle un rôle ?
 
-**État : étape 1 (données). Collecte, nettoyage et fusion faits ; contrôle manuel des fusions incertaines en cours. Dépôt privé.**
+**État : étapes 1 (données) et 2 (exploration spatiale) faites ; contrôle manuel des fusions incertaines à faire. Dépôt privé.**
 
 ## Arborescence
 
@@ -21,6 +21,10 @@ donnee/
   donnee fusionner/         fusion OSM + kebab-frites : csv, script, limites
   controle_fusions/         contrôle manuel d'un échantillon de fusions incertaines
 visualisation/              carte interactive des carreaux Insee et des arrondissements (fichier .html)
+Etape 2/                    exploration spatiale des kebabs
+  carte points bruts/       carte brute des 776 kebabs (points)
+  carte densite 200m/       kebabs par carreau de 200 m (776 et « pire cas » 866) et carte de densité
+  constats descriptifs/     rive droite/gauche, arrondissements extrêmes, axes de concentration
 rapport/                    rapport Quarto (20 pages maximum), voir rapport/README.md
 ```
 

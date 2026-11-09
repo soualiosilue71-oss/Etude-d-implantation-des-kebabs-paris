@@ -177,7 +177,36 @@ Un échantillon de 30 fusions incertaines sur 90, tirées au hasard avec une gra
 
 # Répartition spatiale des kebabs
 
-**[À COMPLÉTER : étape 2.]**
+Cette partie décrit **où** se trouvent les kebabs, sans chercher encore à l'expliquer (étapes suivantes). Elle porte sur la base fusionnée de 776 kebabs ; les mêmes calculs, refaits dans le « pire cas » où les 90 fusions incertaines sont défaites (866 kebabs), donnent les mêmes conclusions.
+
+## Carte des points
+
+La carte brute (figure 1) place chaque kebab par un point. Ils dessinent un croissant dense au nord et à l'est (9e, 10e, 18e, 19e, 11e, 20e), une présence plus diffuse au sud (13e, 14e, 15e) et un vide relatif à l'ouest (7e, 8e, 16e).
+
+![Les 776 kebabs de Paris (OpenStreetMap et kebab-frites.com fusionnés, relevés des 2 et 4 novembre 2026 ; fond Plan IGN).](images/carte_points_kebabs.png){width=85%}
+
+## Densité par carreau de 200 m
+
+Chaque kebab est ensuite placé dans son carreau de 200 m de la grille Insee (figure 2). Seuls 2 kebabs tombent dans un carreau sans habitant. La répartition est très inégale : **78 %** des 2 170 carreaux habités n'ont aucun kebab, 14 % en ont un, et les 10 % de carreaux les plus fournis regroupent **67 %** des kebabs (71 % dans le pire cas). Les deux carreaux les plus fournis comptent 8 kebabs chacun, rue du Faubourg Saint-Denis (10e). Les kebabs suivent aussi le peuplement : les 209 carreaux de moins de 100 habitants n'en comptent que 5, les 1 011 carreaux de plus de 1 000 habitants en comptent 550.
+
+![Nombre de kebabs par carreau habité de 200 m (grille Insee, Filosofi 2021 ; fond Plan IGN).](images/carte_densite_kebabs.png){width=85%}
+
+## Premiers constats
+
+**Rive droite, rive gauche.** En rangeant la rive gauche dans les 5e, 6e, 7e, 13e, 14e et 15e arrondissements, la rive droite regroupe 74 % des kebabs pour 72 % de la surface et 69 % des habitants : un peu plus que sa part, mais l'écart est modeste.
+
+| Rive | Kebabs | Kebabs par km² | Kebabs pour 10 000 habitants |
+|---|---|---|---|
+| Droite | 573 | 7,6 | 4,2 |
+| Gauche | 203 | 6,8 | 3,3 |
+
+: Kebabs par rive (habitants Insee répartis au prorata).
+
+**Arrondissements extrêmes.** Le classement dépend de la mesure retenue. En nombre, le 18e (82), le 10e (79) et le 19e (66) en comptent le plus. Par km², ce sont le 10e (27), le 2e (22) et le 9e (22). Rapportés aux habitants, ce sont le 1er (14 pour 10 000 habitants), le 2e (12) et le 5e (10), des quartiers centraux où l'on habite peu. Le 7e, avec 4 kebabs, est parmi les trois derniers sur les trois mesures ; le 16e et le 12e sont aussi en bas du classement par km², en partie à cause des bois.
+
+**Axes de concentration.** Parmi les 692 kebabs dont l'adresse est connue, les voies les plus fournies sont la rue du Faubourg Saint-Denis (16), l'avenue de Clichy, la rue du Faubourg du Temple et la rue Saint-Denis (13 chacune), puis l'avenue de Flandre et la rue de Belleville (10 chacune) : surtout de grands axes commerçants du nord et de l'est.
+
+**Limites.** Ces constats restent descriptifs : ils ne testent aucune hypothèse. Ils dépendent de la fusion, non encore contrôlée (d'où le pire cas), des kebabs fermés ou oubliés par les sources, de la définition des rives par arrondissement (les îles de la Cité et Saint-Louis comptent rive droite) et de la population Insee, inférieure d'environ 6 % à la population légale. Le comptage par voie favorise mécaniquement les voies longues.
 
 # Facteurs explicatifs
 
@@ -221,6 +250,9 @@ Le code et les données (sauf les pages HTML de kebab-frites) sont dans un dép�
 | Fusion | `script_fusion.py` | `donnee fusionner` |
 | Échantillon de contrôle | `script_echantillon.py` | `controle_fusions` |
 | Carte interactive | `script_carte_insee.py` | `visualisation` (dossier `Etape 1`) |
+| Carte brute des kebabs | `script_carte_brute.py` | `carte points bruts` (dossier `Etape 2`) |
+| Kebabs par carreau et carte de densité | `script_densite.py` | `carte densite 200m` (dossier `Etape 2`) |
+| Premiers constats | `script_constats.py` | `constats descriptifs` (dossier `Etape 2`) |
 
 : Scripts de l'étape 1.
 
