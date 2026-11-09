@@ -7,20 +7,21 @@ Projet de statistique appliquée (SAE, BUT Science des données, IUT de Perpigna
 ## Arborescence
 
 ```
-perimettre/                 choix du périmètre d'analyse (grille de 200 m)
-diagramme de gantt/         planning prévisionnel
-donnee/
-  donnee/                   une source par dossier
-    base kebab_oms/         kebabs OpenStreetMap
-    base_kebab_frite/       fiches du site kebab-frites.com
-    gare/                   gares de voyageurs SNCF
-    insee/                  données carroyées Insee (carreaux de 200 m)
-    arrondissements/        contours des 20 arrondissements et tableau par arrondissement
-      donnee brute/         fichier téléchargé tel quel + script de collecte (+ limites de la collecte)
-      donnee traiter/       1 csv propre + 1 script de nettoyage + limites (+ README des lignes retirées)
-  donnee fusionner/         fusion OSM + kebab-frites : csv, script, limites
-  controle_fusions/         contrôle manuel d'un échantillon de fusions incertaines
-visualisation/              carte interactive des carreaux Insee et des arrondissements (fichier .html)
+Etape 1/                    cadrage et données
+  perimettre/               choix du périmètre d'analyse (grille de 200 m)
+  diagramme de gantt/       planning prévisionnel
+  donnee/
+    donnee/                 une source par dossier
+      base kebab_oms/       kebabs OpenStreetMap
+      base_kebab_frite/     fiches du site kebab-frites.com
+      gare/                 gares de voyageurs SNCF
+      insee/                données carroyées Insee (carreaux de 200 m)
+      arrondissements/      contours des 20 arrondissements et tableau par arrondissement
+        donnee brute/       fichier téléchargé tel quel + script de collecte (+ limites de la collecte)
+        donnee traiter/     1 csv propre + 1 script de nettoyage + limites (+ README des lignes retirées)
+    donnee fusionner/       fusion OSM + kebab-frites : csv, script, limites
+    controle_fusions/       contrôle manuel d'un échantillon de fusions incertaines
+  visualisation/            carte interactive des carreaux Insee et des arrondissements (fichier .html)
 Etape 2/                    exploration spatiale des kebabs
   carte points bruts/       carte brute des 776 kebabs (points)
   carte densite 200m/       kebabs par carreau de 200 m (776 et « pire cas » 866) et carte de densité
