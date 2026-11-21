@@ -179,7 +179,10 @@ PAGE = """<!doctype html>
   .panneau h1 { font-size: 15px; margin: 0 0 6px; }
   .ligne { display: flex; align-items: center; margin: 2px 0; }
   .case { width: 18px; height: 12px; margin-right: 6px; border: 1px solid #888; }
-  .source { color: #555; font-size: 11px; margin-top: 6px; }
+  .source { color: #555; font-size: 10px; margin-top: 6px; }
+  .bouton { cursor: pointer; font-weight: bold; font-size: 13px; user-select: none; }
+  .panneau.replie { padding: 6px 10px; }
+  .panneau.replie #contenu { display: none; }
   .num { background: none; border: none; box-shadow: none; font-weight: bold;
          font-size: 13px; color: #222; text-shadow: 0 0 3px #fff, 0 0 3px #fff; }
 </style>
@@ -214,16 +217,23 @@ ARRS.forEach(a => {
 
 const panneau = L.control({ position: "topright" });
 panneau.onAdd = function () {
-  const d = L.DomUtil.create("div", "panneau");
+  const d = L.DomUtil.create("div", "panneau replie");
   let l = "<h1>Kebabs par carreau de 200 m</h1>";
   for (const k of CLASSES) l += "<div class='ligne'><span class='case' style='background:" + k[1] + "'></span>" + k[2] + "</div>";
   l += "<div class='source'>Survolez un carreau pour voir son nombre de kebabs. Carreaux habités de la grille Insee (__NB_CARREAUX__). " +
        "Kebabs : OpenStreetMap et kebab-frites.com fusionnés (776), fusion pas encore contrôlée ; le « pire cas » défait les 90 fusions incertaines (866). " +
        "Carte produite le __DATE__.</div>";
   d.innerHTML = l;
+  d.innerHTML = "<div class='bouton' id='bouton'>&#9776; Légende</div><div id='contenu'>" + d.innerHTML + "</div>";
   return d;
 };
 panneau.addTo(carte);
+// un clic sur "Legende" deplie ou replie le cadre (replie au depart)
+document.getElementById("bouton").addEventListener("click", () => {
+  const p = document.querySelector(".panneau");
+  p.classList.toggle("replie");
+  document.getElementById("bouton").innerHTML = p.classList.contains("replie") ? "&#9776; Légende" : "&#10005; Replier la légende";
+});
 </script>
 </body>
 </html>

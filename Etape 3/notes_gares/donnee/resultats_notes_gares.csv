@@ -1,0 +1,10 @@
+"version";"groupe";"kebabs";"note_moyenne";"note_mediane";"avis_median"
+"principal : cercles, tous les avis";"moins de 300 m";22;3.08181818181818;3.25;3
+"principal : cercles, tous les avis";"300 à 800 m";42;3.4047619047619;3.45;4
+"principal : cercles, tous les avis";"plus de 800 m";281;3.40569395017794;3.5;3
+"vérification 1 : zones à pied, tous les avis";"moins de 4 min";16;3.0625;3.25;3
+"vérification 1 : zones à pied, tous les avis";"4 à 10 min";21;3.31904761904762;3.5;3
+"vérification 1 : zones à pied, tous les avis";"plus de 10 min";308;3.40616883116883;3.5;3
+"vérification 2 : cercles, au moins 5 avis";"moins de 300 m";6;3.23333333333333;3.25;6
+"vérification 2 : cercles, au moins 5 avis";"300 à 800 m";13;3.38461538461538;3.4;11
+"vérification 2 : cercles, au moins 5 avis";"plus de 800 m";93;3.50752688172043;3.6;7

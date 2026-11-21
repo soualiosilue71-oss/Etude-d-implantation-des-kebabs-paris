@@ -165,7 +165,10 @@ PAGE = """<!doctype html>
   .panneau select { width: 100%; margin: 4px 0 8px; font-size: 13px; }
   .ligne { display: flex; align-items: center; margin: 2px 0; }
   .case { width: 18px; height: 12px; margin-right: 6px; border: 1px solid #888; }
-  .source { color: #555; font-size: 11px; margin-top: 6px; }
+  .source { color: #555; font-size: 10px; margin-top: 6px; }
+  .bouton { cursor: pointer; font-weight: bold; font-size: 13px; user-select: none; }
+  .panneau.replie { padding: 6px 10px; }
+  .panneau.replie #contenu { display: none; }
   .vue { margin: 2px 0 6px; }
   .fiche { font-size: 13px; line-height: 1.4; }
 </style>
@@ -295,7 +298,7 @@ function legende() {
 
 const panneau = L.control({ position: "topright" });
 panneau.onAdd = function () {
-  const d = L.DomUtil.create("div", "panneau");
+  const d = L.DomUtil.create("div", "panneau replie");
   d.innerHTML = "<h1>Paris : habitants par carreau et par arrondissement</h1>" +
     "<div class='vue'><label><input type='radio' name='vue' value='carreaux' checked> Carreaux de 200 m</label> " +
     "<label><input type='radio' name='vue' value='arrondissements'> Arrondissements</label></div>" +
@@ -309,9 +312,16 @@ panneau.onAdd = function () {
     "Sources : Insee, Filosofi 2021, données au carreau de 200 m, Licence Ouverte (2 170 carreaux habités touchant Paris) ; " +
     "contours : Ville de Paris, Paris Open Data, ODbL. Carte produite le __DATE__.</div>";
   L.DomEvent.disableClickPropagation(d);
+  d.innerHTML = "<div class='bouton' id='bouton'>&#9776; Légende</div><div id='contenu'>" + d.innerHTML + "</div>";
   return d;
 };
 panneau.addTo(carte);
+// un clic sur "Legende" deplie ou replie le cadre (replie au depart)
+document.getElementById("bouton").addEventListener("click", () => {
+  const p = document.querySelector(".panneau");
+  p.classList.toggle("replie");
+  document.getElementById("bouton").innerHTML = p.classList.contains("replie") ? "&#9776; Légende" : "&#10005; Replier la légende";
+});
 document.getElementById("variable").addEventListener("change", e => { variable = e.target.value; dessiner(); });
 document.querySelectorAll("input[name=vue]").forEach(r => r.addEventListener("change", e => changerVue(e.target.value)));
 remplirMenu();

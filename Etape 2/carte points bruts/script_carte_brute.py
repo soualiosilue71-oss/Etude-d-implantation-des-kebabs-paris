@@ -69,7 +69,10 @@ PAGE = """<!doctype html>
   .panneau h1 { font-size: 15px; margin: 0 0 6px; }
   .point { display: inline-block; width: 10px; height: 10px; border-radius: 50%;
            background: #c0392b; border: 1px solid #fff; box-shadow: 0 0 0 1px #c0392b; margin-right: 6px; }
-  .source { color: #555; font-size: 11px; margin-top: 6px; }
+  .source { color: #555; font-size: 10px; margin-top: 6px; }
+  .bouton { cursor: pointer; font-weight: bold; font-size: 13px; user-select: none; }
+  .panneau.replie { padding: 6px 10px; }
+  .panneau.replie #contenu { display: none; }
   .num { background: none; border: none; box-shadow: none; font-weight: bold;
          font-size: 13px; color: #222; text-shadow: 0 0 3px #fff, 0 0 3px #fff; }
 </style>
@@ -104,15 +107,22 @@ POINTS.forEach(p => {
 
 const panneau = L.control({ position: "topright" });
 panneau.onAdd = function () {
-  const d = L.DomUtil.create("div", "panneau");
+  const d = L.DomUtil.create("div", "panneau replie");
   d.innerHTML = "<h1>Les kebabs de Paris</h1>" +
     "<div><span class='point'></span>un kebab (" + POINTS.length.toLocaleString("fr-FR") + " au total)</div>" +
     "<div class='source'>Cliquez sur un point pour voir le nom et l'adresse.<br>" +
     "Sources : OpenStreetMap et kebab-frites.com, relevés des 2 et 4 novembre 2026, fusionnés (étape 1) ; " +
     "fusion pas encore contrôlée à la main. Carte produite le __DATE__.</div>";
+  d.innerHTML = "<div class='bouton' id='bouton'>&#9776; Légende</div><div id='contenu'>" + d.innerHTML + "</div>";
   return d;
 };
 panneau.addTo(carte);
+// un clic sur "Legende" deplie ou replie le cadre (replie au depart)
+document.getElementById("bouton").addEventListener("click", () => {
+  const p = document.querySelector(".panneau");
+  p.classList.toggle("replie");
+  document.getElementById("bouton").innerHTML = p.classList.contains("replie") ? "&#9776; Légende" : "&#10005; Replier la légende";
+});
 </script>
 </body>
 </html>

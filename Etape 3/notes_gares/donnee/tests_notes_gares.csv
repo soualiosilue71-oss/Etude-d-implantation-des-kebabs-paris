@@ -1,0 +1,6 @@
+"version";"test";"kebabs";"statistique";"p";"p_holm"
+"principal";"Spearman distance / note";345;0.026407743792428;0.624978216783977;0.624978216783977
+"principal";"Kruskal-Wallis 3 tranches";345;2.77083393119729;0.250219445136324;0.500438890272648
+"vérification 1 (zones à pied)";"Kruskal-Wallis 3 zones";345;3.02691635180145;0.220147351805083;
+"vérification 2 (au moins 5 avis)";"Spearman distance / note";112;-0.0018822869229847;0.98428524864892;
+"vérification 2 (au moins 5 avis)";"Kruskal-Wallis 3 tranches";112;2.0280329199123;0.36275904247688;

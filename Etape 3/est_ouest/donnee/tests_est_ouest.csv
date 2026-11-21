@@ -1,0 +1,10 @@
+"famille";"test";"valeur";"ic95_bas";"ic95_haut";"p";"p_holm"
+"principal (Holm, 4 tests)";"Spearman est-ouest / densité de kebabs";0.102956514164962;;;1.53931625721543e-06;3.07863251443085e-06
+"principal (Holm, 4 tests)";"Spearman distance au centre / densité de kebabs";-0.194364769702426;;;6.46929819057219e-20;2.58771927622888e-19
+"principal (Holm, 4 tests)";"Mann-Whitney est contre ouest";538418;;;2.07115172982008e-05;2.07115172982008e-05
+"principal (Holm, 4 tests)";"Kruskal-Wallis 3 anneaux";72.6676549594521;;;1.66118965973371e-16;4.98356897920114e-16
+"partielle (sans densité de population)";"Spearman partielle est-ouest";0.0804309998214835;;;0.00017698162462875;
+"partielle (sans densité de population)";"Spearman partielle distance au centre";-0.183019045068866;;;8.59097378335968e-18;
+"modèle : 5 + 2 variables (rapport de vraisemblance)";"ajout est-ouest + distance au centre";24.9826012870506;;;3.75921408060817e-06;
+"modèle : rapport de chances (1 écart-type)";"est-ouest (vers l'est)";1.08933645432077;0.933234679207526;1.27154930817598;0.278214933524339;
+"modèle : rapport de chances (1 écart-type)";"distance au centre (vers la périphérie)";0.673067002190178;0.563107929064418;0.804497976418032;1.3598066875818e-05;
