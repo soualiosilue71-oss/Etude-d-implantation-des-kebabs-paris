@@ -367,8 +367,12 @@ Ces résultats décrivent des liens et non des causes, et le modèle n'explique 
 
 Le code et les données (sauf les pages HTML de kebab-frites) sont dans le dépôt GitHub du projet, dans les dossiers `Etape 1` à `Etape 4` ; les chemins indiqués dans ce rapport partent de la racine du dépôt. Chaque dossier `donnee traiter` contient aussi un fichier de limites détaillé.
 
+```{=latex}
+\begingroup\footnotesize
+```
+
 | Étape | Script | Dossier |
-|---------|------------|------------|
+|--------------------|----------------------------------------------|-----------------------------------|
 | Récolte OpenStreetMap | `script_recolte.py` | `base kebab_oms/donnee brute` |
 | Nettoyage OpenStreetMap | `script_nettoyage_osm.py` | `base kebab_oms/donnee traiter` |
 | Téléchargement kebab-frites | `script_kebab_brute.py` | `base_kebab_frite/donnee brute` |
@@ -384,7 +388,6 @@ Le code et les données (sauf les pages HTML de kebab-frites) sont dans le dép�
 | Carte brute des kebabs | `script_carte_brute.py` | `carte points bruts` (dossier `Etape 2`) |
 | Kebabs par carreau et carte de densité | `script_densite.py` | `carte densite 200m` (dossier `Etape 2`) |
 | Premiers constats | `script_constats.py` | `constats descriptifs` (dossier `Etape 2`) |
-
 | Jointure kebabs et Insee | `script_jointure_en_csv.R` | `jointure insee` (dossier `Etape 3`) |
 | Carte de la jointure | `script_carte_jointure.R` | `jointure insee` (dossier `Etape 3`) |
 | Corrélations | `script_correlation.R` | `correlation` (dossier `Etape 3`) |
@@ -396,7 +399,12 @@ Le code et les données (sauf les pages HTML de kebab-frites) sont dans le dép�
 | Est-ouest et centre-périphérie (H4) | `script_est_ouest.R` | `est_ouest` (dossier `Etape 3`) |
 | Notes et distance aux gares (H5) | `script_notes_gares.R` | `notes_gares` (dossier `Etape 3`) |
 | Modèle (régression logistique, forêt aléatoire) | `script_modele.R` | `modele` (dossier `Etape 4`) |
+| Interface de prédiction | `script_interface.R` | `modele` (dossier `Etape 4`) |
 
 : Scripts des étapes 1 à 4.
+
+```{=latex}
+\endgroup
+```
 
 Code source : <https://github.com/soualiosilue71-oss/Etude-d-implantation-des-kebabs-paris> (dépôt privé, accès sur demande ; les liens de ce rapport ne s'ouvrent que pour les personnes invitées). Les scripts des étapes 3 et 4 sont rangés dans les dossiers `Etape 3` et `Etape 4`, chacun avec ses dossiers `donnee`, `sortie/Script R`, `sortie/visualisation` et `sortie/md` (règles fixées avant le calcul et notes des résultats).
