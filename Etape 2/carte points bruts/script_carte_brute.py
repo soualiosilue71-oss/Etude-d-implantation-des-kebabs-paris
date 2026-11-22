@@ -112,7 +112,7 @@ panneau.onAdd = function () {
     "<div><span class='point'></span>un kebab (" + POINTS.length.toLocaleString("fr-FR") + " au total)</div>" +
     "<div class='source'>Cliquez sur un point pour voir le nom et l'adresse.<br>" +
     "Sources : OpenStreetMap et kebab-frites.com, relevés des 2 et 4 novembre 2026, fusionnés (étape 1) ; " +
-    "fusion pas encore contrôlée à la main. Carte produite le __DATE__.</div>";
+    "fusion par règles de distance, approximative. Carte produite le __DATE__.</div>";
   d.innerHTML = "<div class='bouton' id='bouton'>&#9776; Légende</div><div id='contenu'>" + d.innerHTML + "</div>";
   return d;
 };
