@@ -170,7 +170,7 @@ Onze kebabs sont signalés comme doublons possibles (adresses partagées par deu
 
 : Densité et niveau de vie moyen annuel par arrondissement (Insee, Filosofi 2021, habitants répartis au prorata de la surface des carreaux).
 
-Une carte interactive permet d'explorer ces données par carreau ou par arrondissement (`Etape 1/visualisation/carte_insee_paris.html`, dans le dépôt GitHub, annexe 2).
+Une carte interactive permet d'explorer ces données par carreau ou par arrondissement ([`Etape 1/visualisation/carte_insee_paris.html`](https://github.com/soualiosilue71-oss/Etude-d-implantation-des-kebabs-paris/blob/main/Etape%201/visualisation/carte_insee_paris.html), dans le dépôt GitHub, annexe 2).
 
 ## Limites
 
@@ -192,13 +192,13 @@ Cette partie décrit **où** se trouvent les kebabs, sans chercher encore à l'e
 
 La carte brute (figure 1) place chaque kebab par un point. Ils dessinent un croissant dense au nord et à l'est (9e, 10e, 18e, 19e, 11e, 20e), une présence plus diffuse au sud (13e, 14e, 15e) et un vide relatif à l'ouest (7e, 8e, 16e).
 
-![Les 776 kebabs de Paris (OpenStreetMap et kebab-frites.com fusionnés, relevés des 2 et 4 novembre 2026 ; fond Plan IGN). Carte interactive : `Etape 2/carte points bruts/carte_brute_kebabs.html`.](images/carte_points_kebabs.png){width=85% fig-scap="Les 776 kebabs de Paris"}
+![Les 776 kebabs de Paris (OpenStreetMap et kebab-frites.com fusionnés, relevés des 2 et 4 novembre 2026 ; fond Plan IGN). Carte interactive : [`Etape 2/carte points bruts/carte_brute_kebabs.html`](https://github.com/soualiosilue71-oss/Etude-d-implantation-des-kebabs-paris/blob/main/Etape%202/carte%20points%20bruts/carte_brute_kebabs.html).](images/carte_points_kebabs.png){width=85% fig-scap="Les 776 kebabs de Paris"}
 
 ## Densité par carreau de 200 m
 
 Chaque kebab est ensuite placé dans son carreau de 200 m de la grille Insee (figure 2). Seuls 2 kebabs tombent dans un carreau sans habitant. La répartition est très inégale : **78 %** des 2 170 carreaux habités n'ont aucun kebab, 14 % en ont un, et les 10 % de carreaux les plus fournis regroupent **67 %** des kebabs. Les deux carreaux les plus fournis comptent 8 kebabs chacun, rue du Faubourg Saint-Denis (10e). Les kebabs suivent aussi le peuplement : les 209 carreaux de moins de 100 habitants n'en comptent que 5, les 1 011 carreaux de plus de 1 000 habitants en comptent 550.
 
-![Nombre de kebabs par carreau habité de 200 m (grille Insee, Filosofi 2021 ; fond Plan IGN). Carte interactive : `Etape 2/carte densite 200m/carte_densite_200m.html`.](images/carte_densite_kebabs.png){width=85% fig-scap="Nombre de kebabs par carreau de 200 m"}
+![Nombre de kebabs par carreau habité de 200 m (grille Insee, Filosofi 2021 ; fond Plan IGN). Carte interactive : [`Etape 2/carte densite 200m/carte_densite_200m.html`](https://github.com/soualiosilue71-oss/Etude-d-implantation-des-kebabs-paris/blob/main/Etape%202/carte%20densite%20200m/carte_densite_200m.html).](images/carte_densite_kebabs.png){width=85% fig-scap="Nombre de kebabs par carreau de 200 m"}
 
 ## Premiers constats
 
@@ -223,7 +223,7 @@ Cette partie cherche ce qui accompagne la présence des kebabs : profil des habi
 
 ## Jointure avec les données de l'Insee
 
-Chaque carreau habité de 200 m reçoit son nombre de kebabs et les variables Filosofi 2021. Le tableau obtenu compte 2 170 carreaux et 774 kebabs (les 2 autres tombent dans un carreau sans habitant). Les taux sont calculés à partir des effectifs fournis par l'Insee : taux de pauvreté (ménages pauvres / ménages), logements sociaux par ménage, et un âge médian approché, obtenu par interpolation dans les tranches d'âge. Deux distances sont ajoutées, à vol d'oiseau depuis le centre du carreau : à la **grande gare** la plus proche (7 gares) et à la gare la plus proche (27 gares). Une carte interactive présente ce tableau carreau par carreau (`Etape 3/jointure insee/sortie/visualisation/carte_jointure.html`).
+Chaque carreau habité de 200 m reçoit son nombre de kebabs et les variables Filosofi 2021. Le tableau obtenu compte 2 170 carreaux et 774 kebabs (les 2 autres tombent dans un carreau sans habitant). Les taux sont calculés à partir des effectifs fournis par l'Insee : taux de pauvreté (ménages pauvres / ménages), logements sociaux par ménage, et un âge médian approché, obtenu par interpolation dans les tranches d'âge. Deux distances sont ajoutées, à vol d'oiseau depuis le centre du carreau : à la **grande gare** la plus proche (7 gares) et à la gare la plus proche (27 gares). Une carte interactive présente ce tableau carreau par carreau ([`Etape 3/jointure insee/sortie/visualisation/carte_jointure.html`](https://github.com/soualiosilue71-oss/Etude-d-implantation-des-kebabs-paris/blob/main/Etape%203/jointure%20insee/sortie/visualisation/carte_jointure.html)).
 
 ## Méthode
 
@@ -236,7 +236,7 @@ Les règles ont été écrites avant tout calcul :
 
 ## Résultats
 
-![Corrélations de Spearman entre la densité de kebabs et six variables, 2 170 carreaux de 200 m. Barres : corrélation simple ; croix : corrélation sans l'effet de la densité de population. Fichier : `Etape 3/gares/sortie/visualisation/figure_correlations_gares.png`.](images/figure_correlations_gares.png){width=85% fig-scap="Corrélations avec la densité de kebabs"}
+![Corrélations de Spearman entre la densité de kebabs et six variables, 2 170 carreaux de 200 m. Barres : corrélation simple ; croix : corrélation sans l'effet de la densité de population. Fichier : [`Etape 3/gares/sortie/visualisation/figure_correlations_gares.png`](https://github.com/soualiosilue71-oss/Etude-d-implantation-des-kebabs-paris/blob/main/Etape%203/gares/sortie/visualisation/figure_correlations_gares.png).](images/figure_correlations_gares.png){width=85% fig-scap="Corrélations avec la densité de kebabs"}
 
 | Variable | Spearman | Sans l'effet de la densité de population |
 |---|---|---|
@@ -255,11 +255,11 @@ Les règles ont été écrites avant tout calcul :
 
 La carte des gares (figure 4) l'illustre : les 20 petites gares sont presque toutes à l'ouest, le long de la Seine et dans les 7e, 15e, 16e et 17e arrondissements, là où les kebabs sont rares, tandis que les grandes gares bordent les zones où ils sont nombreux.
 
-![Les 27 gares SNCF de Paris, les zones de 300 m et 800 m autour des 7 grandes gares, et les 776 kebabs (SNCF Open Data, OpenStreetMap, kebab-frites.com ; fond Plan IGN). Carte interactive : `Etape 3/gares/sortie/visualisation/carte_gares.html`.](images/carte_gares.png){width=85% fig-scap="Les gares de Paris et les kebabs"}
+![Les 27 gares SNCF de Paris, les zones de 300 m et 800 m autour des 7 grandes gares, et les 776 kebabs (SNCF Open Data, OpenStreetMap, kebab-frites.com ; fond Plan IGN). Carte interactive : [`Etape 3/gares/sortie/visualisation/carte_gares.html`](https://github.com/soualiosilue71-oss/Etude-d-implantation-des-kebabs-paris/blob/main/Etape%203/gares/sortie/visualisation/carte_gares.html).](images/carte_gares.png){width=85% fig-scap="Les gares de Paris et les kebabs"}
 
 **Distance à pied.** Les cercles mesurent la distance à vol d'oiseau. Pour tenir compte des rues réellement praticables, nous avons calculé autour des 7 grandes gares les zones accessibles à pied en 4 et 10 minutes (isochrones), qui correspondent aux tranches de 300 m et 800 m, avec le service de calcul d'itinéraires de la Géoplateforme de l'IGN (réseau piéton BD TOPO) ; les règles ont été fixées avant le calcul. En 10 minutes, on ne va pas au-delà de 630 à 705 m à vol d'oiseau, car le trajet suit les rues et contourne les voies ferrées et la Seine. À moins de 4 minutes à pied d'une grande gare, on compte 37,9 kebabs par km² (33 kebabs), contre 12,8 entre 4 et 10 minutes et 6,9 dans le reste de Paris : l'écart avec le reste de Paris (environ 5,5 fois) est plus net qu'avec les cercles (3,5 fois). L'effet varie toutefois beaucoup selon la gare : à moins de 10 minutes, on compte 34 kebabs autour de la gare de l'Est et 26 autour de la gare du Nord, mais 9 autour d'Austerlitz et 3 autour de Bercy (figure 5). Le quartier de la gare compte donc autant que la gare elle-même. Les zones partent d'un seul point par gare, alors que les grandes gares ont plusieurs sorties, et les effectifs par gare sont faibles.
 
-![Zones accessibles à pied en 4 et 10 minutes autour des 7 grandes gares, et les 776 kebabs (isochrones : Géoplateforme IGN, BD TOPO ; gares : SNCF ; kebabs : OpenStreetMap, kebab-frites.com ; fond Plan IGN). Carte interactive : `Etape 3/gares/isochrones/sortie/visualisation/carte_isochrones.html`.](images/carte_isochrones.png){width=85% fig-scap="Zones à 4 et 10 minutes à pied des grandes gares"}
+![Zones accessibles à pied en 4 et 10 minutes autour des 7 grandes gares, et les 776 kebabs (isochrones : Géoplateforme IGN, BD TOPO ; gares : SNCF ; kebabs : OpenStreetMap, kebab-frites.com ; fond Plan IGN). Carte interactive : [`Etape 3/gares/isochrones/sortie/visualisation/carte_isochrones.html`](https://github.com/soualiosilue71-oss/Etude-d-implantation-des-kebabs-paris/blob/main/Etape%203/gares/isochrones/sortie/visualisation/carte_isochrones.html).](images/carte_isochrones.png){width=85% fig-scap="Zones à 4 et 10 minutes à pied des grandes gares"}
 
 ## Vérifications
 
@@ -294,11 +294,11 @@ Les corrélations regardent chaque variable séparément. Un modèle les réunit
 
 : Qualité de prédiction en validation croisée par arrondissement.
 
-**Qualité de prédiction.** Les deux modèles font nettement mieux que le hasard (AUC de 0,76 contre 0,50). La régression logistique trouve 355 des 471 carreaux à kebab, mais signale aussi 602 carreaux qui n'en ont pas : elle repère les quartiers favorables, pas l'emplacement exact d'un kebab. Le modèle naïf classe bien 78 % des carreaux en répondant toujours « non », mais ne trouve aucun kebab (F1 nul) : le taux de bien classés est trompeur ici. La forêt aléatoire ne fait pas mieux que la régression ; nous retenons donc la régression logistique, plus simple à interpréter. Une interface interactive permet d'explorer la prédiction de chaque carreau et de simuler un profil de quartier (`Etape 4/modele/sortie/visualisation/interface_modele.html`).
+**Qualité de prédiction.** Les deux modèles font nettement mieux que le hasard (AUC de 0,76 contre 0,50). La régression logistique trouve 355 des 471 carreaux à kebab, mais signale aussi 602 carreaux qui n'en ont pas : elle repère les quartiers favorables, pas l'emplacement exact d'un kebab. Le modèle naïf classe bien 78 % des carreaux en répondant toujours « non », mais ne trouve aucun kebab (F1 nul) : le taux de bien classés est trompeur ici. La forêt aléatoire ne fait pas mieux que la régression ; nous retenons donc la régression logistique, plus simple à interpréter. Une interface interactive permet d'explorer la prédiction de chaque carreau et de simuler un profil de quartier ([`Etape 4/modele/sortie/visualisation/interface_modele.html`](https://github.com/soualiosilue71-oss/Etude-d-implantation-des-kebabs-paris/blob/main/Etape%204/modele/sortie/visualisation/interface_modele.html)).
 
 **Variables importantes.** Les cinq variables sont significatives (figure 6). À autres variables égales, la **densité de population** domine : un écart-type de plus multiplie environ par 4 les chances d'avoir un kebab. La **proximité d'une grande gare** vient ensuite (chances multipliées par 0,61 par écart-type d'éloignement), au deuxième rang aussi dans la forêt aléatoire. Les carreaux **jeunes** (× 0,67 par écart-type d'âge) et **pauvres** (× 1,40) ont plus de chances d'avoir un kebab, même une fois densité et gares prises en compte. Le **logement social** change de sens par rapport aux corrélations simples : à pauvreté égale, plus il y a de logements sociaux, moins il y a de kebabs (× 0,69). Une explication possible, non vérifiée, est que les grands ensembles sont des quartiers résidentiels peu commerçants, alors que la pauvreté du Paris ancien et dense va de pair avec des rues commerçantes ; pauvreté et logement social étant corrélés (+0,51), cet effet séparé reste fragile.
 
-![Rapports de chances de la régression logistique, pour un écart-type de plus de chaque variable, avec leur intervalle de confiance à 95 %. Au-delà de 1 : plus de chances d'avoir un kebab. Fichier : `Etape 4/modele/sortie/visualisation/figure_rapports_chances.png`.](images/figure_rapports_chances.png){width=85% fig-scap="Régression logistique : rapports de chances"}
+![Rapports de chances de la régression logistique, pour un écart-type de plus de chaque variable, avec leur intervalle de confiance à 95 %. Au-delà de 1 : plus de chances d'avoir un kebab. Fichier : [`Etape 4/modele/sortie/visualisation/figure_rapports_chances.png`](https://github.com/soualiosilue71-oss/Etude-d-implantation-des-kebabs-paris/blob/main/Etape%204/modele/sortie/visualisation/figure_rapports_chances.png).](images/figure_rapports_chances.png){width=85% fig-scap="Régression logistique : rapports de chances"}
 
 **Pouvoir explicatif réel.** Le modèle repère correctement les quartiers favorables (AUC de 0,76), mais il prédit mal l'emplacement exact d'un kebab : seul un carreau sur trois qu'il désigne en a vraiment un, et il en manque un sur quatre. Le profil des habitants et la proximité des grandes gares expliquent donc une partie de l'implantation, pas sa totalité. Le choix d'un local dépend de facteurs commerciaux absents de nos données (rues passantes, autres commerces, métro, bureaux, loyers), et, à l'échelle de 200 m, d'une part de hasard qu'aucun modèle ne peut deviner. Nous avons choisi de garder ce modèle tel qu'il a été défini avant le calcul plutôt que d'ajouter des variables après avoir vu ses résultats.
 
@@ -308,7 +308,7 @@ Les corrélations regardent chaque variable séparément. Un modèle les réunit
 
 Pour quantifier ces fractures, les règles ont été fixées avant le calcul. Le centre de Paris est le point zéro des routes de France, sur le parvis de Notre-Dame ; un carreau est à l'est ou à l'ouest selon le côté de son méridien, et il est rangé dans l'un de trois anneaux (moins de 2 km, 2 à 4 km, plus de 4 km). Quatre tests (deux corrélations de Spearman, un test de Mann-Whitney entre est et ouest, un test de Kruskal-Wallis entre anneaux) sont corrigés par la méthode de Holm ; on vérifie ensuite si ces fractures tiennent une fois le profil des habitants pris en compte, en ajoutant la position est-ouest et la distance au centre au modèle logistique.
 
-![Densité de kebabs selon le côté du méridien de Notre-Dame et selon la distance au centre (2 170 carreaux habités). Fichier : `Etape 3/est_ouest/sortie/visualisation/figure_est_ouest.png`.](images/figure_est_ouest.png){width=90% fig-scap="Densité de kebabs : est-ouest et centre-périphérie"}
+![Densité de kebabs selon le côté du méridien de Notre-Dame et selon la distance au centre (2 170 carreaux habités). Fichier : [`Etape 3/est_ouest/sortie/visualisation/figure_est_ouest.png`](https://github.com/soualiosilue71-oss/Etude-d-implantation-des-kebabs-paris/blob/main/Etape%203/est_ouest/sortie/visualisation/figure_est_ouest.png).](images/figure_est_ouest.png){width=90% fig-scap="Densité de kebabs : est-ouest et centre-périphérie"}
 
 **Est-ouest.** L'est compte 10,9 kebabs par km², contre 7,3 à l'ouest, soit environ 1,5 fois plus (figure 7) ; la différence est significative (corrélation de +0,10 avec la position vers l'est, p corrigé < 0,001). Mais dans le modèle, une fois la densité, l'âge, la pauvreté, le logement social et les gares pris en compte, la position est-ouest n'apporte plus rien (rapport de chances de 1,09 ; p = 0,28) : l'est a plus de kebabs parce qu'il est plus dense, plus jeune, plus populaire et proche des gares du Nord et de l'Est, pas du seul fait de sa position.
 
@@ -330,7 +330,7 @@ Reste la rumeur « plus c'est près de la gare, moins le kebab est bon ». Les r
 
 **La rumeur n'est pas confirmée.** La corrélation entre distance et note est quasi nulle (+0,03 ; p corrigé = 0,63) et les notes ne diffèrent pas significativement entre les tranches (p corrigé = 0,50). On observe pourtant une note un peu plus basse tout près des gares, d'environ 0,3 point (figure 8), que l'on retrouve avec les zones à pied (3,06 à moins de 4 minutes) et avec les kebabs ayant au moins 5 avis (3,23 contre 3,51), sans qu'aucune vérification ne soit significative. Cet écart repose sur 22 kebabs seulement (6 avec au moins 5 avis) et peut relever du hasard : nos données ne permettent ni de confirmer ni de rejeter nettement la rumeur. Les notes reposent en outre sur peu d'avis (médiane de 3), déclaratifs, et ne couvrent pas les kebabs présents seulement dans OpenStreetMap.
 
-![Notes kebab-frites des 345 kebabs notés et localisés précisément, selon la distance à la grande gare la plus proche (boîte : notes, trait : médiane, losange : moyenne). Fichier : `Etape 3/notes_gares/sortie/visualisation/figure_notes_gares.png`.](images/figure_notes_gares.png){width=70% fig-scap="Notes des kebabs selon la distance à la grande gare"}
+![Notes kebab-frites des 345 kebabs notés et localisés précisément, selon la distance à la grande gare la plus proche (boîte : notes, trait : médiane, losange : moyenne). Fichier : [`Etape 3/notes_gares/sortie/visualisation/figure_notes_gares.png`](https://github.com/soualiosilue71-oss/Etude-d-implantation-des-kebabs-paris/blob/main/Etape%203/notes_gares/sortie/visualisation/figure_notes_gares.png).](images/figure_notes_gares.png){width=70% fig-scap="Notes des kebabs selon la distance à la grande gare"}
 
 # Discussion critique des résultats
 
@@ -361,7 +361,7 @@ Ces résultats décrivent des liens et non des causes, et le modèle n'explique 
 
 ## Annexe 1 – Diagramme de Gantt {.unnumbered}
 
-![Diagramme de Gantt prévisionnel, établi le 4 novembre 2026, en cours de projet. Fichier : `Etape 1/diagramme de gantt/diagramme_gantt.xlsx`.](images/diagramme_gantt.png){width=100% fig-scap="Diagramme de Gantt prévisionnel"}
+![Diagramme de Gantt prévisionnel, établi le 4 novembre 2026, en cours de projet. Fichier : [`Etape 1/diagramme de gantt/diagramme_gantt.xlsx`](https://github.com/soualiosilue71-oss/Etude-d-implantation-des-kebabs-paris/blob/main/Etape%201/diagramme%20de%20gantt/diagramme_gantt.xlsx).](images/diagramme_gantt.png){width=100% fig-scap="Diagramme de Gantt prévisionnel"}
 
 ## Annexe 2 – Code source {.unnumbered}
 
@@ -399,4 +399,4 @@ Le code et les données (sauf les pages HTML de kebab-frites) sont dans le dép�
 
 : Scripts des étapes 1 à 4.
 
-Code source : <https://github.com/soualiosilue71-oss/Etude-d-implantation-des-kebabs-paris>. Les scripts des étapes 3 et 4 sont rangés dans les dossiers `Etape 3` et `Etape 4`, chacun avec ses dossiers `donnee`, `sortie/Script R`, `sortie/visualisation` et `sortie/md` (règles fixées avant le calcul et notes des résultats).
+Code source : <https://github.com/soualiosilue71-oss/Etude-d-implantation-des-kebabs-paris> (dépôt privé, accès sur demande ; les liens de ce rapport ne s'ouvrent que pour les personnes invitées). Les scripts des étapes 3 et 4 sont rangés dans les dossiers `Etape 3` et `Etape 4`, chacun avec ses dossiers `donnee`, `sortie/Script R`, `sortie/visualisation` et `sortie/md` (règles fixées avant le calcul et notes des résultats).
