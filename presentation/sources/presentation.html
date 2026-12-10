@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>SILUE PAMPA – Soutenance SAE303EMS01</title>
+<style>
+  /* Diapositives 1920 x 1080 ; impression en PDF : une diapositive par page.
+     Mise en forme reprise des presentations de l'auteur : fond blanc, Times New Roman,
+     titres en gras centres, logos IUT et UPVD sur la page de garde. */
+  @page { size: 1920px 1080px; margin: 0; }
+  :root { --encre: #111111; --doux: #444444; --gris: #D9D9D9; --rouge: #C8102E; --bleu: #1F4E79; --vert: #2E7D4F; --brun: #8A6D3B; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #888; }
+  body { font-family: 'Times New Roman', Times, serif; color: var(--encre); counter-reset: page; }
+  section { width: 1920px; height: 1080px; padding: 70px 128px 140px; position: relative; overflow: hidden;
+            background: #FFFFFF; page-break-after: always; break-after: page; margin: 0 auto 24px; counter-increment: page; }
+  @media print { section { margin: 0; } html, body { background: none; } }
+  h1, h2, h3 { font-family: 'Times New Roman', Times, serif; margin: 0; color: var(--encre); font-weight: 700; }
+  h1 { font-size: 100px; line-height: 1.1; text-align: center; }
+  h2 { font-size: 72px; line-height: 1.1; text-align: center; margin-bottom: 50px; }
+  h3 { font-size: 42px; margin-bottom: 12px; }
+  p, li { font-size: 38px; line-height: 1.35; margin: 0; }
+  .sur { display: none; }
+  .doux { color: var(--doux); }
+  .pied { position: absolute; left: 128px; right: 128px; bottom: 44px; display: flex; justify-content: space-between;
+          font-size: 26px; color: var(--doux); }
+  .num::after { content: counter(page); }
+  .deux { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+  .image-texte { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 56px; align-items: center; }
+  img.fig { width: 100%; max-height: 720px; object-fit: contain; }
+  .carte { border: 3px solid var(--encre); padding: 30px 34px; }
+  .carte p { font-size: 34px; }
+  .chiffre { font-size: 120px; font-weight: 700; color: var(--rouge); line-height: 1; }
+  .chiffre-l { font-size: 34px; color: var(--doux); margin-top: 10px; }
+  .pile > * + * { margin-top: 34px; }
+  .hyp { display: grid; grid-template-columns: 110px 1fr; gap: 18px 24px; align-items: baseline; }
+  .hyp b { font-size: 44px; color: var(--rouge); }
+  .etiquette { display: inline-block; font-size: 30px; font-weight: 700; padding: 6px 20px; color: white; }
+  .oui { background: var(--vert); } .partiel { background: var(--bleu); } .non { background: var(--brun); }
+  table { border-collapse: collapse; width: 100%; font-size: 34px; }
+  td, th { padding: 14px 18px; text-align: left; border-bottom: 2px solid var(--gris); vertical-align: top; }
+  th { color: var(--doux); font-size: 30px; }
+  .flux { display: flex; gap: 22px; align-items: stretch; margin-top: 10px; }
+  .flux .carte { flex: 1; } .fleche { align-self: center; font-size: 54px; }
+  .sombre { background: #FFFFFF; } .bande { display: none; }
+  /* page de garde */
+  .garde .logo-g { position: absolute; left: 80px; top: 50px; width: 360px; }
+  .garde .logo-d { position: absolute; right: 80px; top: 50px; width: 400px; }
+  .garde h1 { position: absolute; left: 230px; right: 230px; top: 300px; }
+  .garde .sous { position: absolute; left: 0; right: 0; top: 560px; text-align: center; font-size: 34px; }
+  .garde .g { position: absolute; left: 230px; top: 690px; font-size: 40px; }
+  .garde .d { position: absolute; right: 230px; top: 690px; font-size: 40px; }
+  .garde .annee { position: absolute; left: 0; right: 0; bottom: 70px; text-align: center; font-size: 40px; font-weight: 700; }
+  ol.sommaire { font-size: 44px; line-height: 1.55; margin: 20px 0 0 330px; }
+</style>
+</head>
+<body>
+
+<!-- 1. Page de garde -->
+<section class="garde">
+  <img class="logo-g" src="images/logo_iut_perpignan.png" alt="IUT Perpignan Carcassonne Narbonne">
+  <img class="logo-d" src="images/logo_upvd.jpeg" alt="Université Perpignan Via Domitia">
+  <h1>Étude statistique de l’implantation des kebabs à Paris</h1>
+  <p class="sous">SAE5.EMS.01 – Mener une étude statistique dans un domaine d’application</p>
+  <p class="g">Réalisé par :<br>SILUE Soualio<br>PAMPA Emmanuel</p>
+  <p class="d">Sous la direction de :<br>M. PINEL Sébastien</p>
+  <p class="annee">Année universitaire : 2026–2027</p>
+</section>
+
+<!-- Sommaire -->
+<section>
+  <h2>Sommaire</h2>
+  <ol class="sommaire">
+    <li>Introduction et hypothèses</li>
+    <li>Études existantes sur la rumeur</li>
+    <li>Données et méthode</li>
+    <li>Répartition spatiale (H1)</li>
+    <li>Facteurs explicatifs (H2, H3, H4)</li>
+    <li>Modèle et dashboard</li>
+    <li>La rumeur (H5)</li>
+    <li>Conclusion</li>
+  </ol>
+  <div class="pied"><span>Sommaire</span><span class="num"></span></div>
+</section>
+
+<!-- 2. La question -->
+<section>
+  <p class="sur">Le point de départ</p>
+  <h2>Comment expliquer la répartition des kebabs à Paris ?</h2>
+  <div class="deux">
+    <div class="pile">
+      <p>Une carte de vulgarisation et un dicton : <b>« plus c’est près de la gare, moins le kebab est bon »</b>.</p>
+      <p class="doux">Problématique : la répartition des kebabs révèle-t-elle d’autres fractures socio-spatiales de la ville ?</p>
+    </div>
+    <div class="hyp">
+      <b>H1</b><p>Les kebabs sont regroupés dans quelques quartiers.</p>
+      <b>H2</b><p>Plus nombreux dans les quartiers denses, jeunes, modestes.</p>
+      <b>H3</b><p>Plus nombreux près des gares.</p>
+      <b>H4</b><p>L’est et le centre en comptent plus.</p>
+      <b>H5</b><p>Près des gares, ils sont moins bien notés.</p>
+    </div>
+  </div>
+  <div class="pied"><span>Introduction</span><span class="num"></span></div>
+</section>
+
+<!-- 3. Etudes existantes -->
+<section>
+  <p class="sur">Ce qui a déjà été fait</p>
+  <h2>Deux analyses de la rumeur, sans conclusion</h2>
+  <div class="deux">
+    <div class="carte">
+      <h3>Pae (2025)</h3>
+      <p>400 kebabs Google, distance à pied à la station la plus proche, <b>métro compris</b>.</p>
+      <p class="doux" style="margin-top:14px">Corrélation de 0,09 : trop faible pour conclure.</p>
+    </div>
+    <div class="carte">
+      <h3>osm3000 (2025)</h3>
+      <p>10 villes, gares SNCF, distance <b>à vol d’oiseau</b>, forêt aléatoire.</p>
+      <p class="doux" style="margin-top:14px">Rien de significatif à Paris ; seule Strasbourg ressort, sans correction des tests multiples.</p>
+    </div>
+  </div>
+  <p style="margin-top:44px"><b>Notre réponse :</b> 7 grandes gares fixées avant, distance à pied et à vol d’oiseau, seuil d’avis, règles écrites avant chaque calcul.</p>
+  <div class="pied"><span>Études existantes</span><span class="num"></span></div>
+</section>
+
+<!-- 4. Les donnees -->
+<section>
+  <p class="sur">Les données</p>
+  <h2>Aucune base officielle : deux sources croisées</h2>
+  <div class="flux">
+    <div class="carte"><h3>Collecte</h3><p>OpenStreetMap : 351 lieux<br>kebab-frites : 638 fiches</p></div>
+    <div class="fleche">→</div>
+    <div class="carte"><h3>Nettoyage</h3><p>338 lieux OSM<br>632 fiches géocodées (BAN)</p></div>
+    <div class="fleche">→</div>
+    <div class="carte"><h3>Fusion</h3><p>194 couples réunis<br><b>776 kebabs</b></p></div>
+  </div>
+  <div class="deux" style="margin-top:48px">
+    <p>+ Insee Filosofi 2021 : <b>2 170 carreaux</b> de 200 m<br>+ 27 gares SNCF, dont 7 grandes<br>+ contours des 20 arrondissements</p>
+    <p class="doux">Principe : chaque règle (seuils, tests, tranches) est <b>fixée avant de voir les résultats</b>. Limite : la fusion peut réunir à tort deux commerces voisins.</p>
+  </div>
+  <div class="pied"><span>Données et méthode</span><span class="num"></span></div>
+</section>
+
+<!-- 5. H1 -->
+<section>
+  <p class="sur">H1 · Où sont les kebabs ?</p>
+  <h2>Une répartition très inégale, en croissant nord-est</h2>
+  <div class="image-texte">
+    <img class="fig" src="../../rapport/images/carte_densite_kebabs.png" alt="Nombre de kebabs par carreau de 200 m">
+    <div class="pile">
+      <div><div class="chiffre">78 %</div><div class="chiffre-l">des carreaux habités n’ont aucun kebab</div></div>
+      <div><div class="chiffre">67 %</div><div class="chiffre-l">des kebabs dans 10 % des carreaux</div></div>
+      <p><span class="etiquette oui">H1 confirmée</span></p>
+    </div>
+  </div>
+  <div class="pied"><span>Répartition spatiale</span><span class="num"></span></div>
+</section>
+
+<!-- 6. H2 -->
+<section>
+  <p class="sur">H2 · Qui vit autour ?</p>
+  <h2>Des quartiers denses et jeunes</h2>
+  <div class="image-texte">
+    <img class="fig" src="../../rapport/images/figure_correlations_gares.png" alt="Corrélations de Spearman avec la densité de kebabs">
+    <div class="pile">
+      <p><b>Densité</b> : +0,28<br><b>Âge médian</b> : −0,22<br><b>Pauvreté</b> : +0,11</p>
+      <p class="doux">Spearman, correction de Holm. Les liens gardent leur sens avec des carreaux de 400 m à 1 km.</p>
+      <p><span class="etiquette partiel">H2 confirmée pour la densité et l’âge</span></p>
+    </div>
+  </div>
+  <div class="pied"><span>Facteurs explicatifs</span><span class="num"></span></div>
+</section>
+
+<!-- 7. H3 -->
+<section>
+  <p class="sur">H3 · Les gares</p>
+  <h2>Cinq fois plus de kebabs à moins de 4 minutes à pied</h2>
+  <div class="image-texte">
+    <img class="fig" src="../../rapport/images/carte_isochrones.png" alt="Zones à 4 et 10 minutes à pied des grandes gares">
+    <div class="pile">
+      <div><div class="chiffre">37,9</div><div class="chiffre-l">kebabs par km² à moins de 4 min d’une grande gare, contre 6,9 ailleurs</div></div>
+      <p class="doux">Gare de l’Est : 34 kebabs à 10 min · Bercy : 3. Les petites gares n’ont aucun effet.</p>
+      <p><span class="etiquette oui">H3 confirmée (grandes gares)</span></p>
+    </div>
+  </div>
+  <div class="pied"><span>Isochrones IGN (réseau piéton BD TOPO)</span><span class="num"></span></div>
+</section>
+
+<!-- 8. H4 -->
+<section>
+  <p class="sur">H4 · Est-ouest et centre-périphérie</p>
+  <h2>La vraie fracture : le centre contre la périphérie</h2>
+  <div class="image-texte">
+    <img class="fig" src="../../rapport/images/figure_est_ouest.png" alt="Densité de kebabs est-ouest et selon la distance au centre">
+    <div class="pile">
+      <p><b>Est-ouest</b> : 10,9 contre 7,3 kebabs/km², mais l’écart <b>s’explique</b> par le profil des quartiers.</p>
+      <p><b>Au-delà de 4 km</b> de Notre-Dame : 2,5 fois moins de kebabs, même à profil égal.</p>
+      <p><span class="etiquette oui">H4 confirmée</span></p>
+    </div>
+  </div>
+  <div class="pied"><span>Fractures socio-spatiales</span><span class="num"></span></div>
+</section>
+
+<!-- 9. Modele -->
+<section>
+  <p class="sur">Le modèle</p>
+  <h2>Prévoir la présence d’un kebab dans un carreau</h2>
+  <div class="image-texte">
+    <img class="fig" src="../../rapport/images/figure_rapports_chances.png" alt="Rapports de chances de la régression logistique">
+    <div class="pile">
+      <div><div class="chiffre">0,76</div><div class="chiffre-l">de fiabilité (AUC), contre 0,5 pour le hasard</div></div>
+      <p>Densité n°1, grande gare n°2. Validation croisée par arrondissement.</p>
+      <p class="doux">Il repère les <b>quartiers favorables</b>, pas l’emplacement exact : 1 « oui » juste sur 3.</p>
+    </div>
+  </div>
+  <div class="pied"><span>Régression logistique (et forêt aléatoire en comparaison)</span><span class="num"></span></div>
+</section>
+
+<!-- 10. Demo -->
+<section class="sombre">
+  <div class="bande"></div>
+  <p class="sur">Démonstration</p>
+  <h2>Le dashboard : carte des prédictions et simulateur</h2>
+  <div class="image-texte">
+    <img class="fig" src="images/interface_modele.png" alt="Interface de prédiction : carte et simulateur">
+    <div class="pile">
+      <p>1. La carte : ce que prédit le modèle, puis face à la réalité.</p>
+      <p>2. Clic sur un carreau près de la gare du Nord : sa fiche.</p>
+      <p>3. Le simulateur : « et si on s’éloigne de la gare ? »</p>
+      <p class="doux" style="font-size:26px">Fichier : Etape 4/modele/sortie/visualisation/interface_modele.html</p>
+    </div>
+  </div>
+  <div class="pied"><span>Démonstration en direct</span><span class="num"></span></div>
+</section>
+
+<!-- 11. H5 -->
+<section>
+  <p class="sur">H5 · La rumeur</p>
+  <h2>« Près de la gare, moins bon » : pas confirmé</h2>
+  <div class="image-texte">
+    <img class="fig" src="../../rapport/images/figure_notes_gares.png" alt="Notes des kebabs selon la distance à la grande gare">
+    <div class="pile">
+      <div><div class="chiffre">3,08</div><div class="chiffre-l">de note moyenne à moins de 300 m, contre 3,41 au-delà de 800 m</div></div>
+      <p class="doux">Aucun lien entre distance et note (corrélation 0,03 ; p corrigé = 0,62). Seulement 22 kebabs tout près des gares.</p>
+      <p><span class="etiquette non">H5 non confirmée</span></p>
+    </div>
+  </div>
+  <div class="pied"><span>Notes kebab-frites, 345 kebabs</span><span class="num"></span></div>
+</section>
+
+<!-- 12. Conclusion -->
+<section>
+  <p class="sur">Conclusion</p>
+  <h2>La densité et les grandes gares dessinent la carte</h2>
+  <table>
+    <tr><th style="width:12%">Hyp.</th><th style="width:58%">Réponse</th><th>Verdict</th></tr>
+    <tr><td><b>H1</b></td><td>Concentrés : 10 % des carreaux, deux tiers des kebabs</td><td><span class="etiquette oui">Confirmée</span></td></tr>
+    <tr><td><b>H2</b></td><td>Quartiers denses et jeunes ; pauvreté faible</td><td><span class="etiquette partiel">En partie</span></td></tr>
+    <tr><td><b>H3</b></td><td>Grandes gares : ×5 à moins de 4 min à pied</td><td><span class="etiquette oui">Confirmée</span></td></tr>
+    <tr><td><b>H4</b></td><td>Centre-périphérie net ; est-ouest expliqué par le profil</td><td><span class="etiquette oui">Confirmée</span></td></tr>
+    <tr><td><b>H5</b></td><td>Note un peu plus basse près des gares, non significative</td><td><span class="etiquette non">Non confirmée</span></td></tr>
+  </table>
+  <p class="doux" style="margin-top:36px">Limites : des liens, pas des causes ; sources incomplètes ; Insee 2021. Pistes : commerces, métro, relevé de terrain.</p>
+  <div class="pied"><span>Merci de votre attention</span><span class="num"></span></div>
+</section>
+
+</body>
+</html>

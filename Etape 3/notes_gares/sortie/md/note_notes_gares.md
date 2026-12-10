@@ -24,7 +24,7 @@ Script : `../Script R/script_notes_gares.R` (R de base).
 
 | Test | Kebabs | Résultat | p | p corrigé (Holm) |
 |---|---|---|---|---|
-| Spearman distance / note (principal) | 345 | +0,03 | 0,63 | 0,63 |
+| Spearman distance / note (principal) | 345 | +0,03 | 0,62 | 0,62 |
 | Kruskal-Wallis 3 tranches (principal) | 345 | H = 2,77 | 0,25 | 0,50 |
 | Kruskal-Wallis 3 zones à pied (vérif. 1) | 345 | H = 3,03 | 0,22 | – |
 | Spearman distance / note (vérif. 2) | 112 | −0,00 | 0,98 | – |

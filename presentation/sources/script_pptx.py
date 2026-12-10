@@ -4,7 +4,7 @@ SAE - Mener une etude (kebabs a Paris)
 Version PowerPoint MODIFIABLE de la presentation (meme contenu que presentation.html / le PDF),
 dans le style des presentations de l'auteur : fond blanc, Times New Roman, titres en gras centres,
 logos IUT et UPVD sur la page de garde. Chaque texte est une zone de texte modifiable.
-Sortie : SILUE_PAMPA_presentation_SAE303EMS01.pptx (dans ce dossier)
+Sortie : SILUE_PAMPA_presentation_SAE303EMS01.pptx (dans le dossier presentation, un niveau au-dessus)
 Necessite python-pptx.
 """
 import os
@@ -15,9 +15,9 @@ from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
 from PIL import Image
 
 ICI = os.path.dirname(os.path.abspath(__file__))
-IMG_RAPPORT = os.path.join(ICI, "..", "rapport", "images")
+IMG_RAPPORT = os.path.join(ICI, "..", "..", "rapport", "images")
 IMG = os.path.join(ICI, "images")
-SORTIE = os.path.join(ICI, "SILUE_PAMPA_presentation_SAE303EMS01.pptx")
+SORTIE = os.path.join(ICI, "..", "SILUE_PAMPA_presentation_SAE303EMS01.pptx")
 
 NOIR, GRIS, ROUGE = RGBColor(0x11, 0x11, 0x11), RGBColor(0x44, 0x44, 0x44), RGBColor(0xC8, 0x10, 0x2E)
 VERT, BLEU, BRUN = RGBColor(0x2E, 0x7D, 0x4F), RGBColor(0x1F, 0x4E, 0x79), RGBColor(0x8A, 0x6D, 0x3B)
@@ -193,7 +193,7 @@ diapo_figure(11, "Le dashboard : carte des prédictions et simulateur", os.path.
              None, "Démonstration en direct : Etape 4/modele/sortie/visualisation/interface_modele.html")
 diapo_figure(12, "« Près de la gare, moins bon » : pas confirmé", os.path.join(IMG_RAPPORT, "figure_notes_gares.png"),
              "3,08", "de note moyenne à moins de 300 m, contre 3,41 au-delà de 800 m",
-             ["Écart non significatif (p corrigé = 0,63) : seulement 22 kebabs notés tout près des gares."],
+             ["Aucun lien entre distance et note (corrélation 0,03 ; p corrigé = 0,62).", "Seulement 22 kebabs tout près des gares."],
              ("H5 non confirmée", BRUN), "Notes kebab-frites, 345 kebabs")
 
 # ---------------------------------------------------------------- 13. conclusion
