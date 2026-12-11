@@ -18,7 +18,7 @@ SORTIE = os.path.join(sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.p
 
 SEMAINES = ["14/09", "21/09", "28/09", "05/10", "12/10", "19/10", "26/10",
             "02/11", "09/11", "16/11", "23/11", "30/11", "07/12"]
-S, P, D = "Silue", "Pampa", "Les deux"
+S, P, D = "Silue", "Pamba", "Les deux"
 COUL = {S: "#4C78A8", P: "#E8A33D", D: "#8E6CC9"}
 COUL_ETAPE = ["#2F4B7C", "#2F7C6E", "#7C5A2F", "#6B2F7C", "#7C2F45"]
 
@@ -90,7 +90,7 @@ for c in ax.spines.values():
     c.set_visible(False)
 ax.set_title("Diagramme de Gantt prévisionnel (établi le 4 novembre 2026) : 30 h en tranches de 2 h",
              fontsize=11, fontweight="bold", color="#1F3864", loc="left", pad=30, x=-0.42)
-leg = [Patch(color=COUL[S], label=f"Silue ({heures[S]} h)"), Patch(color=COUL[P], label=f"Pampa ({heures[P]} h)"),
+leg = [Patch(color=COUL[S], label=f"Silue ({heures[S]} h)"), Patch(color=COUL[P], label=f"Pamba ({heures[P]} h)"),
        Patch(color=COUL[D], label="Les deux"),
        Line2D([], [], marker="D", color="#C0392B", lw=0, markeredgecolor="white", markersize=7,
               label="Jalon : mini rapport, dépôt, soutenance")]
